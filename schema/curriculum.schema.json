@@ -155,6 +155,15 @@
           "propertyNames": { "$ref": "#/$defs/niveau" },
           "additionalProperties": { "$ref": "#/$defs/statut" }
         },
+        "progressionParcours": {
+          "type": "object",
+          "description": "Progression propre à un parcours ou une séquence (ex. STE, ATS; CST, TS, SN), en plus de la progression commune.",
+          "additionalProperties": {
+            "type": "object",
+            "propertyNames": { "$ref": "#/$defs/niveau" },
+            "additionalProperties": { "$ref": "#/$defs/statut" }
+          }
+        },
         "attributs": {
           "type": "object",
           "description": "Champs propres à une discipline (ex. debut/fin d'une période, realiteSociale).",

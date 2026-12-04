@@ -16,6 +16,7 @@ Base de données du Programme de formation de l'école québécoise (PFEQ), stru
 | `reinvestissement` | L'élève réutilise | zone grisée |
 | `prescrit` | Au programme cette année, sans progression détaillée | — |
 
+  Quand un programme a des parcours ou des séquences (STE, ATS; CST, TS, SN), leur progression propre est dans `progressionParcours`.
   Un noeud sans `progression` : ses années se déduisent de ses enfants s'il en a, sinon de son parent.
 - Les niveaux vont de `presco4` à `sec5`.
 - `libelle` reprend la formulation du Ministère **mot pour mot**. Chaque noeud pointe vers son PDF et sa page (`source.page` = page du PDF, pas le numéro imprimé, pour ouvrir le fichier au bon endroit).
@@ -34,6 +35,7 @@ scripts/build_<programme>.py
 | Programme | Fichier | Contenu |
 |---|---|---|
 | Mathématique (prim1-prim6) | `data/primaire/mathematique/mathematique.json` | 5 champs, 3 sous-champs, 23 sections, 143 savoirs, 84 précisions, 42 blocs de vocabulaire et symboles, chacun avec sa progression année par année; 3 compétences avec pondérations; 10 critères |
+| Science et technologie (sec1-sec4) et STE (sec4) | `data/secondaire/science-technologie/science-technologie.json` | 4 univers + techniques + stratégies, 27 sections, 295 concepts, 46 sous-concepts, 644 énoncés avec progression année par année (STE dans `progressionParcours`); énoncés propres à ST marqués `stSeulement`; acquis du primaire par section; 3 compétences (pratique 40 %, théorie 60 %), 9 critères |
 | Monde contemporain, 2 unités (sec5) | `data/secondaire/univers-social/monde-contemporain.json` | 3 thèmes (angle d'entrée, 2 enjeux, concepts prescrits), 17 sections, 23 sous-sections, 124 connaissances; 7 opérations intellectuelles |
 | Éducation financière (sec5) | `data/secondaire/univers-social/education-financiere.json` | 3 enjeux financiers, 10 concepts, 14 sections, 66 connaissances |
 | Histoire du Québec et du Canada (sec3-sec4) | `data/secondaire/univers-social/histoire-quebec-canada.json` | 8 périodes, 103 thèmes, 428 connaissances, 24 concepts particuliers, 5 concepts communs, 4 critères, 7 opérations intellectuelles |

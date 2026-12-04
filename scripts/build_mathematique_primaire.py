@@ -134,11 +134,11 @@ def construire(pdf_path):
                 savoir, n_vocab = None, 0
                 continue
             if m["num"]:
-                if not l["large"] and not l["progression"]:
-                    continue  # note de bas de page
                 parent = section["id"] if section else racine
                 num = int(m["num"])
                 attendu = n_savoirs.get(parent, 0) + 1
+                if not l["progression"] and num != attendu:
+                    continue  # note de bas de page (numérotée 1., 2. sous le tableau)
                 if num != attendu:
                     alertes.append(f"p.{l['page']} numérotation : {num} au lieu de {attendu} ({parent})")
                 n_savoirs[parent] = num
