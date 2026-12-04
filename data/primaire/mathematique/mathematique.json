@@ -1,0 +1,5400 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "prim-mathematique",
+    "titre": "Mathématique",
+    "domaine": "Mathématique, science et technologie",
+    "discipline": "Mathématique",
+    "ordre": "primaire",
+    "niveaux": [
+      "prim1",
+      "prim2",
+      "prim3",
+      "prim4",
+      "prim5",
+      "prim6"
+    ],
+    "anneePublication": 2009,
+    "sources": [
+      {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "driveId": "10yrYrwWfdHIWXiUphzQp95f2OxujrRK2",
+        "role": "progression"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-mathematique-primaire.pdf",
+        "driveId": "1mzdkDRwj7YWxprvJpnu6wDQfXZWYZ9ZO",
+        "role": "cadre-evaluation"
+      },
+      {
+        "fichier": "PFEQ-mathematique-primaire.pdf",
+        "driveId": "1ov0zh-JHQbVKogwyZynBY9N3fWPmdfsR",
+        "role": "programme"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "prim-mathematique.comp1",
+      "numero": 1,
+      "enonce": "Résoudre une situation-problème mathématique",
+      "ponderation": {
+        "prim1": 20,
+        "prim2": 20,
+        "prim3": 30,
+        "prim4": 30,
+        "prim5": 30,
+        "prim6": 30
+      },
+      "criteres": [
+        "prim-mathematique.crit1",
+        "prim-mathematique.crit2",
+        "prim-mathematique.crit3",
+        "prim-mathematique.crit4",
+        "prim-mathematique.crit5"
+      ]
+    },
+    {
+      "id": "prim-mathematique.comp2",
+      "numero": 2,
+      "enonce": "Raisonner à l’aide de concepts et de processus mathématiques",
+      "ponderation": {
+        "prim1": 80,
+        "prim2": 80,
+        "prim3": 70,
+        "prim4": 70,
+        "prim5": 70,
+        "prim6": 70
+      },
+      "criteres": [
+        "prim-mathematique.crit1",
+        "prim-mathematique.crit6",
+        "prim-mathematique.crit7",
+        "prim-mathematique.crit8"
+      ]
+    },
+    {
+      "id": "prim-mathematique.comp3",
+      "numero": 3,
+      "enonce": "Communiquer à l’aide du langage mathématique",
+      "auBulletin": false,
+      "criteres": [
+        "prim-mathematique.crit1",
+        "prim-mathematique.crit9",
+        "prim-mathematique.crit10"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "prim-mathematique.crit1",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages",
+      "description": "Prise en compte dans la compétence Raisonner"
+    },
+    {
+      "id": "prim-mathematique.crit2",
+      "libelle": "Manifestation, oralement ou par écrit, de la compréhension de la situation-problème"
+    },
+    {
+      "id": "prim-mathematique.crit3",
+      "libelle": "Mobilisation correcte des concepts et processus requis pour produire une solution appropriée"
+    },
+    {
+      "id": "prim-mathematique.crit4",
+      "libelle": "Explicitation (orale ou écrite) des éléments pertinents de la solution"
+    },
+    {
+      "id": "prim-mathematique.crit5",
+      "libelle": "Explicitation adéquate (orale ou écrite) de la validation de la solution",
+      "auBulletin": false
+    },
+    {
+      "id": "prim-mathematique.crit6",
+      "libelle": "Analyse adéquate de la situation d’application"
+    },
+    {
+      "id": "prim-mathematique.crit7",
+      "libelle": "Application adéquate des processus requis"
+    },
+    {
+      "id": "prim-mathematique.crit8",
+      "libelle": "Justification correcte d’actions ou d’énoncés à l’aide de concepts et de processus mathématiques"
+    },
+    {
+      "id": "prim-mathematique.crit9",
+      "libelle": "Interprétation correcte d’un message (oral ou écrit) à l’aide du langage mathématique",
+      "auBulletin": false
+    },
+    {
+      "id": "prim-mathematique.crit10",
+      "libelle": "Production correcte d’un message (oral ou écrit) à l’aide du langage mathématique",
+      "auBulletin": false
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "champ",
+      "etiquette": "Champ",
+      "evaluable": true
+    },
+    {
+      "type": "sous-champ",
+      "etiquette": "Sous-champ",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "savoir",
+      "etiquette": "Savoir",
+      "evaluable": true
+    },
+    {
+      "type": "sous-savoir",
+      "etiquette": "Précision",
+      "evaluable": true
+    },
+    {
+      "type": "vocabulaire",
+      "etiquette": "Vocabulaire et symboles",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "prim-mathematique.ari",
+      "parent": null,
+      "type": "champ",
+      "libelle": "Arithmétique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen",
+      "parent": "prim-mathematique.ari",
+      "type": "sous-champ",
+      "libelle": "Sens et écriture des nombres",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a",
+      "parent": "prim-mathematique.ari.sen",
+      "type": "section",
+      "code": "A",
+      "libelle": "Nombres naturels inférieurs à…",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      },
+      "attributs": {
+        "balises": {
+          "cycle1": "1000",
+          "cycle2": "100 000",
+          "cycle3": "1 000 000"
+        }
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.01",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Compter ou réciter la comptine des nombres naturels",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.01.a",
+      "parent": "prim-mathematique.ari.sen.a.01",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "par ordre croissant à partir d’un nombre donné",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.01.b",
+      "parent": "prim-mathematique.ari.sen.a.01",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "par ordre croissant ou décroissant",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.01.c",
+      "parent": "prim-mathematique.ari.sen.a.01",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "par bonds",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.02",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Dénombrer des collections réelles ou dessinées",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.02.a",
+      "parent": "prim-mathematique.ari.sen.a.02",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "coordonner le geste et le nombre correspondant (mot); reconnaître l’aspect cardinal d’un nombre et sa conservation dans différents arrangements",
+      "ordre": 1,
+      "progression": {
+        "prim1": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.02.b",
+      "parent": "prim-mathematique.ari.sen.a.02",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "dénombrer à partir d’un nombre donné",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.02.c",
+      "parent": "prim-mathematique.ari.sen.a.02",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "dénombrer une collection en groupant ou en regroupant",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.02.d",
+      "parent": "prim-mathematique.ari.sen.a.02",
+      "type": "sous-savoir",
+      "code": "d",
+      "libelle": "dénombrer une collection déjà groupée",
+      "ordre": 4,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.03",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Lire et écrire tout nombre naturel",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.04",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Représenter des nombres naturels de différentes façons ou associer un nombre à un ensemble d’objets ou à des dessins",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.04.a",
+      "parent": "prim-mathematique.ari.sen.a.04",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "accent mis sur le groupement en utilisant du matériel aux groupements apparents et accessibles ou des dessins (matériel non structuré; ex. : jetons, cubes emboîtables, objets divers groupés par dix dans un sac et dix de ces sacs placés dans un autre contenant)",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.04.b",
+      "parent": "prim-mathematique.ari.sen.a.04",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "accent mis sur l’échange en utilisant du matériel aux groupements apparents et non accessibles (matériel structuré; ex. : blocs base 10, tableau de numération)",
+      "ordre": 2,
+      "progression": {
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.04.c",
+      "parent": "prim-mathematique.ari.sen.a.04",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "accent mis sur la valeur de position en utilisant un matériel aux groupements non apparents et non accessibles (matériel pour lequel les groupements sont symboliques; ex. : abaque, boulier, argent)",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.05",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Composer et décomposer un nombre naturel de différentes façons (ex. : 123 = 100 + 23 123 = 100 + 20 + 3 123 = 50 + 50 + 20 + 3 123 = 2 × 50 + 30 − 7 123 = 2 × 60 + 3)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.06",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Reconnaître des expressions équivalentes (ex. : 52 = 40 + 12, 25 + 27 = 40 + 12, 52 = 104 ÷ 2)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.07",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Comparer entre eux des nombres naturels",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.08",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "8",
+      "libelle": "Ordonner des nombres naturels par ordre croissant ou décroissant",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.09",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "9",
+      "libelle": "Décrire dans ses mots et avec un vocabulaire mathématique approprié des régularités numériques (ex. : nombres pairs, nombres impairs, nombres carrés, nombres triangulaires, nombres premiers, nombres composés)",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.10",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "10",
+      "libelle": "Situer des nombres naturels à l’aide de différents supports (ex. : grille de nombres, bande de nombres, axe de nombres [droite numérique])",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.11",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "11",
+      "libelle": "Reconnaître les propriétés des nombres naturels",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.11.a",
+      "parent": "prim-mathematique.ari.sen.a.11",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "nombre pair ou impair",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.11.b",
+      "parent": "prim-mathematique.ari.sen.a.11",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "nombre carré, premier ou composé",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.12",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "12",
+      "libelle": "Classifier des nombres naturels de différentes façons selon leurs propriétés (ex. : nombres pairs, nombres composés)",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.13",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "13",
+      "libelle": "Faire une approximation d’une collection réelle ou dessinée (estimer, arrondir à un ordre de grandeur donné, etc.)",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.14",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "savoir",
+      "code": "14",
+      "libelle": "Représenter la puissance d’un nombre naturel",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.v1",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Groupement, chiffre, nombre, unité, dizaine, centaine; Nombre naturel, nombre pair, nombre impair; Est égal à; est plus grand que (est supérieur à); est plus petit que (est inférieur à); Ordre croissant, ordre décroissant; Droite numérique | Symboles : 0 à 9, <, >, =, nombres écrits en chiffres",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Groupement, chiffre, nombre, unité, dizaine, centaine",
+          "Nombre naturel, nombre pair, nombre impair",
+          "Est égal à; est plus grand que (est supérieur à); est plus petit que (est inférieur à)",
+          "Ordre croissant, ordre décroissant",
+          "Droite numérique"
+        ],
+        "symboles": [
+          "0 à 9, <, >, =, nombres écrits en chiffres"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.v2",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Base dix, position, valeur de position, millier, unité de mille, dizaine de mille; Est différent de; est supérieur à; est inférieur à; Nombre carré, nombre composé, nombre premier | Symboles : ≠, nombres écrits en chiffres",
+      "ordre": 902,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Base dix, position, valeur de position, millier, unité de mille, dizaine de mille",
+          "Est différent de; est supérieur à; est inférieur à",
+          "Nombre carré, nombre composé, nombre premier"
+        ],
+        "symboles": [
+          "≠, nombres écrits en chiffres"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.a.v3",
+      "parent": "prim-mathematique.ari.sen.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Centaine de mille, million; Exposant, puissance, carré de (le), cube de (le); Parenthèse | Symboles : ( ), nombres écrits en chiffres, notation exponentielle",
+      "ordre": 903,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Centaine de mille, million",
+          "Exposant, puissance, carré de (le), cube de (le)",
+          "Parenthèse"
+        ],
+        "symboles": [
+          "( ), nombres écrits en chiffres, notation exponentielle"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b",
+      "parent": "prim-mathematique.ari.sen",
+      "type": "section",
+      "code": "B",
+      "libelle": "Fractions (à l’aide de matériel concret ou de schémas)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.01",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Reconnaître des fractions se rapportant à des éléments du quotidien (représentations concrètes ou imagées)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.02",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Représenter une fraction de différentes façons à partir d’un tout ou d’une collection",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.03",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Associer une fraction à une partie d’un tout (parties isométriques ou parties équivalentes) ou d’un groupe d’objets et vice versa",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.04",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Reconnaître différents sens de la fraction (partage, division, rapport)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.05",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Distinguer le rôle du numérateur de celui du dénominateur",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.06",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Lire et écrire une fraction",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.07",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Comparer une fraction à 0, à ½ ou à 1",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.08",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "8",
+      "libelle": "Vérifier l’équivalence de deux fractions",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.09",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "9",
+      "libelle": "Associer un nombre décimal ou un pourcentage à une fraction",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.10",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "10",
+      "libelle": "Ordonner des fractions ayant un même dénominateur",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.11",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "11",
+      "libelle": "Ordonner des fractions, le dénominateur de l’une étant un multiple de l’autre (ou des autres)",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.12",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "12",
+      "libelle": "Ordonner des fractions ayant un même numérateur",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.13",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "savoir",
+      "code": "13",
+      "libelle": "Situer des fractions sur un axe de nombres (droite numérique)",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.v1",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Fraction, demi, tiers, quart",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Fraction, demi, tiers, quart"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.b.v2",
+      "parent": "prim-mathematique.ari.sen.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Numérateur, dénominateur; Entier, partie équivalente, fraction équivalente | Symboles : Notation fractionnaire",
+      "ordre": 902,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Numérateur, dénominateur",
+          "Entier, partie équivalente, fraction équivalente"
+        ],
+        "symboles": [
+          "Notation fractionnaire"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c",
+      "parent": "prim-mathematique.ari.sen",
+      "type": "section",
+      "code": "C",
+      "libelle": "Nombres décimaux jusqu’à l’ordre des…",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "attributs": {
+        "balises": {
+          "cycle2": "centièmes",
+          "cycle3": "millièmes"
+        }
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.01",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Représenter des nombres décimaux de différentes façons (concrètes ou imagées)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.02",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Reconnaître des représentations équivalentes (concrètes ou imagées)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.03",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Lire et écrire des nombres écrits en notation décimale",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.04",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Comprendre le rôle de la virgule",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.05",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Composer et décomposer un nombre décimal écrit en notation décimale",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.06",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Reconnaître des expressions équivalentes (ex. : 12 dixièmes est équivalent à 1 unité et 2 dixièmes; 0,5 est équivalent à 0,50)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.07",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Situer des nombres décimaux sur un axe de nombres (droite numérique)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.07.a",
+      "parent": "prim-mathematique.ari.sen.c.07",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "entre deux nombres naturels consécutifs",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.07.b",
+      "parent": "prim-mathematique.ari.sen.c.07",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "entre deux nombres décimaux",
+      "ordre": 2,
+      "progression": {
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.08",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "8",
+      "libelle": "Comparer entre eux des nombres décimaux",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.09",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "9",
+      "libelle": "Faire une approximation (estimer, arrondir à un ordre de grandeur donné, tronquer, etc.)",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.10",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "10",
+      "libelle": "Ordonner des nombres décimaux par ordre croissant ou décroissant",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.11",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "savoir",
+      "code": "11",
+      "libelle": "Associer",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.11.a",
+      "parent": "prim-mathematique.ari.sen.c.11",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "une fraction à un nombre décimal",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.11.b",
+      "parent": "prim-mathematique.ari.sen.c.11",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "une fraction ou un pourcentage à un nombre décimal",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.v1",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Nombre décimal, dixième, centième | Symboles : Notation décimale",
+      "ordre": 901,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Nombre décimal, dixième, centième"
+        ],
+        "symboles": [
+          "Notation décimale"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.c.v2",
+      "parent": "prim-mathematique.ari.sen.c",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Millième | Symboles : Notation décimale",
+      "ordre": 902,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Millième"
+        ],
+        "symboles": [
+          "Notation décimale"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.d",
+      "parent": "prim-mathematique.ari.sen",
+      "type": "section",
+      "code": "D",
+      "libelle": "Nombres entiers",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.d.01",
+      "parent": "prim-mathematique.ari.sen.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Représenter des nombres entiers de différentes façons (concrètes ou imagées) (ex. : jetons de deux couleurs différentes, droite numérique, thermomètre, terrain de football, ascenseur, montgolfière)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.d.02",
+      "parent": "prim-mathematique.ari.sen.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Lire et écrire des nombres entiers",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.d.03",
+      "parent": "prim-mathematique.ari.sen.d",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Situer des nombres entiers sur un axe de nombres (droite numérique, plan cartésien)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.d.04",
+      "parent": "prim-mathematique.ari.sen.d",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Comparer entre eux des nombres entiers",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.d.05",
+      "parent": "prim-mathematique.ari.sen.d",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Ordonner des nombres entiers par ordre croissant ou décroissant",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sen.d.v1",
+      "parent": "prim-mathematique.ari.sen.d",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Nombre entier; Nombre négatif, nombre positif | Symboles : Notation d’un nombre entier, touche +/– sur la calculatrice",
+      "ordre": 901,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Nombre entier",
+          "Nombre négatif, nombre positif"
+        ],
+        "symboles": [
+          "Notation d’un nombre entier, touche +/– sur la calculatrice"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop",
+      "parent": "prim-mathematique.ari",
+      "type": "sous-champ",
+      "libelle": "Sens des opérations sur des nombres",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a",
+      "parent": "prim-mathematique.ari.sop",
+      "type": "section",
+      "code": "A",
+      "libelle": "Nombres naturels inférieurs à…",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      },
+      "attributs": {
+        "balises": {
+          "cycle1": "1000",
+          "cycle2": "100 000",
+          "cycle3": "1 000 000"
+        }
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.01",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Reconnaître l’opération ou les opérations à effectuer dans une situation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.02",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Traduire une situation à l’aide de matériel concret, de schémas ou d’équations et vice versa (exploitation des différents sens de l’addition et de la soustraction)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.02.a",
+      "parent": "prim-mathematique.ari.sop.a.02",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "transformation (ajout, retrait), réunion, comparaison",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.02.b",
+      "parent": "prim-mathematique.ari.sop.a.02",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "composition de transformations : positive, négative",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.02.c",
+      "parent": "prim-mathematique.ari.sop.a.02",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "composition de transformations : mixte",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.03",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Traduire une situation à l’aide de matériel concret, de schémas ou d’équations et vice versa (exploitation des différents sens de la multiplication et de la division)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.03.a",
+      "parent": "prim-mathematique.ari.sop.a.03",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "disposition rectangulaire, addition répétée, produit cartésien, partage et contenance (à l’aide de matériel et de schémas)",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.03.b",
+      "parent": "prim-mathematique.ari.sop.a.03",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "disposition rectangulaire, addition répétée, produit cartésien, aire, volume, soustraction répétée, partage, contenance et comparaison (à l’aide de matériel concret, de schémas ou d’équations)",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.04",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Établir la relation d’égalité entre des expressions numériques (ex. : 3 + 2 = 6 – 1)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.05",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Déterminer des équivalences numériques à l’aide de relations entre",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.05.a",
+      "parent": "prim-mathematique.ari.sop.a.05",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "les opérations (addition et soustraction) et la commutativité de l’addition",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.05.b",
+      "parent": "prim-mathematique.ari.sop.a.05",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "les opérations (les 4 opérations), la commutativité de l’addition et de la multiplication et l’associativité",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.05.c",
+      "parent": "prim-mathematique.ari.sop.a.05",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "les opérations (les 4 opérations), la commutativité de l’addition et de la multiplication, l’associativité et la distributivité de la multiplication sur l’addition ou la soustraction",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.06",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Traduire une situation à l’aide d’une chaîne d’opérations en respectant la priorité des opérations",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.v1",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Plus, moins, de moins, de plus; Addition, soustraction, somme, différence | Symboles : +, –",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Plus, moins, de moins, de plus",
+          "Addition, soustraction, somme, différence"
+        ],
+        "symboles": [
+          "+, –"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.a.v2",
+      "parent": "prim-mathematique.ari.sop.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Au moins, au plus, terme, terme manquant; Multiplication, facteur, produit; Division, diviseur, dividende, quotient, reste, partage; Égalité, inégalité, équation, opération inverse, multiple | Symboles : ×, ÷",
+      "ordre": 902,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Au moins, au plus, terme, terme manquant",
+          "Multiplication, facteur, produit",
+          "Division, diviseur, dividende, quotient, reste, partage",
+          "Égalité, inégalité, équation, opération inverse, multiple"
+        ],
+        "symboles": [
+          "×, ÷"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b",
+      "parent": "prim-mathematique.ari.sop",
+      "type": "section",
+      "code": "B",
+      "libelle": "Nombres décimaux jusqu’à l’ordre des…",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      },
+      "attributs": {
+        "balises": {
+          "cycle2": "centièmes",
+          "cycle3": "millièmes"
+        }
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.01",
+      "parent": "prim-mathematique.ari.sop.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Traduire une situation à l’aide de matériel concret, de schémas ou d’équations et vice versa (exploitation des différents sens de l’addition et de la soustraction)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.01.a",
+      "parent": "prim-mathematique.ari.sop.b.01",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "transformation (ajout, retrait), réunion, comparaison",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.01.b",
+      "parent": "prim-mathematique.ari.sop.b.01",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "composition de transformations : positive, négative",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.01.c",
+      "parent": "prim-mathematique.ari.sop.b.01",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "composition de transformations : mixte",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.02",
+      "parent": "prim-mathematique.ari.sop.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Traduire une situation à l’aide de matériel concret, de schémas ou d’équations et vice versa (exploitation des différents sens de la multiplication et de la division : disposition rectangulaire, produit cartésien, aire, volume, partage, contenance et comparaison)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.03",
+      "parent": "prim-mathematique.ari.sop.b",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Déterminer des équivalences numériques à l’aide",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.03.a",
+      "parent": "prim-mathematique.ari.sop.b.03",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "de la relation entre les opérations (addition et soustraction), la commutativité de l’addition et l’associativité",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.03.b",
+      "parent": "prim-mathematique.ari.sop.b.03",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "des relations entre les opérations (les 4 opérations), la commutativité de l’addition et de la multiplication, l’associativité et la distributivité de la multiplication sur l’addition ou la soustraction",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.b.04",
+      "parent": "prim-mathematique.ari.sop.b",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Traduire une situation à l’aide d’une chaîne d’opérations en respectant la priorité des opérations",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.c",
+      "parent": "prim-mathematique.ari.sop",
+      "type": "section",
+      "code": "C",
+      "libelle": "Fractions",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.sop.c.01",
+      "parent": "prim-mathematique.ari.sop.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Traduire une situation à l’aide de matériel concret, de schémas ou par une opération et vice versa (exploitation des différents sens de l’addition, de la soustraction et de la multiplication par un nombre naturel)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope",
+      "parent": "prim-mathematique.ari",
+      "type": "sous-champ",
+      "libelle": "Opérations sur des nombres",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a",
+      "parent": "prim-mathematique.ari.ope",
+      "type": "section",
+      "code": "A",
+      "libelle": "Nombres naturels (selon les balises de chaque cycle)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.01",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Faire une approximation du résultat",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.01.a",
+      "parent": "prim-mathematique.ari.ope.a.01",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "d’une addition ou d’une soustraction de nombres naturels",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.01.b",
+      "parent": "prim-mathematique.ari.ope.a.01",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "de l’une ou l’autre des opérations sur des nombres naturels",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.02",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Développer le répertoire mémorisé de l’addition et de la soustraction",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.02.a",
+      "parent": "prim-mathematique.ari.ope.a.02",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "Construire les faits numériques de l’addition (0 + 0 à 10 + 10) et les soustractions correspondantes à l’aide de matériel, de dessins, d’une grille ou d’une table",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.02.b",
+      "parent": "prim-mathematique.ari.ope.a.02",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "Développer diverses stratégies favorisant la maîtrise des faits numériques et les lier aux propriétés de l’addition",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "maitrise",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.02.c",
+      "parent": "prim-mathematique.ari.ope.a.02",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "Maîtriser l’ensemble des faits numériques de l’addition (0 + 0 à 10 + 10) et les soustractions correspondantes",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "maitrise",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.03",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Développer des processus de calcul mental",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.03.a",
+      "parent": "prim-mathematique.ari.ope.a.03",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "À l’aide de processus personnels, déterminer la somme ou la différence de deux nombres naturels",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.03.b",
+      "parent": "prim-mathematique.ari.ope.a.03",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "À l’aide de processus personnels, déterminer le produit ou le quotient de deux nombres naturels",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.04",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Développer des processus de calcul écrit (addition et soustraction)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.04.a",
+      "parent": "prim-mathematique.ari.ope.a.04",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "À l’aide de processus personnels, en utilisant du matériel ou des dessins, déterminer la somme ou la différence de deux nombres naturels inférieurs à 1000",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.04.b",
+      "parent": "prim-mathematique.ari.ope.a.04",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "À l’aide de processus conventionnels, déterminer la somme de deux nombres naturels ayant au plus 4 chiffres",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.04.c",
+      "parent": "prim-mathematique.ari.ope.a.04",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "À l’aide de processus conventionnels, déterminer la différence de deux nombres naturels ayant au plus 4 chiffres dont le résultat est supérieur à 0",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.05",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Déterminer un terme manquant dans une équation (relations entre les opérations) : a + b = □, a + □ = c, □ + b = c, a – b = □, a – □ = c, □ – b = c",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.06",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Développer le répertoire mémorisé de la multiplication et de la division",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.06.a",
+      "parent": "prim-mathematique.ari.ope.a.06",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "Construire les faits numériques de la multiplication (0 × 0 à 10 × 10) et les divisions correspondantes à l’aide de matériel, de dessins, d’une grille ou d’une table",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.06.b",
+      "parent": "prim-mathematique.ari.ope.a.06",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "Développer diverses stratégies favorisant la maîtrise des faits numériques et les lier aux propriétés de la multiplication",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.06.c",
+      "parent": "prim-mathematique.ari.ope.a.06",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "Maîtriser l’ensemble des faits numériques de la multiplication (0 × 0 à 10 × 10) et les divisions correspondantes",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.07",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Développer des processus de calcul écrit (multiplication et division)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.07.a",
+      "parent": "prim-mathematique.ari.ope.a.07",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "À l’aide de processus personnels, en utilisant du matériel ou des dessins, déterminer le produit ou le quotient d’un nombre naturel à 3 chiffres par un nombre naturel à 1 chiffre, exprimer le reste de la division sous forme de fraction, selon le contexte",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.07.b",
+      "parent": "prim-mathematique.ari.ope.a.07",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "À l’aide de processus conventionnels, déterminer le produit d’un nombre naturel à 3 chiffres par un nombre naturel à 2 chiffres",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.07.c",
+      "parent": "prim-mathematique.ari.ope.a.07",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "À l’aide de processus conventionnels, déterminer le quotient d’un nombre naturel à 4 chiffres par un nombre naturel à 2 chiffres, exprimer le reste de la division sous la forme d’un nombre en écriture décimale sans dépasser la position des centièmes",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.08",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "8",
+      "libelle": "Déterminer un terme manquant dans une équation (relations entre les opérations) : a × b = □, a × □ = c, □ × b = c, a ÷ b = □, a ÷ □ = c, □ ÷ b = c",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.09",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "9",
+      "libelle": "Déco mposer un nombre en facteurs premiers",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.10",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "10",
+      "libelle": "Calculer la puissance d’un nombre",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.11",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "11",
+      "libelle": "Déterminer la divisibilité d’un nombre par 2, 3, 4, 5, 6, 8, 9, 10",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.12",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "12",
+      "libelle": "Effectuer une chaîne d’opérations en respectant la priorité des opérations",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.13",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "13",
+      "libelle": "Décrire, dans ses mots et à l’aide du langage mathématique propre à son cycle,",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.13.a",
+      "parent": "prim-mathematique.ari.ope.a.13",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "des régularités non numériques (ex. : suite de couleurs, de formes, de sons, de gestes)",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.13.b",
+      "parent": "prim-mathematique.ari.ope.a.13",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "des régularités numériques (ex. : comptine des nombres, tableaux et grilles de nombres)",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.13.c",
+      "parent": "prim-mathematique.ari.ope.a.13",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "des suites de nombres et famille d’opérations",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.14",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "14",
+      "libelle": "Ajouter de nouveaux termes à une suite dont au moins les 3 premiers termes sont donnés",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.15",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "savoir",
+      "code": "15",
+      "libelle": "Utiliser la calculatrice en",
+      "ordre": 15,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.15.a",
+      "parent": "prim-mathematique.ari.ope.a.15",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "s’appropriant les fonctions simples de la calculatrice (+, –, =, touches numériques de 0 à 9, touches de correction totale ou partielle)",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.15.b",
+      "parent": "prim-mathematique.ari.ope.a.15",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "s’appropriant les fonctions × et ÷ de la calculatrice",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.15.c",
+      "parent": "prim-mathematique.ari.ope.a.15",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "s’appropriant les touches pour les mémoires et pour le changement de signe (+/–)",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.a.v1",
+      "parent": "prim-mathematique.ari.ope.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Régularité, suite | Symboles : Touches de la calculatrice",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Régularité, suite"
+        ],
+        "symboles": [
+          "Touches de la calculatrice"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.b",
+      "parent": "prim-mathematique.ari.ope",
+      "type": "section",
+      "code": "B",
+      "libelle": "Fractions (à l’aide de matériel concret ou de schémas)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.b.01",
+      "parent": "prim-mathematique.ari.ope.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Construire un ensemble de fractions équivalentes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.b.02",
+      "parent": "prim-mathematique.ari.ope.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Réduire une fraction à sa plus simple expression",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.b.03",
+      "parent": "prim-mathematique.ari.ope.b",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Additionner et soustraire des fractions dont le dénominateur de l’une est un multiple de l’autre",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.b.04",
+      "parent": "prim-mathematique.ari.ope.b",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Multiplier un nombre naturel par une fraction",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.b.v1",
+      "parent": "prim-mathematique.ari.ope.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Fraction irréductible",
+      "ordre": 901,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Fraction irréductible"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c",
+      "parent": "prim-mathematique.ari.ope",
+      "type": "section",
+      "code": "C",
+      "libelle": "Nombres décimaux",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.01",
+      "parent": "prim-mathematique.ari.ope.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Faire une approximation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.01.a",
+      "parent": "prim-mathematique.ari.ope.c.01",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "du résultat d’une addition ou d’une soustraction",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.01.b",
+      "parent": "prim-mathematique.ari.ope.c.01",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "du résultat d’une multiplication ou d’une division",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.02",
+      "parent": "prim-mathematique.ari.ope.c",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Développer des processus de calcul mental",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.02.a",
+      "parent": "prim-mathematique.ari.ope.c.02",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "Additionner et soustraire des nombres décimaux",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.02.b",
+      "parent": "prim-mathematique.ari.ope.c.02",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "Effectuer des opérations sur des nombres décimaux (multiplication, division par un nombre naturel)",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.02.c",
+      "parent": "prim-mathematique.ari.ope.c.02",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "Multiplier et diviser par 10, 100, 1000",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.03",
+      "parent": "prim-mathematique.ari.ope.c",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Développer des processus de calcul écrit",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.03.a",
+      "parent": "prim-mathematique.ari.ope.c.03",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "Additionner et soustraire des nombres décimaux dont le résultat ne dépasse pas la position des centièmes",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.03.b",
+      "parent": "prim-mathematique.ari.ope.c.03",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "Multiplier des nombres décimaux dont le produit ne dépasse pas la position des centièmes",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.03.c",
+      "parent": "prim-mathematique.ari.ope.c.03",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "Diviser un nombre décimal par un nombre naturel inférieur à 11",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.c.v1",
+      "parent": "prim-mathematique.ari.ope.c",
+      "type": "vocabulaire",
+      "libelle": "Symboles : $, ¢",
+      "ordre": 901,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [],
+        "symboles": [
+          "$, ¢"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.d",
+      "parent": "prim-mathematique.ari.ope",
+      "type": "section",
+      "code": "D",
+      "libelle": "Utilisation des nombres",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.d.01",
+      "parent": "prim-mathematique.ari.ope.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Exprimer en notation fractionnaire un nombre exprimé en notation décimale et vice versa",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.d.02",
+      "parent": "prim-mathematique.ari.ope.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Exprimer par un pourcentage un nombre exprimé en notation décimale et vice versa",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.d.03",
+      "parent": "prim-mathematique.ari.ope.d",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Exprimer par un pourcentage un nombre exprimé en notation fractionnaire et vice versa",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.d.04",
+      "parent": "prim-mathematique.ari.ope.d",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Choisir une forme d’écriture appropriée selon le contexte",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.ari.ope.d.v1",
+      "parent": "prim-mathematique.ari.ope.d",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Pourcentage | Symboles : %",
+      "ordre": 901,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Pourcentage"
+        ],
+        "symboles": [
+          "%"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-mathematique.geo",
+      "parent": null,
+      "type": "champ",
+      "libelle": "Géométrie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a",
+      "parent": "prim-mathematique.geo",
+      "type": "section",
+      "code": "A",
+      "libelle": "Espace",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.01",
+      "parent": "prim-mathematique.geo.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Se repérer et repérer des objets dans l’espace (relations spatiales)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.02",
+      "parent": "prim-mathematique.geo.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Effectuer des activités de repérage dans un plan",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.03",
+      "parent": "prim-mathematique.geo.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Effectuer des activités de repérage sur un axe (selon les types de nombres à l’étude)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.04",
+      "parent": "prim-mathematique.geo.a",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Repérer des points dans le plan cartésien",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.04.a",
+      "parent": "prim-mathematique.geo.a.04",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "dans le 1er quadrant",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.04.b",
+      "parent": "prim-mathematique.geo.a.04",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "dans les 4 quadrants",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.v1",
+      "parent": "prim-mathematique.geo.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Système de repérage, plan, plan cartésien, couple",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Système de repérage, plan, plan cartésien, couple"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.a.v2",
+      "parent": "prim-mathematique.geo.a",
+      "type": "vocabulaire",
+      "libelle": "Symboles : Écriture d’un couple (a, b)",
+      "ordre": 902,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [],
+        "symboles": [
+          "Écriture d’un couple (a, b)"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b",
+      "parent": "prim-mathematique.geo",
+      "type": "section",
+      "code": "B",
+      "libelle": "Solides",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.01",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Comparer des objets ou des parties d’objets de l’environnement aux solides à l’étude (boule, cône, cube, cylindre, prisme, pyramide)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.02",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Comparer et construire des solides (boule, cône, cube, cylindre, prisme, pyramide)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.03",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Identifier les principaux solides (boule, cône, cube, cylindre, prisme, pyramide)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.v1",
+      "parent": "prim-mathematique.geo.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Solide, base d’un solide, face, surface plane, surface courbe; Boule, cône, cube, cylindre, prisme, pyramide",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Solide, base d’un solide, face, surface plane, surface courbe",
+          "Boule, cône, cube, cylindre, prisme, pyramide"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.04",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Identifier et représenter les différentes faces d’un prisme ou d’une pyramide",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.05",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Décrire des prismes et des pyramides à l’aide de faces, de sommets, d’arêtes",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.06",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Classifier des prismes et des pyramides",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.07",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Développer un prisme ou une pyramide",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.08",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "8",
+      "libelle": "Associer le développement de la surface",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.08.a",
+      "parent": "prim-mathematique.geo.b.08",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "d’un prisme au prisme correspondant et vice versa",
+      "ordre": 1,
+      "progression": {
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.08.b",
+      "parent": "prim-mathematique.geo.b.08",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "d’une pyramide à la pyramide correspondante et vice versa",
+      "ordre": 2,
+      "progression": {
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.08.c",
+      "parent": "prim-mathematique.geo.b.08",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "d’un polyèdre convexe au polyèdre convexe correspondant",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.v2",
+      "parent": "prim-mathematique.geo.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Sommet, arête, développement d’un solide",
+      "ordre": 902,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Sommet, arête, développement d’un solide"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.09",
+      "parent": "prim-mathematique.geo.b",
+      "type": "savoir",
+      "code": "9",
+      "libelle": "Expérimenter la relation d’Euler sur des polyèdres convexes",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.b.v3",
+      "parent": "prim-mathematique.geo.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Polyèdre, polyèdre convexe",
+      "ordre": 903,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Polyèdre, polyèdre convexe"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c",
+      "parent": "prim-mathematique.geo",
+      "type": "section",
+      "code": "C",
+      "libelle": "Figures planes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.01",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Comparer et construire des figures composées de lignes courbes fermées ou de lignes brisées fermées",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.02",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Identifier des figures planes : carré, rectangle, triangle, losange, cercle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.03",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Décrire des figures planes : carré, rectangle, triangle, losange",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.v1",
+      "parent": "prim-mathematique.geo.c",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Ligne brisée, ligne brisée fermée, ligne courbe; Figure plane, côté; Carré, cercle, rectangle, triangle, losange",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Ligne brisée, ligne brisée fermée, ligne courbe",
+          "Figure plane, côté",
+          "Carré, cercle, rectangle, triangle, losange"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.04",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Décrire des polygones convexes et non convexes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.05",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Identifier et construire des droites parallèles et des droites perpendiculaires",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.06",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Décrire des quadrilatères (parallélisme, perpendicularité, angle droit, angle aigu, angle obtus, etc.)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.07",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Classifier des quadrilatères",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.v2",
+      "parent": "prim-mathematique.geo.c",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Quadrilatère, parallélogramme, trapèze, polygone; Polygone convexe, polygone non convexe, segment; Est parallèle à; est perpendiculaire à | Symboles : //, ⊥",
+      "ordre": 902,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Quadrilatère, parallélogramme, trapèze, polygone",
+          "Polygone convexe, polygone non convexe, segment",
+          "Est parallèle à; est perpendiculaire à"
+        ],
+        "symboles": [
+          "//, ⊥"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.08",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "8",
+      "libelle": "Décrire des triangles : triangle scalène, triangle rectangle, triangle isocèle, triangle équilatéral",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.09",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "9",
+      "libelle": "Classifier des triangles",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.10",
+      "parent": "prim-mathematique.geo.c",
+      "type": "savoir",
+      "code": "10",
+      "libelle": "Décrire le cercle",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.c.v3",
+      "parent": "prim-mathematique.geo.c",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Triangle équilatéral, triangle isocèle, triangle rectangle, triangle scalène; Disque, angle au centre, diamètre, rayon, circonférence",
+      "ordre": 903,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Triangle équilatéral, triangle isocèle, triangle rectangle, triangle scalène",
+          "Disque, angle au centre, diamètre, rayon, circonférence"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d",
+      "parent": "prim-mathematique.geo",
+      "type": "section",
+      "code": "D",
+      "libelle": "Frises et dallages",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d.01",
+      "parent": "prim-mathematique.geo.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Identifier des figures isométriques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d.02",
+      "parent": "prim-mathematique.geo.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Observer et produire des régularités à l’aide de figures géométriques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d.03",
+      "parent": "prim-mathematique.geo.d",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Observer et produire des frises et des dallages",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d.03.a",
+      "parent": "prim-mathematique.geo.d.03",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "à l’aide de la réflexion",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d.03.b",
+      "parent": "prim-mathematique.geo.d.03",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "à l’aide de la translation",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d.v1",
+      "parent": "prim-mathematique.geo.d",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Frise, dallage; Réflexion, axe de réflexion, figure symétrique",
+      "ordre": 901,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Frise, dallage",
+          "Réflexion, axe de réflexion, figure symétrique"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-mathematique.geo.d.v2",
+      "parent": "prim-mathematique.geo.d",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Translation, flèche de translation",
+      "ordre": 902,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Translation, flèche de translation"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-mathematique.mes",
+      "parent": null,
+      "type": "champ",
+      "libelle": "Mesure",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "A",
+      "libelle": "Longueurs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.01",
+      "parent": "prim-mathematique.mes.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Comparer des longueurs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.02",
+      "parent": "prim-mathematique.mes.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Construire des règles",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.03",
+      "parent": "prim-mathematique.mes.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Estimer et mesurer les dimensions d’un objet à l’aide d’unités non conventionnelles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.04",
+      "parent": "prim-mathematique.mes.a",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Estimer et mesurer les dimensions d’un objet à l’aide d’unités conventionnelles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.04.a",
+      "parent": "prim-mathematique.mes.a.04",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "mètre, décimètre et centimètre",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.04.b",
+      "parent": "prim-mathematique.mes.a.04",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "mètre, décimètre, centimètre et millimètre",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.04.c",
+      "parent": "prim-mathematique.mes.a.04",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "mètre, décimètre, centimètre, millimètre et kilomètre",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.05",
+      "parent": "prim-mathematique.mes.a",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Établir des relations entre les unités de mesure de longueur",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.05.a",
+      "parent": "prim-mathematique.mes.a.05",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "mètre, décimètre, centimètre et millimètre",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.05.b",
+      "parent": "prim-mathematique.mes.a.05",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "mètre, décimètre, centimètre, millimètre et kilomètre",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.06",
+      "parent": "prim-mathematique.mes.a",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Calculer le périmètre de figures planes",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.v1",
+      "parent": "prim-mathematique.mes.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Largeur, longueur, hauteur, profondeur; Unité de mesure, centimètre, décimètre, mètre | Symboles : m, dm, cm",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Largeur, longueur, hauteur, profondeur",
+          "Unité de mesure, centimètre, décimètre, mètre"
+        ],
+        "symboles": [
+          "m, dm, cm"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.v2",
+      "parent": "prim-mathematique.mes.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Périmètre, millimètre | Symboles : mm",
+      "ordre": 902,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Périmètre, millimètre"
+        ],
+        "symboles": [
+          "mm"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.a.v3",
+      "parent": "prim-mathematique.mes.a",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Kilomètre | Symboles : km",
+      "ordre": 903,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Kilomètre"
+        ],
+        "symboles": [
+          "km"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.b",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "B",
+      "libelle": "Surfaces",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.b.01",
+      "parent": "prim-mathematique.mes.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Estimer et mesurer l’aire de surfaces",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.b.01.a",
+      "parent": "prim-mathematique.mes.b.01",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "à l’aide d’unités non conventionnelles",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.b.01.b",
+      "parent": "prim-mathematique.mes.b.01",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "à l’aide d’unités conventionnelles",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.b.v1",
+      "parent": "prim-mathematique.mes.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Surface, aire",
+      "ordre": 901,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Surface, aire"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.b.v2",
+      "parent": "prim-mathematique.mes.b",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Centimètre carré, décimètre carré, mètre carré | Symboles : m2 , dm2 , cm2",
+      "ordre": 902,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Centimètre carré, décimètre carré, mètre carré"
+        ],
+        "symboles": [
+          "m2 , dm2 , cm2"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.c",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "C",
+      "libelle": "Volumes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.c.01",
+      "parent": "prim-mathematique.mes.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Estimer et mesurer des volumes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.c.01.a",
+      "parent": "prim-mathematique.mes.c.01",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "à l’aide d’unités non conventionnelles",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.c.01.b",
+      "parent": "prim-mathematique.mes.c.01",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "à l’aide d’unités conventionnelles",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.c.v1",
+      "parent": "prim-mathematique.mes.c",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Volume",
+      "ordre": 901,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Volume"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.c.v2",
+      "parent": "prim-mathematique.mes.c",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Centimètre cube, décimètre cube, mètre cube | Symboles : m3 , dm3 , cm3",
+      "ordre": 902,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Centimètre cube, décimètre cube, mètre cube"
+        ],
+        "symboles": [
+          "m3 , dm3 , cm3"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.d",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "D",
+      "libelle": "Angles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.d.01",
+      "parent": "prim-mathematique.mes.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Comparer des angles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.d.v1",
+      "parent": "prim-mathematique.mes.d",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Angle, angle droit, angle aigu, angle obtus",
+      "ordre": 901,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Angle, angle droit, angle aigu, angle obtus"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.d.02",
+      "parent": "prim-mathematique.mes.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Estimer et mesurer des angles en degrés",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.d.v2",
+      "parent": "prim-mathematique.mes.d",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Degré, rapporteur d’angles | Symboles : ° ∠,",
+      "ordre": 902,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Degré, rapporteur d’angles"
+        ],
+        "symboles": [
+          "° ∠,"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.e",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "E",
+      "libelle": "Capacités",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.e.01",
+      "parent": "prim-mathematique.mes.e",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Estimer et mesurer des capacités à l’aide d’unités non conventionnelles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.e.02",
+      "parent": "prim-mathematique.mes.e",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Estimer et mesurer des capacités à l’aide d’unités conventionnelles",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.e.03",
+      "parent": "prim-mathematique.mes.e",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Établir des relations entre les unités de mesure (ex. : 1 L = 1000 mL, ½ L = 500 mL)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.e.v1",
+      "parent": "prim-mathematique.mes.e",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Capacité, litre, millilitre | Symboles : L, mL",
+      "ordre": 901,
+      "progression": {
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Capacité, litre, millilitre"
+        ],
+        "symboles": [
+          "L, mL"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.f",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "F",
+      "libelle": "Masses",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.f.01",
+      "parent": "prim-mathematique.mes.f",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Estimer et mesurer des masses à l’aide d’unités non conventionnelles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.f.02",
+      "parent": "prim-mathematique.mes.f",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Estimer et mesurer des masses à l’aide d’unités conventionnelles",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.f.03",
+      "parent": "prim-mathematique.mes.f",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Établir des relations entre les unités de mesure (ex. : 1 kg = 1000 g, ½ kg = 500 g)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.f.v1",
+      "parent": "prim-mathematique.mes.f",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Masse, gramme, kilogramme | Symboles : g, kg",
+      "ordre": 901,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Masse, gramme, kilogramme"
+        ],
+        "symboles": [
+          "g, kg"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.g",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "G",
+      "libelle": "Temps",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.g.01",
+      "parent": "prim-mathematique.mes.g",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Estimer et mesurer le temps à l’aide d’unités conventionnelles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.g.02",
+      "parent": "prim-mathematique.mes.g",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Établir des relations entre les unités de mesure",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.g.v1",
+      "parent": "prim-mathematique.mes.g",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Jour, heure, minute, seconde | Symboles : h, min, s, codage de l’heure : 3 h, 3 h 25 min, 03 : 25",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Jour, heure, minute, seconde"
+        ],
+        "symboles": [
+          "h, min, s, codage de l’heure : 3 h, 3 h 25 min, 03 : 25"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.g.v2",
+      "parent": "prim-mathematique.mes.g",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Cycle quotidien, cycle hebdomadaire, cycle annuel",
+      "ordre": 902,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Cycle quotidien, cycle hebdomadaire, cycle annuel"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.h",
+      "parent": "prim-mathematique.mes",
+      "type": "section",
+      "code": "H",
+      "libelle": "Températures",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.h.01",
+      "parent": "prim-mathematique.mes.h",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Estimer et mesurer des températures à l’aide d’unités conventionnelles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.mes.h.v1",
+      "parent": "prim-mathematique.mes.h",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Degré Celsius | Symboles : °C",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Degré Celsius"
+        ],
+        "symboles": [
+          "°C"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-mathematique.sta",
+      "parent": null,
+      "type": "champ",
+      "libelle": "Statistique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.01",
+      "parent": "prim-mathematique.sta",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Formuler des questions d’enquête (selon les sujets appropriés à la maturité de l’élève, l’évolution des apprentissages en français, etc.)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.02",
+      "parent": "prim-mathematique.sta",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Collecter, décrire et organiser des données (classifier ou catégoriser) à l’aide de tableaux",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.03",
+      "parent": "prim-mathematique.sta",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Interpréter des données à l’aide",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.03.a",
+      "parent": "prim-mathematique.sta.03",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "d’un tableau, d’un diagramme à bandes et d’un diagramme à pictogrammes",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.03.b",
+      "parent": "prim-mathematique.sta.03",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "d’un tableau, d’un diagramme à bandes, d’un diagramme à pictogrammes et d’un diagramme à ligne brisée",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.03.c",
+      "parent": "prim-mathematique.sta.03",
+      "type": "sous-savoir",
+      "code": "c",
+      "libelle": "d’un tableau, d’un diagramme à bandes, d’un diagramme à pictogrammes, d’un diagramme à ligne brisée et d’un diagramme circulaire",
+      "ordre": 3,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.04",
+      "parent": "prim-mathematique.sta",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Représenter des données à l’aide",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.04.a",
+      "parent": "prim-mathematique.sta.04",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "d’un tableau, d’un diagramme à bandes, d’un diagramme à pictogrammes",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.04.b",
+      "parent": "prim-mathematique.sta.04",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "d’un tableau, d’un diagramme à bandes, d’un diagramme à pictogrammes et d’un diagramme à ligne brisée",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.05",
+      "parent": "prim-mathematique.sta",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Comprendre et calculer la moyenne arithmétique",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.v1",
+      "parent": "prim-mathematique.sta",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Enquête, tableau; Diagramme à bandes, diagramme à pictogrammes",
+      "ordre": 901,
+      "progression": {
+        "prim1": "maitrise",
+        "prim2": "reinvestissement",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Enquête, tableau",
+          "Diagramme à bandes, diagramme à pictogrammes"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.v2",
+      "parent": "prim-mathematique.sta",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Diagramme à ligne brisée",
+      "ordre": 902,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Diagramme à ligne brisée"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.sta.v3",
+      "parent": "prim-mathematique.sta",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Diagramme circulaire, moyenne arithmétique",
+      "ordre": 903,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Diagramme circulaire, moyenne arithmétique"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-mathematique.pro",
+      "parent": null,
+      "type": "champ",
+      "libelle": "Probabilité",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.01",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Reconnaître, quand elle s’applique, la variabilité des résultats possibles (incertitude)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.02",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Reconnaître, quand elle s’applique, l’équiprobabilité (ex. : quantité, symétrie d’un objet [cube])",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.03",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Prendre conscience, quand elle s’applique, de l’indépendance entre les tours lors d’une expérimentation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.04",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Expérimenter des activités liées au hasard en utilisant du matériel varié (ex. : roulettes, prismes à base rectangulaire, verres, billes, punaises, dés à 6, 8 ou 12 faces)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.05",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Prédire qualitativement un résultat ou plusieurs événements en utilisant, entre autres, une droite des probabilités",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.05.a",
+      "parent": "prim-mathematique.pro.05",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "résultat certain, résultat possible ou résultat impossible",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.05.b",
+      "parent": "prim-mathematique.pro.05",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "événement plus probable, événement également probable, événement moins probable",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.06",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Distinguer la prédiction du résultat obtenu",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.07",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Utiliser des tableaux ou des diagrammes pour colliger et mettre en évidence les résultats de l’expérimentation",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.08",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "8",
+      "libelle": "Dénombrer les résultats possibles",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.08.a",
+      "parent": "prim-mathematique.pro.08",
+      "type": "sous-savoir",
+      "code": "a",
+      "libelle": "d’une expérience aléatoire simple",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.08.b",
+      "parent": "prim-mathematique.pro.08",
+      "type": "sous-savoir",
+      "code": "b",
+      "libelle": "d’une expérience aléatoire à l’aide d’un tableau, d’un diagramme en arbre",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.09",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "9",
+      "libelle": "Comparer qualitativement la probabilité théorique ou fréquentielle que des événements se produisent",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.10",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "10",
+      "libelle": "Reconnaître qu’une probabilité se situe entre 0 et 1",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.11",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "11",
+      "libelle": "Utiliser la notation fractionnaire, la notation décimale ou le pourcentage pour quantifier une probabilité",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.12",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "12",
+      "libelle": "Comparer des résultats d’une expérience aléatoire aux résultats théoriques connus",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.13",
+      "parent": "prim-mathematique.pro",
+      "type": "savoir",
+      "code": "13",
+      "libelle": "Simuler des expériences aléatoires avec ou sans l’aide de la technologie",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-mathematique.pro.v1",
+      "parent": "prim-mathematique.pro",
+      "type": "vocabulaire",
+      "libelle": "Vocabulaire : Hasard, expérience aléatoire, chance, dénombrement, diagramme en arbre; Résultat certain, résultat possible, résultat impossible; Événement, événement probable, également probable, plus probable, moins probable,; probabilité",
+      "ordre": 901,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "vocabulaire": [
+          "Hasard, expérience aléatoire, chance, dénombrement, diagramme en arbre",
+          "Résultat certain, résultat possible, résultat impossible",
+          "Événement, événement probable, également probable, plus probable, moins probable,",
+          "probabilité"
+        ],
+        "symboles": []
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-mathematique-primaire.pdf",
+        "page": 21
+      }
+    }
+  ]
+}

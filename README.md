@@ -16,7 +16,7 @@ Base de données du Programme de formation de l'école québécoise (PFEQ), stru
 | `reinvestissement` | L'élève réutilise | zone grisée |
 | `prescrit` | Au programme cette année, sans progression détaillée | — |
 
-  Un noeud sans `progression` hérite des niveaux de son parent.
+  Un noeud sans `progression` : ses années se déduisent de ses enfants s'il en a, sinon de son parent.
 - Les niveaux vont de `presco4` à `sec5`.
 - `libelle` reprend la formulation du Ministère **mot pour mot**. Chaque noeud pointe vers son PDF et sa page (`source`).
 - Les `id` sont stables : ne jamais modifier un id publié (les exercices et les résultats des élèves s'y rattachent).
@@ -33,4 +33,16 @@ scripts/build_<programme>.py
 
 | Programme | Fichier | Contenu |
 |---|---|---|
+| Mathématique (prim1-prim6) | `data/primaire/mathematique/mathematique.json` | 5 champs, 3 sous-champs, 23 sections, 143 savoirs, 84 précisions, 42 blocs de vocabulaire et symboles, chacun avec sa progression année par année; 3 compétences avec pondérations; 10 critères |
 | Histoire du Québec et du Canada (sec3-sec4) | `data/secondaire/univers-social/histoire-quebec-canada.json` | 8 périodes, 103 thèmes, 428 connaissances, 24 concepts particuliers, 5 concepts communs, 4 critères, 7 opérations intellectuelles |
+
+## Reconstruire un fichier
+
+Les scripts lisent le PDF officiel (pas une copie retapée), ce qui permet de refaire la conversion si le Ministère publie une mise à jour.
+
+- `scripts/extract_pda.py` : lecteur générique des tableaux de Progression des apprentissages. Il lit la géométrie du PDF (flèches et étoiles sont des images, le réinvestissement est une case bleue), parce que l'extraction de texte seule perd ces symboles.
+- Dépendances : Python 3, `pdfplumber`, `Pillow`, et `pdftoppm` (poppler).
+
+```
+python3 scripts/build_mathematique_primaire.py PFEQ-progression-apprentissages-mathematique-primaire.pdf data/primaire/mathematique/mathematique.json
+```
