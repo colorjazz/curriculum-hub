@@ -1,0 +1,1188 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "sec-education-financiere",
+    "titre": "Éducation financière",
+    "domaine": "Univers social",
+    "discipline": "Éducation financière",
+    "ordre": "secondaire",
+    "cycle": 2,
+    "niveaux": [
+      "sec5"
+    ],
+    "sources": [
+      {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "driveId": "1IWZ_qZ1sv3cY7kyE0RFIQaim_gVoMAew",
+        "role": "programme"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-education-financiere.pdf",
+        "driveId": "1wJ3XMxTo1J4KubM3288wcUpL8gslbwWQ",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "sec-education-financiere.comp1",
+      "numero": 1,
+      "enonce": "Prendre position sur un enjeu financier",
+      "ponderation": {
+        "sec5": 100
+      },
+      "criteres": [
+        "sec-education-financiere.crit1",
+        "sec-education-financiere.crit2"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "sec-education-financiere.crit1",
+      "libelle": "Maîtrise des connaissances",
+      "description": "Connaissances présentées dans les sections Précision des apprentissages"
+    },
+    {
+      "id": "sec-education-financiere.crit2",
+      "libelle": "Justification appropriée du choix",
+      "description": "Explication qui présente des avantages de l’option choisie et des inconvénients des autres options associées à la situation."
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "enjeu",
+      "etiquette": "Enjeu financier",
+      "evaluable": true
+    },
+    {
+      "type": "concept",
+      "etiquette": "Concept",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "connaissance",
+      "etiquette": "Connaissance",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "sec-education-financiere.e1",
+      "parent": null,
+      "type": "enjeu",
+      "libelle": "Consommer des biens et des services",
+      "ordre": 1,
+      "progression": {
+        "sec5": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.c1",
+      "parent": "sec-education-financiere.e1",
+      "type": "concept",
+      "libelle": "consommation",
+      "ordre": 901,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.c2",
+      "parent": "sec-education-financiere.e1",
+      "type": "concept",
+      "libelle": "endettement",
+      "ordre": 902,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.c3",
+      "parent": "sec-education-financiere.e1",
+      "type": "concept",
+      "libelle": "épargne",
+      "ordre": 903,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.c4",
+      "parent": "sec-education-financiere.e1",
+      "type": "concept",
+      "libelle": "pouvoir d’achat",
+      "ordre": 904,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01",
+      "parent": "sec-education-financiere.e1",
+      "type": "section",
+      "code": "1",
+      "libelle": "Phénomène de la consommation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.a",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des facteurs influant sur les choix de consommation (ex. : âge, sexe, revenu)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.b",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer certaines raisons pour lesquelles les habitudes de consommation peuvent changer (ex. : contexte socioéconomique, nouvelles technologies, influence des pairs, valeurs personnelles)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.c",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Nommer des ressources qui présentent de l’information ou des points de vue sur les biens et les services (ex. : sites Web, forums de discussion, revues spécialisées, émissions d’affaires publiques)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.d",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer comment s’établit le processus de fixation des prix : selon le principe de l’offre et de la demande",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.e",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Nommer des dépenses fixes et des dépenses variables (ex. : logement et assurances, alimentation et loisirs)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.f",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Indiquer des raisons pour lesquelles l’État impose des taxes (ex. : financement des services publics, redistribution des revenus)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.g",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Nommer des taxes liées à la consommation (ex. : taxe sur les produits et les services [TPS], taxe de vente du Québec [TVQ], taxe d’accise)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.h",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "h",
+      "libelle": "Nommer des biens et des services non assujettis à la TPS et à la TVQ (ex. : livres [exemption de la TVQ seulement], médicaments délivrés sur ordonnance, produits alimentaires de base, services d’enseignement, services médicaux, services dentaires)",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s01.i",
+      "parent": "sec-education-financiere.e1.s01",
+      "type": "connaissance",
+      "code": "i",
+      "libelle": "Indiquer les éléments à considérer pour établir une planification budgétaire : revenus, dépenses",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02",
+      "parent": "sec-education-financiere.e1",
+      "type": "section",
+      "code": "2",
+      "libelle": "Droits, responsabilités et recours",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02.a",
+      "parent": "sec-education-financiere.e1.s02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des droits des consommateurs (ex. : exiger le respect de la Politique d’exactitude des prix, obtenir le respect des garanties)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02.b",
+      "parent": "sec-education-financiere.e1.s02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des responsabilités des consommateurs (ex. : protéger ses renseignements personnels, respecter les clauses d’un contrat, conserver les factures et les preuves d’achat)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02.c",
+      "parent": "sec-education-financiere.e1.s02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des domaines régis par les lois en vigueur au Québec (ex. : contrats relatifs aux biens et aux services, contrats de crédit, garanties, pratiques de commerce au Québec, achats effectués auprès d’un commerçant itinérant)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02.d",
+      "parent": "sec-education-financiere.e1.s02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Décrire le rôle d’organismes pouvant renseigner les consommateurs sur leurs droits et leurs obligations (ex. : le rôle de l’Office de la protection du consommateur est d’informer les consommateurs de leurs droits et de leurs responsabilités; le rôle de la Régie du logement est d’informer les propriétaires et les locataires de leurs droits et de leurs responsabilités et de décider des litiges en matière de bail résidentiel; le rôle des associations de consommateurs est d’informer les consommateurs sur leurs droits et leurs responsabilités)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02.e",
+      "parent": "sec-education-financiere.e1.s02",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer des recours mis à la disposition des consommateurs et des commerçants pour faire valoir leurs droits (ex. : service à la clientèle, ombudsman, mise en demeure, Cour des petites créances)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02.f",
+      "parent": "sec-education-financiere.e1.s02",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Indiquer un des principaux droits du commerçant : établir des règles d’échange et de remboursement",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s02.g",
+      "parent": "sec-education-financiere.e1.s02",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Indiquer certaines responsabilités du commerçant (ex. : respecter les règles d’échange et de remboursement établies ainsi que les garanties offertes, afficher les prix ou appliquer la Politique d’exactitude des prix, assurer le consommateur de la confidentialité des transactions)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03",
+      "parent": "sec-education-financiere.e1",
+      "type": "section",
+      "code": "3",
+      "libelle": "Crédit à la consommation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.a",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer la principale raison invoquée pour utiliser le crédit : se procurer immédiatement un bien ou un service en différant le paiement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.b",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Identifier certains éléments pris en compte pour déterminer l’admissibilité au crédit (ex. : revenus, stabilité d’emploi, niveau d’endettement)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.c",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Expliquer la fonction du dossier de crédit : présenter les antécédents d’un consommateur en matière de crédit",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.d",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Donner des renseignements contenus dans le dossier de crédit (ex. : renseignements personnels, renseignements sur le crédit, renseignements bancaires)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.e",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer des situations dans lesquelles une caution peut être demandée (ex. : premier emprunt, absence de dossier de crédit, insolvabilité, location d’un logement)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.f",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Expliquer le principal engagement de la personne qui sert de caution : payer à la place de l’emprunteur advenant un défaut de paiement",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.g",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Décrire des risques associés à l’utilisation du crédit (ex. : intérêts élevés sur le solde des cartes de crédit, accumulation de dettes, difficulté d’accès au crédit, baisse de la cote de crédit, effets sur la santé)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.h",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "h",
+      "libelle": "Nommer les principaux types de contrats de crédit : les contrats de crédit variable, tels que la carte de crédit, la marge de crédit; les contrats de prêt d’argent, tels que le prêt personnel; les contrats assortis d’un crédit, tels que la vente à tempérament",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.i",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "i",
+      "libelle": "Indiquer des renseignements devant figurer sur les contrats de crédit (ex. : date et montant des paiements, coût d’emprunt)",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s03.j",
+      "parent": "sec-education-financiere.e1.s03",
+      "type": "connaissance",
+      "code": "j",
+      "libelle": "Indiquer certains droits et responsabilités du consommateur qui souscrit à un contrat de crédit variable (ex. : bénéficier du bien et du service immédiatement, payer les mensualités)",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s04",
+      "parent": "sec-education-financiere.e1",
+      "type": "section",
+      "code": "4",
+      "libelle": "Rôles de la publicité",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s04.a",
+      "parent": "sec-education-financiere.e1.s04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des objectifs de la publicité (ex. : informer, sensibiliser, changer des comportements, susciter des besoins)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s04.b",
+      "parent": "sec-education-financiere.e1.s04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nommer des lois qui encadrent des pratiques commerciales ainsi que la publicité (ex. : Loi sur la protection du consommateur, Loi sur l’emballage et l’étiquetage des produits de consommation, Loi sur les agents de voyages)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s05",
+      "parent": "sec-education-financiere.e1",
+      "type": "section",
+      "code": "5",
+      "libelle": "Épargne personnelle",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s05.a",
+      "parent": "sec-education-financiere.e1.s05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Donner des raisons d’épargner (ex. : accroître ses choix de consommation, réaliser des projets, constituer une réserve en cas d’imprévus)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e1.s05.b",
+      "parent": "sec-education-financiere.e1.s05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des affectations de l’épargne (ex. : compte d’épargne, plan d’épargne tel que le régime enregistré d’épargne-retraite)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2",
+      "parent": null,
+      "type": "enjeu",
+      "libelle": "Intégrer le monde du travail",
+      "ordre": 2,
+      "progression": {
+        "sec5": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.c1",
+      "parent": "sec-education-financiere.e2",
+      "type": "concept",
+      "libelle": "imposition",
+      "ordre": 901,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.c2",
+      "parent": "sec-education-financiere.e2",
+      "type": "concept",
+      "libelle": "rémunération",
+      "ordre": 902,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.c3",
+      "parent": "sec-education-financiere.e2",
+      "type": "concept",
+      "libelle": "travail",
+      "ordre": 903,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01",
+      "parent": "sec-education-financiere.e2",
+      "type": "section",
+      "code": "1",
+      "libelle": "Règles relatives au travail",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.a",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Nommer les principales lois qui encadrent les normes du travail : Loi sur les normes du travail, Code canadien du travail",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.b",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nommer des secteurs encadrés par le Code canadien du travail (ex. : télécommunications, fonction publique fédérale)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.c",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des dispositions de la Loi sur les normes du travail (ex. : salaire minimum, durée du travail, jours fériés, chômés et payés, congés annuels payés, travail des enfants)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.d",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des avantages sociaux dont peut bénéficier un salarié (ex. : vacances, congés payés, assurances collectives)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.e",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Expliquer certains droits des travailleurs garantis par la Charte des droits et libertés de la personne (ex. : non-discrimination à l’embauche, période de probation, conditions de renvoi)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.f",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Indiquer des responsabilités du travailleur (ex. : devoir de discrétion, devoir de loyauté)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.g",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Décrire le rôle d’organismes assurant l’application des lois et des règlements sur le travail (ex. : la Commission des relations du travail encadre notamment le droit d’association, l’accréditation et l’établissement des conventions collectives; la Commission de la santé et de la sécurité du travail est responsable de la prévention et de l’inspection sur les lieux de travail ainsi que de l’indemnisation et de la réadaptation des travailleurs)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s01.h",
+      "parent": "sec-education-financiere.e2.s01",
+      "type": "connaissance",
+      "code": "h",
+      "libelle": "Décrire certains rôles d’un syndicat (ex. : représenter les travailleurs auprès de l’employeur, assurer l’application de la convention collective)",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s02",
+      "parent": "sec-education-financiere.e2",
+      "type": "section",
+      "code": "2",
+      "libelle": "Rémunération",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s02.a",
+      "parent": "sec-education-financiere.e2.s02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer les principales composantes d’un bulletin de paie : salaire, durée du travail, déductions",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s02.b",
+      "parent": "sec-education-financiere.e2.s02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nommer des retenues à la source (ex. : impôt sur le revenu, cotisation au Régime de rentes du Québec, cotisation au Régime québécois d’assurance parentale, cotisation à l’assurance-emploi, cotisation syndicale)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s02.c",
+      "parent": "sec-education-financiere.e2.s02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des sources de revenu dans la planification budgétaire (ex. : revenus d’emploi, cadeaux)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s02.d",
+      "parent": "sec-education-financiere.e2.s02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer le principal objectif de l’équité salariale : garantir un salaire égal pour un travail équivalent sans égard au sexe",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s03",
+      "parent": "sec-education-financiere.e2",
+      "type": "section",
+      "code": "3",
+      "libelle": "Impôt sur le revenu",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s03.a",
+      "parent": "sec-education-financiere.e2.s03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Donner des raisons pour lesquelles l’État prélève des impôts (ex. : financement des services publics, redistribution des revenus)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s03.b",
+      "parent": "sec-education-financiere.e2.s03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer sur quelle base est établi le taux d’imposition d’un contribuable : les tranches de revenu imposable",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s03.c",
+      "parent": "sec-education-financiere.e2.s03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer la fonction de la déclaration de revenus : divulguer les revenus à transmettre annuellement aux gouvernements fédéral et provincial",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s04",
+      "parent": "sec-education-financiere.e2",
+      "type": "section",
+      "code": "4",
+      "libelle": "Assurance-emploi",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s04.a",
+      "parent": "sec-education-financiere.e2.s04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer ce qui caractérise le chômage : situation d’une personne sans emploi qui a la capacité de travailler et qui souhaite le faire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s04.b",
+      "parent": "sec-education-financiere.e2.s04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Expliquer la fonction de la prestation d’assurance-emploi : offrir un revenu d’appoint temporaire aux personnes admissibles",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s04.c",
+      "parent": "sec-education-financiere.e2.s04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des critères d’admissibilité à la prestation d’assurance-emploi (ex. : avoir occupé un emploi assurable, avoir travaillé un nombre d’heures déterminé selon la région économique, ne pas être responsable de la perte de l’emploi)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s05",
+      "parent": "sec-education-financiere.e2",
+      "type": "section",
+      "code": "5",
+      "libelle": "Conciliation études-travail",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s05.a",
+      "parent": "sec-education-financiere.e2.s05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des avantages et des inconvénients liés au fait de travailler pendant les études (ex. : gain d’expérience, accès au marché du travail facilité après les études, risque de difficultés scolaires, décrochage scolaire)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s05.b",
+      "parent": "sec-education-financiere.e2.s05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Donner certaines façons de concilier les études et le travail (ex. : limiter le nombre d’heures, occuper un travail saisonnier)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s05.c",
+      "parent": "sec-education-financiere.e2.s05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des incidences économiques possibles du fait de ne pas obtenir de diplôme (ex. : revenu annuel moins élevé, précarité)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s05.d",
+      "parent": "sec-education-financiere.e2.s05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer l’objectif du Programme études-travail de l’Aide financière aux études : permettre à des étudiants ayant une situation financière précaire d’obtenir un emploi dans leur établissement d’enseignement",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s06",
+      "parent": "sec-education-financiere.e2",
+      "type": "section",
+      "code": "6",
+      "libelle": "Fraude fiscale",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s06.a",
+      "parent": "sec-education-financiere.e2.s06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Décrire certaines formes de fraude fiscale (ex. : travail au noir, vente illicite de biens et de services, omission de percevoir ou de payer les taxes)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e2.s06.b",
+      "parent": "sec-education-financiere.e2.s06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Expliquer certaines conséquences de la fraude fiscale (ex. : perte de revenus pour l’État, iniquité entre les contribuables, absence de protection pour le consommateur ou le travailleur, pénalités, accusations criminelles)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3",
+      "parent": null,
+      "type": "enjeu",
+      "libelle": "Poursuivre des études",
+      "ordre": 3,
+      "progression": {
+        "sec5": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.c1",
+      "parent": "sec-education-financiere.e3",
+      "type": "concept",
+      "libelle": "financement",
+      "ordre": 901,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.c2",
+      "parent": "sec-education-financiere.e3",
+      "type": "concept",
+      "libelle": "formation",
+      "ordre": 902,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.c3",
+      "parent": "sec-education-financiere.e3",
+      "type": "concept",
+      "libelle": "qualification",
+      "ordre": 903,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s01",
+      "parent": "sec-education-financiere.e3",
+      "type": "section",
+      "code": "1",
+      "libelle": "Perspectives d’emploi",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s01.a",
+      "parent": "sec-education-financiere.e3.s01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer les principaux critères d’établissement du salaire : qualifications, compétences, fonctions, responsabilités, rendement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s01.b",
+      "parent": "sec-education-financiere.e3.s01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nommer des types de rémunération (ex. : salaire horaire, commission, pourboire)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s01.c",
+      "parent": "sec-education-financiere.e3.s01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des stratégies de recherche d’emploi (ex. : consultation d’offres d’emploi, visite chez des employeurs, utilisation des réseaux existants)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s01.d",
+      "parent": "sec-education-financiere.e3.s01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Nommer des organismes d’aide à la recherche d’emploi (ex. : carrefours jeunesse-emploi, Emploi-Québec)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s02",
+      "parent": "sec-education-financiere.e3",
+      "type": "section",
+      "code": "2",
+      "libelle": "Coûts liés aux études",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s02.a",
+      "parent": "sec-education-financiere.e3.s02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des modes de financement des études (ex. : travail, prêt étudiant, prêt personnel, bourse d’études, aide parentale, régime enregistré d’épargne-études)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s02.b",
+      "parent": "sec-education-financiere.e3.s02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Donner des facteurs de variabilité des frais d’inscription et des droits de scolarité (ex. : niveau d’enseignement, programme choisi, emplacement de l’établissement)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s02.c",
+      "parent": "sec-education-financiere.e3.s02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des dépenses inhérentes à la poursuite des études dont il faut tenir compte dans la planification budgétaire (ex. : droits de scolarité, matériel scolaire, transport, logement)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s03",
+      "parent": "sec-education-financiere.e3",
+      "type": "section",
+      "code": "3",
+      "libelle": "Financement des études secondaires en formation professionnelle et des études postsecondaires",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s03.a",
+      "parent": "sec-education-financiere.e3.s03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer la principale responsabilité associée à l’obtention d’un prêt étudiant : rembourser le prêt selon les modalités convenues",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s03.b",
+      "parent": "sec-education-financiere.e3.s03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des lieux où l’on peut obtenir de l’aide financière pour la poursuite des études (ex. Aide financière aux études du gouvernement du Québec, institutions financières, organismes à but non lucratif, fondations)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s03.c",
+      "parent": "sec-education-financiere.e3.s03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Décrire la principale caractéristique d’un prêt émis par l’Aide financière aux études du gouvernement du Québec : la prise en charge, par le gouvernement, des intérêts associés au prêt pendant les études",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s03.d",
+      "parent": "sec-education-financiere.e3.s03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des conditions d’admissibilité au Programme de prêts et bourses de l’Aide financière aux études (ex. : études à temps plein, limite d’endettement non atteinte, ressources financières insuffisantes pour la poursuite des études)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-education-financiere.e3.s03.e",
+      "parent": "sec-education-financiere.e3.s03",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Décrire la manière dont est calculé le montant d’aide financière accordée par le gouvernement : les contributions de l’étudiant, de ses parents ou de son conjoint sont soustraites des dépenses admises",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-education-financiere-secondaire.pdf",
+        "page": 22
+      }
+    }
+  ]
+}

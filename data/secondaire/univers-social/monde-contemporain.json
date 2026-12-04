@@ -1,0 +1,2476 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "sec-monde-contemporain",
+    "titre": "Monde contemporain (2 unités)",
+    "domaine": "Univers social",
+    "discipline": "Monde contemporain",
+    "ordre": "secondaire",
+    "cycle": 2,
+    "niveaux": [
+      "sec5"
+    ],
+    "anneePublication": 2017,
+    "sources": [
+      {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "driveId": "1TuBIHxvJSvKYXLLRVYJSiLaTJtJ7b9hk",
+        "role": "precision"
+      },
+      {
+        "fichier": "PFEQ-monde-contemporain-2-unites-secondaire.pdf",
+        "driveId": "1HIuZmj79gAKkMfcrevvLz5WJdIdd75x3",
+        "role": "programme"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-monde-contemporain-secondaire.pdf",
+        "driveId": "1h327ef_UPEmwMVIFiVj7wjwkFH7x5dLo",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "sec-monde-contemporain.comp1",
+      "numero": 1,
+      "enonce": "Interpréter un problème du monde contemporain",
+      "criteres": [
+        "sec-monde-contemporain.crit1",
+        "sec-monde-contemporain.crit2",
+        "sec-monde-contemporain.crit3"
+      ]
+    },
+    {
+      "id": "sec-monde-contemporain.comp2",
+      "numero": 2,
+      "enonce": "Prendre position sur un enjeu du monde contemporain",
+      "criteres": [
+        "sec-monde-contemporain.crit1",
+        "sec-monde-contemporain.crit2",
+        "sec-monde-contemporain.crit4"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "sec-monde-contemporain.crit1",
+      "libelle": "Maîtrise des connaissances ciblées à l’intérieur du contenu de formation du programme"
+    },
+    {
+      "id": "sec-monde-contemporain.crit2",
+      "libelle": "Utilisation appropriée de connaissances",
+      "description": "Réalisation des opérations intellectuelles",
+      "savoirFaire": [
+        "sec-monde-contemporain.op1",
+        "sec-monde-contemporain.op2",
+        "sec-monde-contemporain.op3",
+        "sec-monde-contemporain.op4",
+        "sec-monde-contemporain.op5",
+        "sec-monde-contemporain.op6",
+        "sec-monde-contemporain.op7"
+      ]
+    },
+    {
+      "id": "sec-monde-contemporain.crit3",
+      "libelle": "Rigueur du raisonnement",
+      "description": "Explication d’un problème du monde contemporain"
+    },
+    {
+      "id": "sec-monde-contemporain.crit4",
+      "libelle": "Expression d’une opinion fondée",
+      "description": "Argumentation permettant de défendre une position sur un enjeu du monde contemporain"
+    },
+    {
+      "id": "sec-monde-contemporain.crit5",
+      "libelle": "Techniques utilisées en monde contemporain",
+      "auBulletin": false
+    }
+  ],
+  "savoirFaire": [
+    {
+      "id": "sec-monde-contemporain.op1",
+      "libelle": "Situer dans le temps et dans l’espace"
+    },
+    {
+      "id": "sec-monde-contemporain.op2",
+      "libelle": "Établir des faits"
+    },
+    {
+      "id": "sec-monde-contemporain.op3",
+      "libelle": "Caractériser une réalité liée à un problème mondial"
+    },
+    {
+      "id": "sec-monde-contemporain.op4",
+      "libelle": "Établir des comparaisons"
+    },
+    {
+      "id": "sec-monde-contemporain.op5",
+      "libelle": "Déterminer des facteurs explicatifs et des conséquences"
+    },
+    {
+      "id": "sec-monde-contemporain.op6",
+      "libelle": "Mettre en relation des faits"
+    },
+    {
+      "id": "sec-monde-contemporain.op7",
+      "libelle": "Établir des liens de causalité"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "theme",
+      "etiquette": "Thème",
+      "evaluable": true
+    },
+    {
+      "type": "concept",
+      "etiquette": "Concept prescrit",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "sous-section",
+      "etiquette": "Sous-section",
+      "evaluable": true
+    },
+    {
+      "type": "connaissance",
+      "etiquette": "Connaissance",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "sec-monde-contemporain.t1",
+      "parent": null,
+      "type": "theme",
+      "libelle": "Population",
+      "ordre": 1,
+      "progression": {
+        "sec5": "prescrit"
+      },
+      "attributs": {
+        "angleEntree": "L’intensification des mouvements migratoires",
+        "enjeux": [
+          "Migrations et monde du travail",
+          "Gestion de l’expansion urbaine"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c1",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "culture",
+      "ordre": 901,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c2",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "délocalisation",
+      "ordre": 902,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c3",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "diaspora",
+      "ordre": 903,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c4",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "interdépendance",
+      "ordre": 904,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c5",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "migration",
+      "ordre": 905,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c6",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "mondialisation",
+      "ordre": 906,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c7",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "pouvoir",
+      "ordre": 907,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c8",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "réseau",
+      "ordre": 908,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.c9",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "concept",
+      "libelle": "urbanisation",
+      "ordre": 909,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "section",
+      "code": "1",
+      "libelle": "Population mondiale",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.01",
+      "parent": "sec-monde-contemporain.t1.s01",
+      "type": "sous-section",
+      "code": "1.1",
+      "libelle": "Répartition de la population",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.01.a",
+      "parent": "sec-monde-contemporain.t1.s01.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Situer, sur une carte du monde, les grands foyers de population : Asie de l’Est et du Sud-Est, Asie du Sud, Europe, nord-est des États-Unis, Golfe de Guinée, sud-est du Brésil",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.01.b",
+      "parent": "sec-monde-contemporain.t1.s01.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Décrire la répartition de la population mondiale : elle est majoritairement urbaine; elle vit principalement dans les pays en développement; elle est concentrée en zone intertropicale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.02",
+      "parent": "sec-monde-contemporain.t1.s01",
+      "type": "sous-section",
+      "code": "1.2",
+      "libelle": "Changements démographiques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.02.a",
+      "parent": "sec-monde-contemporain.t1.s01.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Donner les principales caractéristiques démographiques des pays en développement : taux de mortalité à la baisse, taux de fécondité à la baisse, espérance de vie en hausse, stabilisation de la croissance, migration internationale en hausse",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.02.b",
+      "parent": "sec-monde-contemporain.t1.s01.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Donner des caractéristiques démographiques des populations des pays développés (ex. : baisse du taux de natalité, vieillissement de la population, migration internationale en hausse)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.02.c",
+      "parent": "sec-monde-contemporain.t1.s01.02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer le principal facteur qui explique un taux d’accroissement naturel négatif : taux de fécondité sous le seuil de remplacement",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s01.02.d",
+      "parent": "sec-monde-contemporain.t1.s01.02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer ce qui explique l’accroissement de la population : adoption de politiques natalistes, adoption de mesures facilitant l’immigration, amélioration des soins de santé",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "section",
+      "code": "2",
+      "libelle": "Mouvements migratoires",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.01",
+      "parent": "sec-monde-contemporain.t1.s02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Migration",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.01.a",
+      "parent": "sec-monde-contemporain.t1.s02.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer ce qui caractérise une migration : déplacement de population à l’intérieur d’un pays ou d’un pays vers un autre; établissement permanent",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.01.b",
+      "parent": "sec-monde-contemporain.t1.s02.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Donner des caractéristiques des migrants (ex. : majoritairement jeunes, principalement originaires de pays en développement, population masculine en âge de travailler)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.01.c",
+      "parent": "sec-monde-contemporain.t1.s02.01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Situer, sur une carte du monde, les principaux flux migratoires à l’échelle mondiale (ex. : de l’Amérique latine vers l’Amérique du Nord, de l’Afrique du Nord vers l’ouest de l’Europe)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.01.d",
+      "parent": "sec-monde-contemporain.t1.s02.01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer ce qui explique l’intensification des migrations à l’échelle mondiale (ex. : développement des infrastructures de transport et des moyens de communication, mondialisation de l’économie, changements climatiques, contexte politique)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.01.e",
+      "parent": "sec-monde-contemporain.t1.s02.01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer des raisons qui influencent le choix d’un pays d’accueil (ex. : proximité géographique, diaspora, liens coloniaux, caractéristiques culturelles, telles que la langue)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.02",
+      "parent": "sec-monde-contemporain.t1.s02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Motifs de migration",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.02.a",
+      "parent": "sec-monde-contemporain.t1.s02.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer les principaux motifs de migration : amélioration de la situation économique, réunification des familles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.02.b",
+      "parent": "sec-monde-contemporain.t1.s02.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer ce qui permet d’obtenir le statut de réfugié : menace à la sécurité, persécution d’ordre ethnique ou religieux, catastrophe naturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.02.c",
+      "parent": "sec-monde-contemporain.t1.s02.02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des droits établis par la Convention de Genève pour les réfugiés (ex. : droit à l’asile, droit à l’éducation, droit au travail, droit à la liberté de circulation)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.02.d",
+      "parent": "sec-monde-contemporain.t1.s02.02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Nommer des conflits à l’origine de mouvements migratoires (ex. : révolution cubaine, génocide au Rwanda, guérilla en Colombie, guerre du Kosovo, conflit armé au Darfour)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.03",
+      "parent": "sec-monde-contemporain.t1.s02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réseaux internationaux d’immigration clandestine",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.03.a",
+      "parent": "sec-monde-contemporain.t1.s02.03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer ce qui explique la mise en place de réseaux internationaux (ex. : exigences des pays d’accueil, resserrement du contrôle des frontières, contexte socioéconomique des pays d’origine, proximité d’un pays développé)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s02.03.b",
+      "parent": "sec-monde-contemporain.t1.s02.03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer ce qui facilite l’immigration clandestine (ex. : présence de réseaux internationaux, perméabilité des frontières)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s03",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "section",
+      "code": "3",
+      "libelle": "Politiques d’immigration",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s03.a",
+      "parent": "sec-monde-contemporain.t1.s03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Donner des critères de sélection des immigrants (ex. : formation, capacité d’investissement, connaissance de la langue officielle)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s03.b",
+      "parent": "sec-monde-contemporain.t1.s03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des mesures mises en œuvre pour recruter des travailleurs qualifiés (ex. : organisation de missions à l’étranger, accélération du processus d’immigration)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s03.c",
+      "parent": "sec-monde-contemporain.t1.s03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des mesures mises en œuvre pour intégrer les immigrants (ex. : cours de langue, aide à la recherche de logement, services d’intégration à l’emploi)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "section",
+      "code": "4",
+      "libelle": "Migration et monde du travail",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.01",
+      "parent": "sec-monde-contemporain.t1.s04",
+      "type": "sous-section",
+      "code": "4.1",
+      "libelle": "Main-d’œuvre immigrante",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.01.a",
+      "parent": "sec-monde-contemporain.t1.s04.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des raisons qui incitent des pays à favoriser la venue de travailleurs immigrants (ex. : manque de main-d’œuvre dans certains secteurs d’activité économique, tels que l’exploitation pétrolière ou les cultures fruitières et maraîchères, vieillissement de la population)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.01.b",
+      "parent": "sec-monde-contemporain.t1.s04.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des difficultés auxquelles font face les immigrants lors de la recherche d’emploi (ex. : maîtrise de la langue, connaissance des critères d’emploi)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.01.c",
+      "parent": "sec-monde-contemporain.t1.s04.01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des avantages pour les immigrants d’occuper un emploi (ex. : apprentissage de la langue, intégration sociale)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.02",
+      "parent": "sec-monde-contemporain.t1.s04",
+      "type": "sous-section",
+      "code": "4.2",
+      "libelle": "Politiques d’emploi",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.02.a",
+      "parent": "sec-monde-contemporain.t1.s04.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer ce qui restreint les possibilités d’emploi de travailleurs immigrants qualifiés dans les pays d’accueil (ex. : reconnaissance des diplômes et des compétences par les ordres professionnels, formation insuffisante pour les normes du pays d’accueil)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.02.b",
+      "parent": "sec-monde-contemporain.t1.s04.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des mesures mises en œuvre pour pallier les difficultés liées à la reconnaissance des diplômes (ex. : adoption d'un système de reconnaissance des acquis et uniformisation des normes professionnelles à l’échelle internationale; établissement d’ententes intergouvernementales)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.02.c",
+      "parent": "sec-monde-contemporain.t1.s04.02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des ententes pour favoriser la mobilité de la main-d’œuvre (ex. : équivalence des diplômes émis par les pays de l’Union européenne, reconnaissance des qualifications professionnelles entre l’Espagne et le Québec)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.02.d",
+      "parent": "sec-monde-contemporain.t1.s04.02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des mesures mises en œuvre par certains États pour favoriser l’intégration d’immigrants (ex. : adoption de politiques de discrimination positive; assouplissement des règles de reconnaissance des qualifications professionnelles; octroi de subventions aux entreprises pour le recrutement de maind’œuvre immigrante)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.03",
+      "parent": "sec-monde-contemporain.t1.s04",
+      "type": "sous-section",
+      "code": "4.3",
+      "libelle": "Économies parallèles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.03.a",
+      "parent": "sec-monde-contemporain.t1.s04.03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des raisons qui incitent des entrepreneurs à recourir à des travailleurs immigrants en situation irrégulière (ex. : non-réglementation des conditions salariales et de travail, réduction des charges sociales)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.03.b",
+      "parent": "sec-monde-contemporain.t1.s04.03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des conséquences économiques pour les sociétés où se trouvent des travailleurs immigrants en situation irrégulière (ex. : moins d’emplois disponibles sur le marché, perte de revenus pour l’État)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.03.c",
+      "parent": "sec-monde-contemporain.t1.s04.03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des secteurs d’activité économique où se trouvent des travailleurs immigrants en situation irrégulière (ex. : travail domestique, cultures maraîchères et fruitières)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s04.03.d",
+      "parent": "sec-monde-contemporain.t1.s04.03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Donner des caractéristiques des conditions de travail des travailleurs immigrants en situation irrégulière (ex. : pas de sécurité d’emploi ni de protection sociale, non-respect des normes du travail par les employeurs)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s05",
+      "parent": "sec-monde-contemporain.t1",
+      "type": "section",
+      "code": "5",
+      "libelle": "Organisation des territoires urbains",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s05.a",
+      "parent": "sec-monde-contemporain.t1.s05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer la proportion de la population urbaine par rapport à la population mondiale : depuis 2008, plus de la moitié",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s05.b",
+      "parent": "sec-monde-contemporain.t1.s05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer l’importance des migrations pour les pays développés : premier facteur de croissance urbaine",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s05.c",
+      "parent": "sec-monde-contemporain.t1.s05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer le principal effet des migrations internes sur l’organisation des villes dans les pays en développement : formation de bidonvilles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s05.d",
+      "parent": "sec-monde-contemporain.t1.s05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des raisons qui expliquent le choix des villes comme destination des migrants (ex. : possibilités d’emploi, concentration de services de santé et d’éducation, structures d’accueil, présence d’une diaspora)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s05.e",
+      "parent": "sec-monde-contemporain.t1.s05",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Donner des caractéristiques de quartiers occupés majoritairement par des migrants (ex. : quartiers défavorisés sur le plan économique, concentration de minorités culturelles, formation de quartiers ethniques dans les pays développés, formation de bidonvilles dans les pays en développement)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t1.s05.f",
+      "parent": "sec-monde-contemporain.t1.s05",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Donner des caractéristiques des bidonvilles : situation en périphérie des agglomérations, infrastructures sanitaires inadéquates, terrains majoritairement squattés",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2",
+      "parent": null,
+      "type": "theme",
+      "libelle": "Richesse",
+      "ordre": 2,
+      "progression": {
+        "sec5": "prescrit"
+      },
+      "attributs": {
+        "angleEntree": "La répartition de la richesse",
+        "enjeux": [
+          "Équilibre entre justice sociale et développement économique",
+          "Contrôle des ressources"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c1",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "concentration",
+      "ordre": 901,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c2",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "développement économique",
+      "ordre": 902,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c3",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "disparité",
+      "ordre": 903,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c4",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "flux",
+      "ordre": 904,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c5",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "interdépendance",
+      "ordre": 905,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c6",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "justice sociale",
+      "ordre": 906,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c7",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "mondialisation",
+      "ordre": 907,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c8",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "pouvoir",
+      "ordre": 908,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.c9",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "concept",
+      "libelle": "ressource",
+      "ordre": 909,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "section",
+      "code": "1",
+      "libelle": "Création et répartition de la richesse",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.01",
+      "parent": "sec-monde-contemporain.t2.s01",
+      "type": "sous-section",
+      "code": "1.1",
+      "libelle": "Création de la richesse",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.01.a",
+      "parent": "sec-monde-contemporain.t2.s01.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des facteurs de création de la richesse (ex. : exploitation de ressources naturelles, productivité des entreprises, investissements publics, qualification de la main-d’œuvre)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.01.b",
+      "parent": "sec-monde-contemporain.t2.s01.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des moyens utilisés par les États pour favoriser la création de la richesse (ex. : investissement en éducation, établissement de programmes de recherche et développement, participation à des regroupements économiques)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.01.c",
+      "parent": "sec-monde-contemporain.t2.s01.01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des mesures mises en œuvre par les États pour réglementer l’exploitation des ressources naturelles (ex. : adoption de politiques d’exploitation, de préservation et de restauration; application de sanctions)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.01.d",
+      "parent": "sec-monde-contemporain.t2.s01.01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des facteurs qui limitent la création de la richesse (ex. : rareté des ressources naturelles, humaines et financières; faible développement d’infrastructures de transport et de communication; manque de formation de la main-d’œuvre; accessibilité réduite aux sources d’énergie)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.02",
+      "parent": "sec-monde-contemporain.t2.s01",
+      "type": "sous-section",
+      "code": "1.2",
+      "libelle": "Disparité dans la répartition de la richesse",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.02.a",
+      "parent": "sec-monde-contemporain.t2.s01.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Situer, sur une carte du monde, des pays qui disposent d’importantes ressources naturelles (ex. : eau potable, au Brésil et aux États-Unis; pétrole, en Arabie Saoudite et au Venezuela; minéraux, au Chili et en République démocratique du Congo; forêt, au Canada et en Russie)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.02.b",
+      "parent": "sec-monde-contemporain.t2.s01.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Donner des indicateurs qui permettent de mesurer la disparité (ex. : indice de Gini [écart de richesse à l’intérieur d’un pays]; PIB [valeur totale des biens et des services produits pendant une année])",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.02.c",
+      "parent": "sec-monde-contemporain.t2.s01.02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Situer, sur une carte du monde, des pays dont le PIB par habitant est élevé et d’autres dont le PIB par habitant est faible (ex. : en 2012, PIB élevé en Australie et au Japon; PIB faible au Bangladesh et au Honduras)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.02.d",
+      "parent": "sec-monde-contemporain.t2.s01.02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des moyens utilisés par les États pour réduire la disparité dans la répartition de la richesse (ex. : adoption de politiques fiscales, réglementation des conditions de travail)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.02.e",
+      "parent": "sec-monde-contemporain.t2.s01.02",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer les composantes de l’indice de développement humain (IDH) : niveau de vie, éducation, santé",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s01.02.f",
+      "parent": "sec-monde-contemporain.t2.s01.02",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Situer, sur une carte du monde, des pays dont l’IDH est élevé et d’autres dont l’IDH est faible (ex. : en 2012, IDH élevé en Allemagne et au Canada; IDH faible à Haïti et à Madagascar)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s02",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "section",
+      "code": "2",
+      "libelle": "Organisations internationales",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s02.a",
+      "parent": "sec-monde-contemporain.t2.s02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des objectifs poursuivis par différents regroupements économiques (ex. : l’Union européenne a pour objectif de renforcer la coopération économique entre les pays membres; l’Association des nations du Sud-Est asiatique (ANSEA) a pour objectif d’accélérer la croissance économique et d’améliorer les conditions de vie des populations)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s02.b",
+      "parent": "sec-monde-contemporain.t2.s02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des objectifs poursuivis par différentes organisations internationales (ex. : le G8 vise à favoriser la concertation sur des questions économiques; l’Organisation mondiale du commerce facilite les échanges commerciaux; le Fonds monétaire international contribue à stabiliser le système monétaire; la Banque mondiale accorde des prêts aux pays en développement; la FAO vise à rendre accessible une nourriture saine et en quantité suffisante)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s02.c",
+      "parent": "sec-monde-contemporain.t2.s02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des objectifs poursuivis par différentes organisations non gouvernementales (ex. : le Mouvement international Quart monde vise à éradiquer la misère; Oxfam international lutte contre les injustices sociales et la pauvreté; le Forum social mondial cherche à coordonner l’action des organisations altermondialistes; Médecins sans frontières offre une assistance médicale en situation de conflits et de crises humanitaires)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s03",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "section",
+      "code": "3",
+      "libelle": "Colonisation, décolonisation et néocolonisation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s03.a",
+      "parent": "sec-monde-contemporain.t2.s03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des objectifs poursuivis par les États colonisateurs (ex. : se procurer des ressources naturelles, accéder à de nouveaux marchés)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s03.b",
+      "parent": "sec-monde-contemporain.t2.s03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des causes de l’indépendance des colonies africaines et asiatiques (ex. : affirmation identitaire, accès de l’élite à l’éducation, volonté de contrôler les ressources)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s03.c",
+      "parent": "sec-monde-contemporain.t2.s03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des conséquences de la décolonisation pour les nouveaux pays (ex. : conflits ethniques, guerres, remise en question de certaines frontières)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s03.d",
+      "parent": "sec-monde-contemporain.t2.s03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Définir le terme néocolonisation : domination économique d’un État sur d’anciennes colonies",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s04",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "section",
+      "code": "4",
+      "libelle": "Relations Nord-Sud",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s04.a",
+      "parent": "sec-monde-contemporain.t2.s04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Donner des caractéristiques des pays développés, tels que l’Allemagne, l’Australie et la Norvège (ex. : facilité d’accès à des biens et des services, niveau de vie élevé pour la majorité de la population, concentration de capitaux, industries de pointe)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s04.b",
+      "parent": "sec-monde-contemporain.t2.s04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Donner des caractéristiques des économies des pays du Sud (ex. : extraction de richesses naturelles, cultures d’exportation, exploitation de ressources par des intérêts étrangers, faible niveau de transformation des matières premières sur place)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s04.c",
+      "parent": "sec-monde-contemporain.t2.s04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Donner des caractéristiques des pays en développement, tels que la Colombie, l’Égypte et l’Indonésie (ex. : accès difficile aux biens et aux services de base pour une majorité de la population, faible PIB par habitant, forte proportion de la population active dans le secteur agricole)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s04.d",
+      "parent": "sec-monde-contemporain.t2.s04",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Donner des caractéristiques des économies émergentes, telles que celles du Brésil, de la Chine et de l’Inde (ex. : croissance économique très rapide fondée sur l’industrialisation, présence de fortes inégalités sociales, mise en valeur inégale du territoire, importance des exportations)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s04.e",
+      "parent": "sec-monde-contemporain.t2.s04",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer des objectifs du commerce équitable (ex. : établir un partenariat commercial entre distributeurs de pays développés et producteurs de pays en développement; respecter les droits sociaux et économiques des travailleurs; payer un prix juste pour les productions; contribuer au développement durable)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "section",
+      "code": "5",
+      "libelle": "Mondialisation de l’économie",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.01",
+      "parent": "sec-monde-contemporain.t2.s05",
+      "type": "sous-section",
+      "code": "5.1",
+      "libelle": "Influence de la mondialisation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.01.a",
+      "parent": "sec-monde-contemporain.t2.s05.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Donner des caractéristiques de la mondialisation de l’économie (ex. : libéralisation des échanges, fluidité des mouvements financiers)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.01.b",
+      "parent": "sec-monde-contemporain.t2.s05.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des avantages de la mondialisation pour les entreprises (ex. : croissance des marchés, baisse des coûts de production, augmentation des profits)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.01.c",
+      "parent": "sec-monde-contemporain.t2.s05.01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des effets de la mondialisation sur l’économie des pays développés (ex. : développement de nouveaux marchés, perte d’emploi dans le secteur manufacturier)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.01.d",
+      "parent": "sec-monde-contemporain.t2.s05.01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des effets de la mondialisation sur l’économie des pays en développement (ex. : développement d’économies émergentes, migration de travailleurs)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.02",
+      "parent": "sec-monde-contemporain.t2.s05",
+      "type": "sous-section",
+      "code": "5.2",
+      "libelle": "Pouvoir des entreprises multinationales",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.02.a",
+      "parent": "sec-monde-contemporain.t2.s05.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer ce qui incite les États à accueillir des entreprises multinationales (ex. : création d’emplois, source de revenus)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.02.b",
+      "parent": "sec-monde-contemporain.t2.s05.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer des mesures mises en œuvre par les États pour attirer des entreprises multinationales (ex. : avantages fiscaux, subventions de recherche et développement, octroi de tarifs préférentiels, développement d’infrastructures)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s05.02.c",
+      "parent": "sec-monde-contemporain.t2.s05.02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer ce qui incite des entreprises multinationales à délocaliser leurs activités (ex. : réduction des coûts de production, accessibilité à de nouveaux marchés)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s06",
+      "parent": "sec-monde-contemporain.t2",
+      "type": "section",
+      "code": "6",
+      "libelle": "Endettement des États",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s06.a",
+      "parent": "sec-monde-contemporain.t2.s06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Situer, sur une carte du monde, des pays dont l’endettement est élevé et des pays dont l’endettement est faible (ex. : en 2012, endettement élevé au Brésil et aux États-Unis; endettement faible en Chine et en Turquie)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s06.b",
+      "parent": "sec-monde-contemporain.t2.s06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nommer les créanciers des États : citoyens, institutions financières, Fonds monétaire international, Banque mondiale, autres États",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s06.c",
+      "parent": "sec-monde-contemporain.t2.s06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer ce qui explique l’endettement des États (ex. : construction d’infrastructures, services publics, soutien au développement d’entreprises, dépenses militaires)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t2.s06.d",
+      "parent": "sec-monde-contemporain.t2.s06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer des effets possibles de l’endettement des États sur l’économie et la société (ex. : remise en question de programmes sociaux, privatisation, accroissement des écarts entre groupes sociaux, augmentation de la dépendance économique, crise politique et sociale)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3",
+      "parent": null,
+      "type": "theme",
+      "libelle": "Tensions et conflits",
+      "ordre": 3,
+      "progression": {
+        "sec5": "prescrit"
+      },
+      "attributs": {
+        "angleEntree": "Les interventions extérieures en territoire souverain",
+        "enjeux": [
+          "Application du principe d’assistance humanitaire",
+          "Intérêt des intervenants versus intérêt des populations"
+        ]
+      },
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c1",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "diplomatie",
+      "ordre": 901,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c2",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "droit humain",
+      "ordre": 902,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c3",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "idéologie",
+      "ordre": 903,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c4",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "ingérence",
+      "ordre": 904,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c5",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "interdépendance",
+      "ordre": 905,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c6",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "intervention",
+      "ordre": 906,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c7",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "mondialisation",
+      "ordre": 907,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c8",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "pouvoir",
+      "ordre": 908,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.c9",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "concept",
+      "libelle": "revendication",
+      "ordre": 909,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "section",
+      "code": "1",
+      "libelle": "Interventions extérieures en zones de tensions et conflits",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01.a",
+      "parent": "sec-monde-contemporain.t3.s01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Donner des caractéristiques des zones de tensions (ex. : intérêts divergents d’acteurs sur les plans économique, politique et social; absence d’affrontement armé)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01.b",
+      "parent": "sec-monde-contemporain.t3.s01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Situer, sur une carte du monde, des zones de tensions (ex. : en 2012, Afrique de l’Est, Moyen-Orient, Cachemire indien, mer de Chine méridionale)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01.c",
+      "parent": "sec-monde-contemporain.t3.s01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Situer, sur une carte du monde, des pays où se déroulent des conflits armés (ex. : en 2012, Afghanistan, Libye, Syrie)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01.d",
+      "parent": "sec-monde-contemporain.t3.s01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Décrire la principale caractéristique d’un État souverain : son gouvernement n’est soumis à aucune autorité supérieure à la sienne",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01.e",
+      "parent": "sec-monde-contemporain.t3.s01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer la principale conséquence de la reconnaissance de la souveraineté d’un État par un autre : non-ingérence dans les affaires intérieures",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01.f",
+      "parent": "sec-monde-contemporain.t3.s01",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Nommer des acteurs dans des zones de tensions et de conflits (ex. : États, ONU, OTAN, organisations non gouvernementales)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s01.g",
+      "parent": "sec-monde-contemporain.t3.s01",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Indiquer des raisons invoquées pour intervenir en territoire souverain (ex. : menace à la paix mondiale; crise humanitaire à la suite d’une catastrophe naturelle ou d’un conflit armé; absence de protection de la population lors de crimes contre l’humanité, de génocide ou de guerre)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "section",
+      "code": "2",
+      "libelle": "Sources de tensions et de conflits",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.01",
+      "parent": "sec-monde-contemporain.t3.s02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Contrôle des ressources",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.01.a",
+      "parent": "sec-monde-contemporain.t3.s02.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Nommer des ressources naturelles dont le contrôle peut être une source de tensions et de conflits (ex. : eau potable, pétrole et gaz, minéraux)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.01.b",
+      "parent": "sec-monde-contemporain.t3.s02.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Situer, sur une carte du monde, des zones où le contrôle des ressources naturelles génère des tensions et des conflits (ex. : en 2012, Moyen-Orient, Afrique centrale)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.01.c",
+      "parent": "sec-monde-contemporain.t3.s02.01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer les moyens utilisés par l’État pour contrôler les ressources naturelles d’un territoire : nationalisation, octroi de concessions",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.02",
+      "parent": "sec-monde-contemporain.t3.s02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Exercice des droits et libertés",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.02.a",
+      "parent": "sec-monde-contemporain.t3.s02.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Nommer le document de l’Organisation des Nations Unies qui énonce les droits et les libertés de la personne : Déclaration universelle des droits de l’homme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.02.b",
+      "parent": "sec-monde-contemporain.t3.s02.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Situer, sur une carte du monde, des zones où des revendications liées aux droits et libertés de la personne génèrent des tensions et des conflits (ex. : en 2012, pays de l’Afrique du Nord, Chine, Cuba)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.02.c",
+      "parent": "sec-monde-contemporain.t3.s02.02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Nommer des droits et des libertés dont les populations sont privées dans certaines situations de tensions et de conflits (ex. : droit à la justice, liberté de pensée et d’expression)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.03",
+      "parent": "sec-monde-contemporain.t3.s02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Revendications identitaires et autonomie politique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.03.a",
+      "parent": "sec-monde-contemporain.t3.s02.03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des motifs de revendications identitaires (ex. : langue, religion, territoire)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.03.b",
+      "parent": "sec-monde-contemporain.t3.s02.03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Décrire la principale caractéristique des populations qui revendiquent une plus grande autonomie politique : elles constituent des groupes ethniques minoritaires à l’intérieur d’un territoire souverain",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.03.c",
+      "parent": "sec-monde-contemporain.t3.s02.03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Situer, sur une carte du monde, des zones où des revendications identitaires et des revendications d’autonomie politique génèrent des tensions et des conflits (ex. : en 2012, Caucase, Tibet, Irlande du Nord)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s02.03.d",
+      "parent": "sec-monde-contemporain.t3.s02.03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer le principe de la Charte des Nations Unies invoqué en appui aux revendications d’autonomie politique : droit des peuples à disposer d’eux-mêmes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "section",
+      "code": "3",
+      "libelle": "Organisation des Nations Unies (ONU)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.01",
+      "parent": "sec-monde-contemporain.t3.s03",
+      "type": "sous-section",
+      "code": "3.1",
+      "libelle": "Charte des Nations Unies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.01.a",
+      "parent": "sec-monde-contemporain.t3.s03.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer l’objectif de la Charte des Nations Unies : établir les droits et les obligations des États membres",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.01.b",
+      "parent": "sec-monde-contemporain.t3.s03.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer la limite à la capacité d’action de l’ONU dans les affaires internes d’un État membre : souveraineté des États",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.01.c",
+      "parent": "sec-monde-contemporain.t3.s03.01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer les principaux buts de l’ONU : maintenir la paix et la sécurité internationales; favoriser la coopération internationale; lutter contre la pauvreté; assurer le respect des droits de l’homme",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.02",
+      "parent": "sec-monde-contemporain.t3.s03",
+      "type": "sous-section",
+      "code": "3.2",
+      "libelle": "Assemblée générale de l’ONU",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.02.a",
+      "parent": "sec-monde-contemporain.t3.s03.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Décrire l’institution qu’est l’Assemblée générale de l’ONU : l’Assemblée générale réunit des représentants de tous les États membres; il s’agit d’un forum de discussion sur des sujets concernés par la Charte des Nations Unies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.02.b",
+      "parent": "sec-monde-contemporain.t3.s03.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Décrire la principale fonction de l’Assemblée générale : l’Assemblée générale vote des résolutions sur des questions internationales",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.03",
+      "parent": "sec-monde-contemporain.t3.s03",
+      "type": "sous-section",
+      "code": "3.3",
+      "libelle": "Conseil de sécurité de l’ONU",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.03.a",
+      "parent": "sec-monde-contemporain.t3.s03.03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Décrire l’institution qu’est le Conseil de sécurité : le Conseil de sécurité est composé de quinze membres dont cinq sont permanents; il s’agit de l’organe décisionnel pour les questions concernant le maintien de la paix et de la sécurité internationales",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.03.b",
+      "parent": "sec-monde-contemporain.t3.s03.03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer les conditions pour l’adoption d’une résolution : l’appui de neuf États membres, aucune opposition des membres permanents",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.03.c",
+      "parent": "sec-monde-contemporain.t3.s03.03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Nommer les membres permanents qui ont un droit de veto : Chine, États-Unis, France, Royaume-Uni, Russie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.03.d",
+      "parent": "sec-monde-contemporain.t3.s03.03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Indiquer les principaux moyens d’intervention dont dispose le Conseil de sécurité dans les zones de tensions et de conflits : missions de paix, sanctions internationales, actions militaires collectives",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.04",
+      "parent": "sec-monde-contemporain.t3.s03",
+      "type": "sous-section",
+      "code": "3.4",
+      "libelle": "Tribunaux pénaux internationaux (TPI)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.04.a",
+      "parent": "sec-monde-contemporain.t3.s03.04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Décrire le rôle des tribunaux pénaux internationaux : juger des criminels responsables de violations graves du droit international humanitaire lors de la guerre en ex-Yougoslavie et lors de la guerre civile au Rwanda",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.04.b",
+      "parent": "sec-monde-contemporain.t3.s03.04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Donner des accusations portées par les TPI : crime contre l’humanité, violation des lois ou coutumes de la guerre, génocide",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.05",
+      "parent": "sec-monde-contemporain.t3.s03",
+      "type": "sous-section",
+      "code": "3.5",
+      "libelle": "Haut-commissariat des Nations Unies pour les réfugiés",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.05.a",
+      "parent": "sec-monde-contemporain.t3.s03.05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Décrire la fonction du Haut-commissariat des Nations Unies pour les réfugiés : coordonner l’action internationale visant à répondre aux besoins des réfugiés",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s03.05.b",
+      "parent": "sec-monde-contemporain.t3.s03.05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Décrire le principal effet de conflits armés sur les populations : ils provoquent le déplacement de populations civiles vers d’autres régions ou d’autres pays, limitrophes ou non",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s04",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "section",
+      "code": "4",
+      "libelle": "Organisations non gouvernementales (ONG)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s04.a",
+      "parent": "sec-monde-contemporain.t3.s04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des objectifs poursuivis par les ONG qui interviennent en zones de tensions et de conflits (ex. : Reporters sans frontières défend la liberté de la presse; Oxfam international cherche des solutions durables à la pauvreté et à l’injustice; Human Rights Watch protège et défend les droits humains)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s04.b",
+      "parent": "sec-monde-contemporain.t3.s04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer les principes qui guident des ONG lors de leur intervention dans des zones de tensions et de conflits : neutralité, impartialité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s04.c",
+      "parent": "sec-monde-contemporain.t3.s04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer des moyens utilisés par les ONG pour soutenir les populations dans des zones de tensions et de conflits (ex. : présence de travailleurs humanitaires, acheminement de matériel, campagnes de sensibilisation et de sollicitation)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s04.d",
+      "parent": "sec-monde-contemporain.t3.s04",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Nommer l’ONG à l’origine du droit humanitaire international codifié dans les premières conventions de Genève : Comité international de la Croix-Rouge",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s05",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "section",
+      "code": "5",
+      "libelle": "Missions et processus de paix",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s05.a",
+      "parent": "sec-monde-contemporain.t3.s05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer les principaux objectifs des missions de paix instituées par le Conseil de sécurité de l’ONU : protéger la population civile, aider au désarmement, soutenir l’organisation d’élections libres, promouvoir les droits de l’homme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s05.b",
+      "parent": "sec-monde-contemporain.t3.s05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer les principales conditions d’intervention des Casques bleus de l’ONU : non-utilisation de la force, neutralité, impartialité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s05.c",
+      "parent": "sec-monde-contemporain.t3.s05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer ce qui restreint l’efficacité de missions de paix de l’ONU (ex. : désaccord entre des membres, capacité financière limitée de l’ONU)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s05.d",
+      "parent": "sec-monde-contemporain.t3.s05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Donner les principaux critères de sélection des pays qui participent aux missions de paix : consentement des belligérants, neutralité vis-à-vis des belligérants",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s05.e",
+      "parent": "sec-monde-contemporain.t3.s05",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer des mesures mises en œuvre pour réduire les menaces à la paix et à la sécurité internationales (ex. : embargo commercial, rupture de liens diplomatiques, usage de la force militaire)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s05.f",
+      "parent": "sec-monde-contemporain.t3.s05",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Indiquer les principales étapes d’un processus de paix : intervention diplomatique, arrêt des combats, conférence de paix, signature d’un traité",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06",
+      "parent": "sec-monde-contemporain.t3",
+      "type": "section",
+      "code": "6",
+      "libelle": "Alliances internationales",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.01",
+      "parent": "sec-monde-contemporain.t3.s06",
+      "type": "sous-section",
+      "code": "6.1",
+      "libelle": "Organisation du traité de l’Atlantique Nord (OTAN)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.01.a",
+      "parent": "sec-monde-contemporain.t3.s06.01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Situer, sur une carte du monde, des pays membres de l’OTAN (ex. : Canada, États-Unis, France, Lituanie, Pologne, Turquie)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.01.b",
+      "parent": "sec-monde-contemporain.t3.s06.01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Indiquer l’engagement pris par les pays membres de l’OTAN : défense mutuelle dans l’éventualité où l’un d’eux est attaqué",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.01.c",
+      "parent": "sec-monde-contemporain.t3.s06.01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Donner la principale caractéristique des interventions de l’OTAN depuis la fin de la Guerre froide : intervention dans des pays qui ne sont pas membres de l’organisation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.01.d",
+      "parent": "sec-monde-contemporain.t3.s06.01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Situer, sur une carte du monde, des missions de l’OTAN en zones de tensions et de conflits (ex. : en 2012, Force internationale d’assistance à la sécurité en Afghanistan, opération Active Endeavour pour la détection et la dissuasion des activités terroristes en Méditerranée)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.01.e",
+      "parent": "sec-monde-contemporain.t3.s06.01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer les principaux objectifs de l’intervention de l’OTAN en territoire souverain : aider un gouvernement à étendre son autorité; créer un environnement favorable à la mise en place d’institutions démocratiques",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.02",
+      "parent": "sec-monde-contemporain.t3.s06",
+      "type": "sous-section",
+      "code": "6.2",
+      "libelle": "Autres organisations internationales",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.02.a",
+      "parent": "sec-monde-contemporain.t3.s06.02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Nommer des organisations qui interviennent dans des zones de tensions et de conflits (ex. : Ligue arabe, Organisation pour la sécurité et la coopération en Europe, Union européenne, Union africaine)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.02.b",
+      "parent": "sec-monde-contemporain.t3.s06.02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Situer, sur une carte du monde, des pays de la Ligue arabe (ex. : Arabie Saoudite, Égypte, Maroc)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.02.c",
+      "parent": "sec-monde-contemporain.t3.s06.02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer les principaux moyens utilisés par la Ligue arabe pour réduire les tensions et résoudre les conflits : négociation, médiation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.02.d",
+      "parent": "sec-monde-contemporain.t3.s06.02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Situer, sur une carte de l’Afrique, des pays de l’Union africaine (ex. : Afrique du Sud, Kenya, Sénégal)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.02.e",
+      "parent": "sec-monde-contemporain.t3.s06.02",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Indiquer les principaux moyens utilisés par l’Union africaine pour réduire les tensions et résoudre les conflits en Afrique : médiation, envoi de militaires pour des missions d’observation",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.03",
+      "parent": "sec-monde-contemporain.t3.s06",
+      "type": "sous-section",
+      "code": "6.3",
+      "libelle": "Conventions, traités et accords",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.03.a",
+      "parent": "sec-monde-contemporain.t3.s06.03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Indiquer des effets des accords internationaux dans des zones de tensions et de conflits (ex. : fin du conflit entre la Serbie et la Bosnie-Herzégovine à la suite des accords de Dayton; reconnaissance de l’Autorité palestinienne par l’État d’Israël à la suite des accords d’Oslo)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.03.b",
+      "parent": "sec-monde-contemporain.t3.s06.03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nommer des conventions et des traités qui réglementent l’utilisation de la force lors de conflits armés (ex. : conventions de Genève, Traité sur la non-prolifération des armes nucléaires, Convention sur l’interdiction des mines antipersonnel)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.03.c",
+      "parent": "sec-monde-contemporain.t3.s06.03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Indiquer les principaux objectifs des conventions de Genève : protéger les malades, les blessés, les prisonniers et la population civile lors de conflits; définir les droits et les obligations des parties à un conflit dans la conduite des hostilités",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-monde-contemporain.t3.s06.03.d",
+      "parent": "sec-monde-contemporain.t3.s06.03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Décrire l’engagement pris par les pays signataires du Traité sur la non-prolifération des armes nucléaires : les pays qui ne possèdent pas l’arme nucléaire renoncent à la produire et à l’acquérir; les pays qui possèdent l’arme nucléaire renoncent à transférer à d’autres États des armes et des technologies nucléaires à des fins militaires",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-precision-apprentissages-monde-contemporain-2-unites-secondaire.pdf",
+        "page": 16
+      }
+    }
+  ]
+}
