@@ -56,6 +56,13 @@
           "numero": { "type": "integer" },
           "enonce": { "type": "string" },
           "composantes": { "type": "array", "items": { "type": "string" } },
+          "ponderation": {
+            "type": "object",
+            "description": "Poids de la compétence dans le résultat disciplinaire, en %, par année (Cadre d'évaluation).",
+            "propertyNames": { "$ref": "#/$defs/niveau" },
+            "additionalProperties": { "type": "number", "minimum": 0, "maximum": 100 }
+          },
+          "auBulletin": { "type": "boolean", "description": "false = évaluée pour la rétroaction seulement, pas au bulletin. Absent = true." },
           "criteres": { "type": "array", "items": { "type": "string" }, "description": "Ids de criteresEvaluation." }
         }
       }
@@ -72,6 +79,7 @@
           "id": { "type": "string" },
           "libelle": { "type": "string" },
           "description": { "type": "string" },
+          "auBulletin": { "type": "boolean", "description": "false = rétroaction seulement. Absent = true." },
           "savoirFaire": { "type": "array", "items": { "type": "string" }, "description": "Ids de savoirFaire rattachés à ce critère." }
         }
       }
@@ -143,7 +151,7 @@
         "parcours": { "type": "array", "items": { "type": "string" } },
         "progression": {
           "type": "object",
-          "description": "Statut par année. Un noeud sans progression hérite des niveaux de son parent.",
+          "description": "Statut par année. Un noeud sans progression : ses années se déduisent de ses enfants s'il en a (titre, savoir à précisions), sinon de son parent.",
           "propertyNames": { "$ref": "#/$defs/niveau" },
           "additionalProperties": { "$ref": "#/$defs/statut" }
         },
