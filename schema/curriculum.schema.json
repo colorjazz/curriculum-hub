@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://corrige.moi/schema/curriculum/1.0",
+  "title": "Programme du PFEQ (format commun Curriculum Hub)",
+  "description": "Un fichier = un programme du Programme de formation de l'école québécoise. Le même format sert du préscolaire à la 5e secondaire, dans toutes les disciplines : le contenu est un arbre de noeuds typés, et chaque programme déclare ses propres types de noeuds.",
+  "type": "object",
+  "required": ["schemaVersion", "programme", "typesNoeuds", "noeuds"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+
+    "programme": {
+      "type": "object",
+      "required": ["id", "titre", "domaine", "ordre", "niveaux", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/idProgramme" },
+        "titre": { "type": "string" },
+        "domaine": { "type": "string", "description": "Domaine d'apprentissage du PFEQ (ex. Univers social, Mathématique, science et technologie)." },
+        "discipline": { "type": "string" },
+        "ordre": { "enum": ["prescolaire", "primaire", "secondaire"] },
+        "cycle": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "niveaux": { "type": "array", "items": { "$ref": "#/$defs/niveau" }, "minItems": 1, "uniqueItems": true },
+        "parcours": {
+          "type": "array",
+          "description": "Séquences ou options, si le programme en a (ex. CST, TS, SN; ST, ATS, STE).",
+          "items": { "type": "string" }
+        },
+        "heuresParAnnee": { "type": "integer" },
+        "anneePublication": { "type": "integer" },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["fichier", "role"],
+            "additionalProperties": false,
+            "properties": {
+              "fichier": { "type": "string" },
+              "driveId": { "type": "string" },
+              "role": { "enum": ["programme", "progression", "precision", "cadre-evaluation", "autre"] }
+            }
+          }
+        }
+      }
+    },
+
+    "competences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "numero", "enonce"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "numero": { "type": "integer" },
+          "enonce": { "type": "string" },
+          "composantes": { "type": "array", "items": { "type": "string" } },
+          "criteres": { "type": "array", "items": { "type": "string" }, "description": "Ids de criteresEvaluation." }
+        }
+      }
+    },
+
+    "criteresEvaluation": {
+      "type": "array",
+      "description": "Critères du Cadre d'évaluation des apprentissages.",
+      "items": {
+        "type": "object",
+        "required": ["id", "libelle"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "libelle": { "type": "string" },
+          "description": { "type": "string" },
+          "savoirFaire": { "type": "array", "items": { "type": "string" }, "description": "Ids de savoirFaire rattachés à ce critère." }
+        }
+      }
+    },
+
+    "savoirFaire": {
+      "type": "array",
+      "description": "Opérations, techniques, stratégies ou habiletés évaluables (ex. opérations intellectuelles en univers social, techniques en science). Sert à choisir le type de question.",
+      "items": {
+        "type": "object",
+        "required": ["id", "libelle"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "libelle": { "type": "string" },
+          "niveaux": { "type": "array", "items": { "$ref": "#/$defs/niveau" } }
+        }
+      }
+    },
+
+    "typesNoeuds": {
+      "type": "array",
+      "description": "Vocabulaire propre au programme, pour qu'une interface générique sache afficher n'importe quelle discipline.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["type", "etiquette"],
+        "additionalProperties": false,
+        "properties": {
+          "type": { "type": "string", "pattern": "^[a-z][a-z-]*$" },
+          "etiquette": { "type": "string" },
+          "evaluable": { "type": "boolean", "description": "true = un exercice peut cibler directement ce type de noeud." }
+        }
+      }
+    },
+
+    "noeuds": {
+      "type": "array",
+      "description": "Liste à plat; la hiérarchie se reconstruit avec 'parent'.",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/noeud" }
+    }
+  },
+
+  "$defs": {
+    "idProgramme": { "type": "string", "pattern": "^(presco|prim|sec)-[a-z0-9-]+$" },
+
+    "niveau": {
+      "description": "Année scolaire, de la maternelle 4 ans à la 5e secondaire.",
+      "enum": ["presco4", "presco5", "prim1", "prim2", "prim3", "prim4", "prim5", "prim6", "sec1", "sec2", "sec3", "sec4", "sec5"]
+    },
+
+    "statut": {
+      "description": "Statut d'un apprentissage pour une année. amorce = l'élève apprend avec l'intervention de l'enseignant (flèche des PDA); maitrise = l'élève le fait par lui-même à la fin de l'année (étoile); reinvestissement = l'élève réutilise (zone grisée); prescrit = au programme cette année, sans progression détaillée.",
+      "enum": ["amorce", "maitrise", "reinvestissement", "prescrit"]
+    },
+
+    "noeud": {
+      "type": "object",
+      "required": ["id", "type", "libelle", "ordre"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9.-]+$", "description": "Identifiant stable : ne jamais le changer une fois publié." },
+        "parent": { "type": ["string", "null"] },
+        "type": { "type": "string" },
+        "code": { "type": "string", "description": "Numérotation officielle si elle existe (ex. 'a', '1.2')." },
+        "libelle": { "type": "string", "description": "Formulation du Ministère, mot pour mot." },
+        "ordre": { "type": "integer", "minimum": 0 },
+        "parcours": { "type": "array", "items": { "type": "string" } },
+        "progression": {
+          "type": "object",
+          "description": "Statut par année. Un noeud sans progression hérite des niveaux de son parent.",
+          "propertyNames": { "$ref": "#/$defs/niveau" },
+          "additionalProperties": { "$ref": "#/$defs/statut" }
+        },
+        "attributs": {
+          "type": "object",
+          "description": "Champs propres à une discipline (ex. debut/fin d'une période, realiteSociale).",
+          "additionalProperties": true
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "fichier": { "type": "string" },
+            "page": { "type": "integer" }
+          }
+        },
+        "aVerifier": { "type": "string", "description": "Note laissée par l'extraction quand une validation humaine est requise." }
+      }
+    }
+  }
+}

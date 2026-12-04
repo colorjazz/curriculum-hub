@@ -1,0 +1,6899 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "sec-hqc",
+    "titre": "Histoire du Québec et du Canada",
+    "domaine": "Univers social",
+    "discipline": "Histoire",
+    "ordre": "secondaire",
+    "cycle": 2,
+    "niveaux": [
+      "sec3",
+      "sec4"
+    ],
+    "heuresParAnnee": 100,
+    "anneePublication": 2017,
+    "sources": [
+      {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "driveId": "181S3Zl00999NjK5qdu_Lvb6-qyEmid6f",
+        "role": "programme"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-histoire-quebec-canada-secondaire.pdf",
+        "driveId": "1jDG-a5DbcihZQUnSpqPw-RC8qGl91ICM",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "sec-hqc.comp1",
+      "numero": 1,
+      "enonce": "Caractériser une période de l’histoire du Québec et du Canada",
+      "criteres": [
+        "sec-hqc.crit1",
+        "sec-hqc.crit2",
+        "sec-hqc.crit3"
+      ]
+    },
+    {
+      "id": "sec-hqc.comp2",
+      "numero": 2,
+      "enonce": "Interpréter une réalité sociale",
+      "criteres": [
+        "sec-hqc.crit1",
+        "sec-hqc.crit2",
+        "sec-hqc.crit4"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "sec-hqc.crit1",
+      "libelle": "Maîtrise des connaissances",
+      "description": "Acquisition des connaissances présentées dans la section intitulée Contenu de formation"
+    },
+    {
+      "id": "sec-hqc.crit2",
+      "libelle": "Utilisation appropriée de connaissances",
+      "description": "Réalisation des opérations intellectuelles",
+      "savoirFaire": [
+        "sec-hqc.op1",
+        "sec-hqc.op2",
+        "sec-hqc.op3",
+        "sec-hqc.op4",
+        "sec-hqc.op5",
+        "sec-hqc.op6",
+        "sec-hqc.op7"
+      ]
+    },
+    {
+      "id": "sec-hqc.crit3",
+      "libelle": "Représentation cohérente d’une période de l’histoire du Québec et du Canada",
+      "description": "Description mettant en évidence des éléments culturels, économiques, politiques, sociaux et territoriaux d’une partie ou de l’ensemble d’une période de l’histoire du Québec et du Canada"
+    },
+    {
+      "id": "sec-hqc.crit4",
+      "libelle": "Rigueur de l'interprétation",
+      "description": "Explication mettant en évidence des transformations culturelles, économiques, politiques, sociales et territoriales d’une réalité sociale"
+    }
+  ],
+  "savoirFaire": [
+    {
+      "id": "sec-hqc.op1",
+      "libelle": "Situer dans le temps et dans l’espace"
+    },
+    {
+      "id": "sec-hqc.op2",
+      "libelle": "Établir des faits"
+    },
+    {
+      "id": "sec-hqc.op3",
+      "libelle": "Dégager des différences et des similitudes"
+    },
+    {
+      "id": "sec-hqc.op4",
+      "libelle": "Déterminer des causes et des conséquences"
+    },
+    {
+      "id": "sec-hqc.op5",
+      "libelle": "Déterminer des changements et des continuités"
+    },
+    {
+      "id": "sec-hqc.op6",
+      "libelle": "Mettre en relation des faits"
+    },
+    {
+      "id": "sec-hqc.op7",
+      "libelle": "Établir des liens de causalité"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "periode",
+      "etiquette": "Période",
+      "evaluable": true
+    },
+    {
+      "type": "concept",
+      "etiquette": "Concept particulier",
+      "evaluable": true
+    },
+    {
+      "type": "theme",
+      "etiquette": "Thème",
+      "evaluable": true
+    },
+    {
+      "type": "connaissance",
+      "etiquette": "Connaissance",
+      "evaluable": true
+    },
+    {
+      "type": "concept-commun",
+      "etiquette": "Concept commun",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "sec-hqc.p1",
+      "parent": null,
+      "type": "periode",
+      "libelle": "Des origines à 1608",
+      "ordre": 1,
+      "progression": {
+        "sec3": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "L’expérience des Autochtones et le projet de colonie",
+        "fin": 1608
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p1.c1",
+      "parent": "sec-hqc.p1",
+      "type": "concept",
+      "libelle": "Alliance",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p1.c2",
+      "parent": "sec-hqc.p1",
+      "type": "concept",
+      "libelle": "Échange",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p1.c3",
+      "parent": "sec-hqc.p1",
+      "type": "concept",
+      "libelle": "Environnement",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t01",
+      "parent": "sec-hqc.p1",
+      "type": "theme",
+      "libelle": "Premiers occupants du territoire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t01.a",
+      "parent": "sec-hqc.p1.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Migrations à l’origine du peuplement du nord-est de l’Amérique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t01.b",
+      "parent": "sec-hqc.p1.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Familles linguistiques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t01.c",
+      "parent": "sec-hqc.p1.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Premières Nations et nation inuite",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t01.d",
+      "parent": "sec-hqc.p1.t01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Territoire occupé",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t01.e",
+      "parent": "sec-hqc.p1.t01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Modes de vie",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t02",
+      "parent": "sec-hqc.p1",
+      "type": "theme",
+      "libelle": "Rapports sociaux chez les Autochtones",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t02.a",
+      "parent": "sec-hqc.p1.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Structures matrilinéaire et patrilinéaire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t02.b",
+      "parent": "sec-hqc.p1.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Tradition chamanique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t02.c",
+      "parent": "sec-hqc.p1.t02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Éducation des enfants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t02.d",
+      "parent": "sec-hqc.p1.t02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Partage des biens",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t02.e",
+      "parent": "sec-hqc.p1.t02",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Tradition orale",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t02.f",
+      "parent": "sec-hqc.p1.t02",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Don et contre-don",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t03",
+      "parent": "sec-hqc.p1",
+      "type": "theme",
+      "libelle": "Prise de décision chez les Autochtones",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t03.a",
+      "parent": "sec-hqc.p1.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Désignation des chefs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t03.b",
+      "parent": "sec-hqc.p1.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Rôle des chefs et des aînés",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t04",
+      "parent": "sec-hqc.p1",
+      "type": "theme",
+      "libelle": "Réseaux d’échange autochtones",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t04.a",
+      "parent": "sec-hqc.p1.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Activités économiques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t04.b",
+      "parent": "sec-hqc.p1.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Échanges entre nations",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t04.c",
+      "parent": "sec-hqc.p1.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Étendue des réseaux d’échange sur le continent",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t04.d",
+      "parent": "sec-hqc.p1.t04",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Utilisation des voies d’eau",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t05",
+      "parent": "sec-hqc.p1",
+      "type": "theme",
+      "libelle": "Alliances et rivalités au sein des Premières Nations",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t05.a",
+      "parent": "sec-hqc.p1.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Système d’alliances",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t05.b",
+      "parent": "sec-hqc.p1.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Objets de rivalité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t05.c",
+      "parent": "sec-hqc.p1.t05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Guerres",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t05.d",
+      "parent": "sec-hqc.p1.t05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Sort des prisonniers",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t06",
+      "parent": "sec-hqc.p1",
+      "type": "theme",
+      "libelle": "Premiers contacts",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t06.a",
+      "parent": "sec-hqc.p1.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Conjoncture européenne",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t06.b",
+      "parent": "sec-hqc.p1.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Explorations européennes en Amérique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t06.c",
+      "parent": "sec-hqc.p1.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Pêcheries européennes et chasse à la baleine",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t06.d",
+      "parent": "sec-hqc.p1.t06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Produits échangés entre des Autochtones et des Européens",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t06.e",
+      "parent": "sec-hqc.p1.t06",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Perspective des Autochtones",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t07",
+      "parent": "sec-hqc.p1",
+      "type": "theme",
+      "libelle": "Exploration et occupation du territoire par les Français",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t07.a",
+      "parent": "sec-hqc.p1.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Premiers voyages de Jacques Cartier",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t07.b",
+      "parent": "sec-hqc.p1.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Colonie de peuplement sur le cap Rouge",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t07.c",
+      "parent": "sec-hqc.p1.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Autres tentatives de colonisation par la France dans le nord-est de l’Amérique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p1.t07.d",
+      "parent": "sec-hqc.p1.t07",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Alliance franco-amérindienne de 1603",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 24
+      }
+    },
+    {
+      "id": "sec-hqc.p2",
+      "parent": null,
+      "type": "periode",
+      "libelle": "1608-1760",
+      "ordre": 2,
+      "progression": {
+        "sec3": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "L’évolution de la société coloniale sous l’autorité de la métropole française",
+        "debut": 1608,
+        "fin": 1760
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p2.c1",
+      "parent": "sec-hqc.p2",
+      "type": "concept",
+      "libelle": "Adaptation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p2.c2",
+      "parent": "sec-hqc.p2",
+      "type": "concept",
+      "libelle": "Évangélisation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p2.c3",
+      "parent": "sec-hqc.p2",
+      "type": "concept",
+      "libelle": "Mercantilisme",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t01",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Monopole des compagnies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t01.a",
+      "parent": "sec-hqc.p2.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Privilèges et obligations des compagnies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t01.b",
+      "parent": "sec-hqc.p2.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Mercantilisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t01.c",
+      "parent": "sec-hqc.p2.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Premiers gouverneurs",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t02",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Gouvernement royal",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t02.a",
+      "parent": "sec-hqc.p2.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Absolutisme de droit divin",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t02.b",
+      "parent": "sec-hqc.p2.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Secrétaire d’État à la marine",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t02.c",
+      "parent": "sec-hqc.p2.t02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Gouverneur",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t02.d",
+      "parent": "sec-hqc.p2.t02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Organisation militaire",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t02.e",
+      "parent": "sec-hqc.p2.t02",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Intendant",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t02.f",
+      "parent": "sec-hqc.p2.t02",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Conseil souverain",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t03",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Territoire français en Amérique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t03.a",
+      "parent": "sec-hqc.p2.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Premiers établissements dans la vallée du Saint-Laurent",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t03.b",
+      "parent": "sec-hqc.p2.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Territoire de pêche",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t03.c",
+      "parent": "sec-hqc.p2.t03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Territoire revendiqué",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t03.d",
+      "parent": "sec-hqc.p2.t03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Territoire occupé",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t03.e",
+      "parent": "sec-hqc.p2.t03",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Possessions britanniques",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t03.f",
+      "parent": "sec-hqc.p2.t03",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Traité de Saint-Germain-en-Laye (1632)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t04",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Guerre et diplomatie chez les Premières Nations",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t04.a",
+      "parent": "sec-hqc.p2.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Alliances avec les Européens",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t04.b",
+      "parent": "sec-hqc.p2.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Guerres iroquoises",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t04.c",
+      "parent": "sec-hqc.p2.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Grande Paix de Montréal",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t05",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Commerce des fourrures",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t05.a",
+      "parent": "sec-hqc.p2.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Exploitation de la ressource",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t05.b",
+      "parent": "sec-hqc.p2.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Exploration du territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t05.c",
+      "parent": "sec-hqc.p2.t05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Rôle des agents",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t05.d",
+      "parent": "sec-hqc.p2.t05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Congé de traite",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t06",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Église catholique",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t06.a",
+      "parent": "sec-hqc.p2.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Communautés religieuses",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t06.b",
+      "parent": "sec-hqc.p2.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Évangélisation des Autochtones",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t06.c",
+      "parent": "sec-hqc.p2.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Services sociaux et soins de santé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t06.d",
+      "parent": "sec-hqc.p2.t06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Rôle de l’évêque",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t06.e",
+      "parent": "sec-hqc.p2.t06",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Encadrement des colons",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t06.f",
+      "parent": "sec-hqc.p2.t06",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Établissement de paroisses",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t07",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Croissance de la population",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t07.a",
+      "parent": "sec-hqc.p2.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Origines sociales et géographiques des immigrants",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t07.b",
+      "parent": "sec-hqc.p2.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Politique de peuplement",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t07.c",
+      "parent": "sec-hqc.p2.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Filles du Roy",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t07.d",
+      "parent": "sec-hqc.p2.t07",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Accroissement naturel",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t08",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Villes du Canada",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t08.a",
+      "parent": "sec-hqc.p2.t08",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Occupation du sol",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t08.b",
+      "parent": "sec-hqc.p2.t08",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Population urbaine",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t08.c",
+      "parent": "sec-hqc.p2.t08",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Esclavage",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t08.d",
+      "parent": "sec-hqc.p2.t08",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Centre administratif et culturel",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t08.e",
+      "parent": "sec-hqc.p2.t08",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Place publique",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 28
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t09",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Régime seigneurial",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t09.a",
+      "parent": "sec-hqc.p2.t09",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Organisation sociale",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t09.b",
+      "parent": "sec-hqc.p2.t09",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Organisation territoriale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t09.c",
+      "parent": "sec-hqc.p2.t09",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Diversité sociale des seigneurs",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t09.d",
+      "parent": "sec-hqc.p2.t09",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Vie quotidienne",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t10",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Diversification économique",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t10.a",
+      "parent": "sec-hqc.p2.t10",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Obstacles à la diversification de l’économie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t10.b",
+      "parent": "sec-hqc.p2.t10",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Mesures des intendants",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t10.c",
+      "parent": "sec-hqc.p2.t10",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Activités agricoles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t10.d",
+      "parent": "sec-hqc.p2.t10",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Activités artisanales",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t10.e",
+      "parent": "sec-hqc.p2.t10",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Commerce triangulaire",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t11",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Adaptation des colons",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t11.a",
+      "parent": "sec-hqc.p2.t11",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Empreinte culturelle européenne",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t11.b",
+      "parent": "sec-hqc.p2.t11",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Éloignement géographique de la métropole",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t11.c",
+      "parent": "sec-hqc.p2.t11",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Acclimatation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t11.d",
+      "parent": "sec-hqc.p2.t11",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Relations avec des Autochtones",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t12",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Populations autochtones",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t12.a",
+      "parent": "sec-hqc.p2.t12",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Domiciliés",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t12.b",
+      "parent": "sec-hqc.p2.t12",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Acculturation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t12.c",
+      "parent": "sec-hqc.p2.t12",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Métissage",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t12.d",
+      "parent": "sec-hqc.p2.t12",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Choc microbien",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t13",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Guerres intercoloniales",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t13.a",
+      "parent": "sec-hqc.p2.t13",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Empires coloniaux",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t13.b",
+      "parent": "sec-hqc.p2.t13",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Objets des rivalités coloniales",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t13.c",
+      "parent": "sec-hqc.p2.t13",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Rapports de force",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t13.d",
+      "parent": "sec-hqc.p2.t13",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Traité d’Utrecht",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t13.e",
+      "parent": "sec-hqc.p2.t13",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Guerre de Sept Ans",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14",
+      "parent": "sec-hqc.p2",
+      "type": "theme",
+      "libelle": "Guerre de la Conquête",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.a",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Affrontements en Ohio",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.b",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Déportation des Acadiens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.c",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Prise de Louisbourg",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.d",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Avancées britanniques dans la vallée du Saint-Laurent",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.e",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Siège de Québec",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.f",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Bataille des Plaines d’Abraham",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.g",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Bataille de Sainte-Foy",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p2.t14.h",
+      "parent": "sec-hqc.p2.t14",
+      "type": "connaissance",
+      "code": "h",
+      "libelle": "Milice canadienne",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 29
+      }
+    },
+    {
+      "id": "sec-hqc.p3",
+      "parent": null,
+      "type": "periode",
+      "libelle": "1760-1791",
+      "ordre": 3,
+      "progression": {
+        "sec3": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "La Conquête et le changement d’empire",
+        "debut": 1760,
+        "fin": 1791
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p3.c1",
+      "parent": "sec-hqc.p3",
+      "type": "concept",
+      "libelle": "Allégeance",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p3.c2",
+      "parent": "sec-hqc.p3",
+      "type": "concept",
+      "libelle": "Assimilation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p3.c3",
+      "parent": "sec-hqc.p3",
+      "type": "concept",
+      "libelle": "Constitution",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t01",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Régime militaire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t01.a",
+      "parent": "sec-hqc.p3.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Capitulation de Montréal",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t01.b",
+      "parent": "sec-hqc.p3.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Émigration de Canadiens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t01.c",
+      "parent": "sec-hqc.p3.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Reconstruction de la colonie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t01.d",
+      "parent": "sec-hqc.p3.t01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Administration militaire de la colonie",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t01.e",
+      "parent": "sec-hqc.p3.t01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Conditions imposées aux Canadiens",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t02",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Proclamation royale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t02.a",
+      "parent": "sec-hqc.p3.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Traité de Paris (1763)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t02.b",
+      "parent": "sec-hqc.p3.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Structures politiques, juridiques et administratives",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t02.c",
+      "parent": "sec-hqc.p3.t02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Territoire de la Province de Québec",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t02.d",
+      "parent": "sec-hqc.p3.t02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Droits territoriaux des Indiens",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t02.e",
+      "parent": "sec-hqc.p3.t02",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Autres colonies britanniques en Amérique du Nord",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t03",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Statut des Indiens",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t03.a",
+      "parent": "sec-hqc.p3.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Révolte de Pontiac",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t03.b",
+      "parent": "sec-hqc.p3.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Département des Affaires indiennes",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t03.c",
+      "parent": "sec-hqc.p3.t03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Revendications des Premières Nations",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t04",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Instructions au gouverneur Murray",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t04.a",
+      "parent": "sec-hqc.p3.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Instauration du gouvernement civil",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t04.b",
+      "parent": "sec-hqc.p3.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Assimilation des Canadiens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t04.c",
+      "parent": "sec-hqc.p3.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Serment du Test",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t04.d",
+      "parent": "sec-hqc.p3.t04",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Concessions accordées aux Canadiens",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t05",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Mouvements de revendication",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t05.a",
+      "parent": "sec-hqc.p3.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Groupes d’influence",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t05.b",
+      "parent": "sec-hqc.p3.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Objets des pétitions",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t06",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Acte de Québec",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t06.a",
+      "parent": "sec-hqc.p3.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Religion et droits civils",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t06.b",
+      "parent": "sec-hqc.p3.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Pouvoirs exécutif, législatif et judiciaire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t06.c",
+      "parent": "sec-hqc.p3.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Rôle du gouverneur",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t06.d",
+      "parent": "sec-hqc.p3.t06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Réactions des différents groupes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t06.e",
+      "parent": "sec-hqc.p3.t06",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Territoire de la Province de Québec",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t07",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Invasion américaine",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t07.a",
+      "parent": "sec-hqc.p3.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Lois intolérables ou Coercive Acts",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t07.b",
+      "parent": "sec-hqc.p3.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Lettres aux Canadiens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t07.c",
+      "parent": "sec-hqc.p3.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Occupation de Montréal et siège de Québec",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t07.d",
+      "parent": "sec-hqc.p3.t07",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Déclaration d’indépendance des États-Unis",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t07.e",
+      "parent": "sec-hqc.p3.t07",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Territoire de la Province de Québec et des États-Unis à la suite de l’adoption du traité de Paris (1783)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t07.f",
+      "parent": "sec-hqc.p3.t07",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Migration de populations autochtones",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t08",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Loyalistes",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t08.a",
+      "parent": "sec-hqc.p3.t08",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Conditions de vie des migrants",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t08.b",
+      "parent": "sec-hqc.p3.t08",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Établissement des colons",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 33
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t09",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Économie coloniale",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t09.a",
+      "parent": "sec-hqc.p3.t09",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Politique économique britannique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t09.b",
+      "parent": "sec-hqc.p3.t09",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Contrôle des marchands britanniques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t09.c",
+      "parent": "sec-hqc.p3.t09",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Commerce des fourrures",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t09.d",
+      "parent": "sec-hqc.p3.t09",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Production agricole",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t09.e",
+      "parent": "sec-hqc.p3.t09",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Pêche",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t10",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Situation sociodémographique",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t10.a",
+      "parent": "sec-hqc.p3.t10",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Immigration britannique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t10.b",
+      "parent": "sec-hqc.p3.t10",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Réfugiés acadiens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t10.c",
+      "parent": "sec-hqc.p3.t10",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Composition de la population",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t10.d",
+      "parent": "sec-hqc.p3.t10",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Usage de la langue française",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t10.e",
+      "parent": "sec-hqc.p3.t10",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Accroissement naturel des Canadiens",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t10.f",
+      "parent": "sec-hqc.p3.t10",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Bourgeoisie professionnelle canadienne",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t11",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Église catholique",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t11.a",
+      "parent": "sec-hqc.p3.t11",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Clergé",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t11.b",
+      "parent": "sec-hqc.p3.t11",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Communautés religieuses",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t11.c",
+      "parent": "sec-hqc.p3.t11",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Écoles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t11.d",
+      "parent": "sec-hqc.p3.t11",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Hôpitaux",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t12",
+      "parent": "sec-hqc.p3",
+      "type": "theme",
+      "libelle": "Église anglicane",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t12.a",
+      "parent": "sec-hqc.p3.t12",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Lieux de culte",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p3.t12.b",
+      "parent": "sec-hqc.p3.t12",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Écoles",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 34
+      }
+    },
+    {
+      "id": "sec-hqc.p4",
+      "parent": null,
+      "type": "periode",
+      "libelle": "1791-1840",
+      "ordre": 4,
+      "progression": {
+        "sec3": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "Les revendications et les luttes nationales",
+        "debut": 1791,
+        "fin": 1840
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p4.c1",
+      "parent": "sec-hqc.p4",
+      "type": "concept",
+      "libelle": "Bourgeoisie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p4.c2",
+      "parent": "sec-hqc.p4",
+      "type": "concept",
+      "libelle": "Nationalisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p4.c3",
+      "parent": "sec-hqc.p4",
+      "type": "concept",
+      "libelle": "Parlementarisme",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t01",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Acte constitutionnel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t01.a",
+      "parent": "sec-hqc.p4.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Chambre d’assemblée et Conseil législatif",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t01.b",
+      "parent": "sec-hqc.p4.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Gouverneur et Conseil exécutif",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t01.c",
+      "parent": "sec-hqc.p4.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Droit de vote et d’éligibilité des hommes et des femmes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t01.d",
+      "parent": "sec-hqc.p4.t01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Territoires du Bas-Canada et du Haut-Canada",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t02",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Débats parlementaires",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t02.a",
+      "parent": "sec-hqc.p4.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Autorité du gouverneur",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t02.b",
+      "parent": "sec-hqc.p4.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Sujets débattus à la Chambre d’assemblée",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t02.c",
+      "parent": "sec-hqc.p4.t02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Partis politiques",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t03",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Nationalismes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t03.a",
+      "parent": "sec-hqc.p4.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Dualité linguistique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t03.b",
+      "parent": "sec-hqc.p4.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nationalisme britannique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t03.c",
+      "parent": "sec-hqc.p4.t03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Nationalisme canadien",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t04",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Idées libérales et républicaines",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t04.a",
+      "parent": "sec-hqc.p4.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Mouvement occidental de libération nationale",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t04.b",
+      "parent": "sec-hqc.p4.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Libéralisme politique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t04.c",
+      "parent": "sec-hqc.p4.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Républicanisme",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t04.d",
+      "parent": "sec-hqc.p4.t04",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Presse écrite",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t05",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Population",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t05.a",
+      "parent": "sec-hqc.p4.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Composition de la population du Bas-Canada et du Haut-Canada",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t05.b",
+      "parent": "sec-hqc.p4.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Accroissement de la population du Bas-Canada et du Haut-Canada",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t05.c",
+      "parent": "sec-hqc.p4.t05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Groupes sociaux",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t05.d",
+      "parent": "sec-hqc.p4.t05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Agents des Indiens",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t05.e",
+      "parent": "sec-hqc.p4.t05",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Abolition de l’esclavage",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Soulèvements de 1837-1838",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.a",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Les 92 résolutions",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.b",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Les résolutions Russell",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.c",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Assemblées populaires",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.d",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Mesures de répression prises par l’État colonial",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.e",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Haut et bas clergés catholiques",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.f",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Conflit armé",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.g",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Déclaration d’indépendance du Bas-Canada",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.h",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "h",
+      "libelle": "Suspension de la constitution",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t06.i",
+      "parent": "sec-hqc.p4.t06",
+      "type": "connaissance",
+      "code": "i",
+      "libelle": "Rébellions au Haut-Canada",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t07",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Capitaux et infrastructures",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t07.a",
+      "parent": "sec-hqc.p4.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Création des banques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t07.b",
+      "parent": "sec-hqc.p4.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Construction de routes et de ponts",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t07.c",
+      "parent": "sec-hqc.p4.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Construction de canaux",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t07.d",
+      "parent": "sec-hqc.p4.t07",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Construction de chemins de fer",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 39
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t08",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Agriculture",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t08.a",
+      "parent": "sec-hqc.p4.t08",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Organisation du territoire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t08.b",
+      "parent": "sec-hqc.p4.t08",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Corn Laws",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t08.c",
+      "parent": "sec-hqc.p4.t08",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Culture intensive du blé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t08.d",
+      "parent": "sec-hqc.p4.t08",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Crise des années 1830",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t09",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Commerce des fourrures",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t09.a",
+      "parent": "sec-hqc.p4.t09",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Expansion des territoires exploités",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t09.b",
+      "parent": "sec-hqc.p4.t09",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Marché de la fourrure",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t09.c",
+      "parent": "sec-hqc.p4.t09",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Fusion des compagnies",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t10",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Commerce du bois",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t10.a",
+      "parent": "sec-hqc.p4.t10",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Tarifs préférentiels",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t10.b",
+      "parent": "sec-hqc.p4.t10",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Blocus continental",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t10.c",
+      "parent": "sec-hqc.p4.t10",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Transformation du bois",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t10.d",
+      "parent": "sec-hqc.p4.t10",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Construction navale",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t10.e",
+      "parent": "sec-hqc.p4.t10",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Métiers",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t10.f",
+      "parent": "sec-hqc.p4.t10",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Territoires exploités",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t11",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Mouvements migratoires",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t11.a",
+      "parent": "sec-hqc.p4.t11",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Conditions sociales et économiques en Grande-Bretagne",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t11.b",
+      "parent": "sec-hqc.p4.t11",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Épidémies et quarantaine",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t11.c",
+      "parent": "sec-hqc.p4.t11",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Lieux d’établissement des immigrants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t11.d",
+      "parent": "sec-hqc.p4.t11",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Émigration vers les États-Unis",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t11.e",
+      "parent": "sec-hqc.p4.t11",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Migration vers les villes",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t11.f",
+      "parent": "sec-hqc.p4.t11",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Régions de colonisation",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t12",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Guerre anglo-américaine de 1812",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t12.a",
+      "parent": "sec-hqc.p4.t12",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Alliance avec des Premières Nations",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t12.b",
+      "parent": "sec-hqc.p4.t12",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Église catholique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t12.c",
+      "parent": "sec-hqc.p4.t12",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Participation des Canadiens",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t13",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Église anglicane",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t13.a",
+      "parent": "sec-hqc.p4.t13",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Diocèse de Québec",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t13.b",
+      "parent": "sec-hqc.p4.t13",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Participation de l’évêque aux conseils",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t13.c",
+      "parent": "sec-hqc.p4.t13",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Réserves du clergé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t13.d",
+      "parent": "sec-hqc.p4.t13",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Écoles publiques gratuites",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t14",
+      "parent": "sec-hqc.p4",
+      "type": "theme",
+      "libelle": "Rapport Durham",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t14.a",
+      "parent": "sec-hqc.p4.t14",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Exercice du pouvoir",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t14.b",
+      "parent": "sec-hqc.p4.t14",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Crise raciale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t14.c",
+      "parent": "sec-hqc.p4.t14",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Union des deux Canada",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t14.d",
+      "parent": "sec-hqc.p4.t14",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Assimilation des Canadiens",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p4.t14.e",
+      "parent": "sec-hqc.p4.t14",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Responsabilité ministérielle",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 40
+      }
+    },
+    {
+      "id": "sec-hqc.p5",
+      "parent": null,
+      "type": "periode",
+      "libelle": "1840-1896",
+      "ordre": 5,
+      "progression": {
+        "sec4": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "La formation du régime fédéral canadien",
+        "debut": 1840,
+        "fin": 1896
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p5.c1",
+      "parent": "sec-hqc.p5",
+      "type": "concept",
+      "libelle": "Fédéralisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p5.c2",
+      "parent": "sec-hqc.p5",
+      "type": "concept",
+      "libelle": "Industrialisation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p5.c3",
+      "parent": "sec-hqc.p5",
+      "type": "concept",
+      "libelle": "Migration",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t01",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Acte d’Union",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t01.a",
+      "parent": "sec-hqc.p5.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Contexte sociopolitique et économique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t01.b",
+      "parent": "sec-hqc.p5.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Structure politique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t01.c",
+      "parent": "sec-hqc.p5.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Dispositions administratives",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t01.d",
+      "parent": "sec-hqc.p5.t01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Territoire de la Province du Canada",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t02",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Économie coloniale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t02.a",
+      "parent": "sec-hqc.p5.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Adoption du libre-échange par le Royaume-Uni",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t02.b",
+      "parent": "sec-hqc.p5.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Traité de réciprocité avec les États-Unis",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t03",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Gouvernement responsable",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t03.a",
+      "parent": "sec-hqc.p5.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Alliance des Réformistes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t03.b",
+      "parent": "sec-hqc.p5.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Fonctionnement du gouvernement responsable",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t03.c",
+      "parent": "sec-hqc.p5.t03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Instabilité ministérielle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t04",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Affaires indiennes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t04.a",
+      "parent": "sec-hqc.p5.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Création des réserves indiennes au Bas-Canada",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t04.b",
+      "parent": "sec-hqc.p5.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Missions catholiques et protestantes",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t04.c",
+      "parent": "sec-hqc.p5.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Loi sur les Indiens",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t05",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Acte de l’Amérique du Nord britannique",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t05.a",
+      "parent": "sec-hqc.p5.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Grande Coalition",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t05.b",
+      "parent": "sec-hqc.p5.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Conférences",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t05.c",
+      "parent": "sec-hqc.p5.t05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Structure du fédéralisme canadien",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t05.d",
+      "parent": "sec-hqc.p5.t05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Territoire du Dominion du Canada",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t06",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Relations fédérales-provinciales",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t06.a",
+      "parent": "sec-hqc.p5.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Champs de compétence",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t06.b",
+      "parent": "sec-hqc.p5.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Répartition des revenus",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t06.c",
+      "parent": "sec-hqc.p5.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Conférence interprovinciale",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t06.d",
+      "parent": "sec-hqc.p5.t06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Soulèvements des Métis",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t06.e",
+      "parent": "sec-hqc.p5.t06",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Écoles catholiques hors Québec",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t07",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Politique nationale",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t07.a",
+      "parent": "sec-hqc.p5.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Crise économique de 1873",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t07.b",
+      "parent": "sec-hqc.p5.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Politique tarifaire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t07.c",
+      "parent": "sec-hqc.p5.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Chemin de fer transcontinental du Canadien Pacifique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t07.d",
+      "parent": "sec-hqc.p5.t07",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Colonisation des terres de l’Ouest",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t08",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Migrations",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t08.a",
+      "parent": "sec-hqc.p5.t08",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Exode rural",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t08.b",
+      "parent": "sec-hqc.p5.t08",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Émigration vers les États-Unis",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t08.c",
+      "parent": "sec-hqc.p5.t08",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Ouverture de régions de colonisation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t08.d",
+      "parent": "sec-hqc.p5.t08",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Immigration transatlantique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t09",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Rôle des femmes",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t09.a",
+      "parent": "sec-hqc.p5.t09",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Statuts juridique et politique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t09.b",
+      "parent": "sec-hqc.p5.t09",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Secteurs d’activité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t09.c",
+      "parent": "sec-hqc.p5.t09",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Communautés religieuses féminines",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t09.d",
+      "parent": "sec-hqc.p5.t09",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Organisations féminines anglophones",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 46
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t10",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Présence de l’Église catholique",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t10.a",
+      "parent": "sec-hqc.p5.t10",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Ultramontanisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t10.b",
+      "parent": "sec-hqc.p5.t10",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Anticléricalisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t10.c",
+      "parent": "sec-hqc.p5.t10",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Nationalisme de survivance",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t10.d",
+      "parent": "sec-hqc.p5.t10",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Dualisme confessionnel des institutions sociales",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t11",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Manifestations socioculturelles",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t11.a",
+      "parent": "sec-hqc.p5.t11",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Œuvres patriotiques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t11.b",
+      "parent": "sec-hqc.p5.t11",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Émergence de la littérature féminine",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t11.c",
+      "parent": "sec-hqc.p5.t11",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Enseignement supérieur",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Première phase d’industrialisation",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12.a",
+      "parent": "sec-hqc.p5.t12",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Capitalisme industriel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12.b",
+      "parent": "sec-hqc.p5.t12",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Réseau de transport continental de l’est",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12.c",
+      "parent": "sec-hqc.p5.t12",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Secteurs de production",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12.d",
+      "parent": "sec-hqc.p5.t12",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Division du travail",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12.e",
+      "parent": "sec-hqc.p5.t12",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Conditions de vie et de travail des hommes, des femmes et des enfants",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12.f",
+      "parent": "sec-hqc.p5.t12",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Mouvement ouvrier",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t12.g",
+      "parent": "sec-hqc.p5.t12",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Urbanisation",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t13",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Industrie forestière",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t13.a",
+      "parent": "sec-hqc.p5.t13",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Régions d’exploitation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t13.b",
+      "parent": "sec-hqc.p5.t13",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Industrie du bois de sciage",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t14",
+      "parent": "sec-hqc.p5",
+      "type": "theme",
+      "libelle": "Exploitations agricoles",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t14.a",
+      "parent": "sec-hqc.p5.t14",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Production laitière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t14.b",
+      "parent": "sec-hqc.p5.t14",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Mécanisation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p5.t14.c",
+      "parent": "sec-hqc.p5.t14",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Droits seigneuriaux",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 47
+      }
+    },
+    {
+      "id": "sec-hqc.p6",
+      "parent": null,
+      "type": "periode",
+      "libelle": "1896-1945",
+      "ordre": 6,
+      "progression": {
+        "sec4": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "Les nationalismes et l’autonomie du Canada",
+        "debut": 1896,
+        "fin": 1945
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p6.c1",
+      "parent": "sec-hqc.p6",
+      "type": "concept",
+      "libelle": "Impérialisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p6.c2",
+      "parent": "sec-hqc.p6",
+      "type": "concept",
+      "libelle": "Libéralisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p6.c3",
+      "parent": "sec-hqc.p6",
+      "type": "concept",
+      "libelle": "Urbanisation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t01",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Statut du Canada dans l’Empire britannique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t01.a",
+      "parent": "sec-hqc.p6.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Impérialisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t01.b",
+      "parent": "sec-hqc.p6.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Nationalisme canadien-français",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t01.c",
+      "parent": "sec-hqc.p6.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Soutien militaire canadien",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t01.d",
+      "parent": "sec-hqc.p6.t01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Statut de Westminster",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t02",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Clérico-nationalisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t02.a",
+      "parent": "sec-hqc.p6.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "L’Action française",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t02.b",
+      "parent": "sec-hqc.p6.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Programme de restauration sociale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t02.c",
+      "parent": "sec-hqc.p6.t02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Rôle des francophones dans l’économie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t03",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Politique intérieure canadienne",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t03.a",
+      "parent": "sec-hqc.p6.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Ère libérale",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t03.b",
+      "parent": "sec-hqc.p6.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Pouvoirs fiscaux",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t03.c",
+      "parent": "sec-hqc.p6.t03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Minorité franco-catholique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t03.d",
+      "parent": "sec-hqc.p6.t03",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Gouverne des populations des Premières Nations et de la nation inuite",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t03.e",
+      "parent": "sec-hqc.p6.t03",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Territoire canadien",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Deuxième phase d’industrialisation",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04.a",
+      "parent": "sec-hqc.p6.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Ressources naturelles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04.b",
+      "parent": "sec-hqc.p6.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Production manufacturière et domestique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04.c",
+      "parent": "sec-hqc.p6.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Industrie de guerre",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04.d",
+      "parent": "sec-hqc.p6.t04",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Capitalisme de monopole",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04.e",
+      "parent": "sec-hqc.p6.t04",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Investissements étrangers",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04.f",
+      "parent": "sec-hqc.p6.t04",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Rôle de l’État",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t04.g",
+      "parent": "sec-hqc.p6.t04",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Échanges commerciaux",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t05",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Milieux urbains",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t05.a",
+      "parent": "sec-hqc.p6.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Santé publique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t05.b",
+      "parent": "sec-hqc.p6.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Infrastructures",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t05.c",
+      "parent": "sec-hqc.p6.t05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Services",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t06",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Culture de masse",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t06.a",
+      "parent": "sec-hqc.p6.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Radio",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t06.b",
+      "parent": "sec-hqc.p6.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Cinéma",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t06.c",
+      "parent": "sec-hqc.p6.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Romans du terroir",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t06.d",
+      "parent": "sec-hqc.p6.t06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Sport professionnel",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t06.e",
+      "parent": "sec-hqc.p6.t06",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Cabarets",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t07",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Luttes des femmes",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t07.a",
+      "parent": "sec-hqc.p6.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Accès à l’éducation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t07.b",
+      "parent": "sec-hqc.p6.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Marché du travail",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t07.c",
+      "parent": "sec-hqc.p6.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Reconnaissance juridique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t07.d",
+      "parent": "sec-hqc.p6.t07",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Droit de vote et d’éligibilité",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t08",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Mouvement syndical",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t08.a",
+      "parent": "sec-hqc.p6.t08",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Syndicats américains et catholiques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t08.b",
+      "parent": "sec-hqc.p6.t08",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Grèves",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t08.c",
+      "parent": "sec-hqc.p6.t08",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Législation ouvrière",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t09",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Église catholique",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t09.a",
+      "parent": "sec-hqc.p6.t09",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Importance de l’effectif religieux",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t09.b",
+      "parent": "sec-hqc.p6.t09",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Influence morale et culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t09.c",
+      "parent": "sec-hqc.p6.t09",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Coopératives",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 52
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t10",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Éducation et formation technique",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t10.a",
+      "parent": "sec-hqc.p6.t10",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Fréquentation scolaire des francophones et des anglophones",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t10.b",
+      "parent": "sec-hqc.p6.t10",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Législation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t10.c",
+      "parent": "sec-hqc.p6.t10",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Scolarisation des garçons et des filles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t10.d",
+      "parent": "sec-hqc.p6.t10",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Perfectionnement des pratiques agricoles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t11",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Flux migratoires",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t11.a",
+      "parent": "sec-hqc.p6.t11",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Origines ethniques des immigrants",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t11.b",
+      "parent": "sec-hqc.p6.t11",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Structures d’accueil",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t11.c",
+      "parent": "sec-hqc.p6.t11",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Contrôle de l’immigration",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t11.d",
+      "parent": "sec-hqc.p6.t11",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Montée de la xénophobie",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t12",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Première Guerre mondiale",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t12.a",
+      "parent": "sec-hqc.p6.t12",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Intérêts nationaux européens",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t12.b",
+      "parent": "sec-hqc.p6.t12",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Gouvernement de guerre",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t12.c",
+      "parent": "sec-hqc.p6.t12",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Crise de la conscription",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t12.d",
+      "parent": "sec-hqc.p6.t12",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Effort de guerre des hommes et des femmes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t12.e",
+      "parent": "sec-hqc.p6.t12",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Rétablissement civil des soldats",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t12.f",
+      "parent": "sec-hqc.p6.t12",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Société des Nations",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t13",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Grande dépression",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t13.a",
+      "parent": "sec-hqc.p6.t13",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Krach boursier de 1929",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t13.b",
+      "parent": "sec-hqc.p6.t13",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Problèmes socioéconomiques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t13.c",
+      "parent": "sec-hqc.p6.t13",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Colonisation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t13.d",
+      "parent": "sec-hqc.p6.t13",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Mesures des gouvernements fédéral et provincial",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t14",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Remise en question du capitalisme",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t14.a",
+      "parent": "sec-hqc.p6.t14",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Keynésianisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t14.b",
+      "parent": "sec-hqc.p6.t14",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Idéologies sociopolitiques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t15",
+      "parent": "sec-hqc.p6",
+      "type": "theme",
+      "libelle": "Seconde Guerre mondiale",
+      "ordre": 15,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t15.a",
+      "parent": "sec-hqc.p6.t15",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Climat politique et économique européen",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t15.b",
+      "parent": "sec-hqc.p6.t15",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Gouvernement de guerre",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t15.c",
+      "parent": "sec-hqc.p6.t15",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Plébiscite sur la conscription",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t15.d",
+      "parent": "sec-hqc.p6.t15",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Effort de guerre des hommes et des femmes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p6.t15.e",
+      "parent": "sec-hqc.p6.t15",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Démobilisation",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 53
+      }
+    },
+    {
+      "id": "sec-hqc.p7",
+      "parent": null,
+      "type": "periode",
+      "libelle": "1945-1980",
+      "ordre": 7,
+      "progression": {
+        "sec4": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "La modernisation du Québec et la Révolution tranquille",
+        "debut": 1945,
+        "fin": 1980
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p7.c1",
+      "parent": "sec-hqc.p7",
+      "type": "concept",
+      "libelle": "État-providence",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p7.c2",
+      "parent": "sec-hqc.p7",
+      "type": "concept",
+      "libelle": "Féminisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p7.c3",
+      "parent": "sec-hqc.p7",
+      "type": "concept",
+      "libelle": "Laïcisation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t01",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Rapports de force en Occident",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t01.a",
+      "parent": "sec-hqc.p7.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Guerre froide",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t01.b",
+      "parent": "sec-hqc.p7.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Souveraineté canadienne dans l’Arctique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t01.c",
+      "parent": "sec-hqc.p7.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Luttes sociales aux États-Unis et en France",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t02",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Agglomération urbaine",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t02.a",
+      "parent": "sec-hqc.p7.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Banlieue",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t02.b",
+      "parent": "sec-hqc.p7.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Infrastructures",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t03",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Accroissement naturel",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t03.a",
+      "parent": "sec-hqc.p7.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Bébé-boum",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t03.b",
+      "parent": "sec-hqc.p7.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Dénatalité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t03.c",
+      "parent": "sec-hqc.p7.t03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Taux de natalité de la population autochtone",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t04",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Nouveaux arrivants",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t04.a",
+      "parent": "sec-hqc.p7.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Communautés culturelles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t04.b",
+      "parent": "sec-hqc.p7.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Création du ministère de l’Immigration du Québec",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t04.c",
+      "parent": "sec-hqc.p7.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Accueil de réfugiés",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t05",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Développement régional",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t05.a",
+      "parent": "sec-hqc.p7.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Modernisation de l’agriculture",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t05.b",
+      "parent": "sec-hqc.p7.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Protection du territoire agricole",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t05.c",
+      "parent": "sec-hqc.p7.t05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Exploitation des ressources naturelles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t06",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Fédération canadienne",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t06.a",
+      "parent": "sec-hqc.p7.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Programmes fédéraux dans le domaine social",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t06.b",
+      "parent": "sec-hqc.p7.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Continentalisation de l’économie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t06.c",
+      "parent": "sec-hqc.p7.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Commission Laurendeau-Dunton",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t06.d",
+      "parent": "sec-hqc.p7.t06",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Négociations constitutionnelles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t07",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Pensionnats indiens au Québec",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t07.a",
+      "parent": "sec-hqc.p7.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Régime des pensionnats indiens du Canada",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t07.b",
+      "parent": "sec-hqc.p7.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Organisation socio-institutionnelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t07.c",
+      "parent": "sec-hqc.p7.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Activités éducatives",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t08",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Société de consommation",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t08.a",
+      "parent": "sec-hqc.p7.t08",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Influence de la culture américaine",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t08.b",
+      "parent": "sec-hqc.p7.t08",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Publicité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t08.c",
+      "parent": "sec-hqc.p7.t08",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Augmentation du pouvoir d’achat",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t09",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Période duplessiste",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t09.a",
+      "parent": "sec-hqc.p7.t09",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Libéralisme économique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t09.b",
+      "parent": "sec-hqc.p7.t09",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Conservatisme social",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t09.c",
+      "parent": "sec-hqc.p7.t09",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Autonomie provinciale",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t09.d",
+      "parent": "sec-hqc.p7.t09",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Cléricalisme",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t09.e",
+      "parent": "sec-hqc.p7.t09",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Financement de l’éducation et de la santé",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t09.f",
+      "parent": "sec-hqc.p7.t09",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Contestation",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 58
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t10",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Néonationalisme",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t10.a",
+      "parent": "sec-hqc.p7.t10",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Mouvement de décolonisation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t10.b",
+      "parent": "sec-hqc.p7.t10",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Identité territoriale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t10.c",
+      "parent": "sec-hqc.p7.t10",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Mouvement indépendantiste",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t10.d",
+      "parent": "sec-hqc.p7.t10",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Création du Parti québécois",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Révolution tranquille",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11.a",
+      "parent": "sec-hqc.p7.t11",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Mesures économiques et sociales progressistes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11.b",
+      "parent": "sec-hqc.p7.t11",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Création de ministères et de sociétés d’État",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11.c",
+      "parent": "sec-hqc.p7.t11",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Réforme des institutions démocratiques",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11.d",
+      "parent": "sec-hqc.p7.t11",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Protection de la langue française",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11.e",
+      "parent": "sec-hqc.p7.t11",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Droits et libertés de la personne",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11.f",
+      "parent": "sec-hqc.p7.t11",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Délégation du Québec à l’étranger",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t11.g",
+      "parent": "sec-hqc.p7.t11",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Déconfessionnalisation",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t12",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Féminisme",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t12.a",
+      "parent": "sec-hqc.p7.t12",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Gains juridiques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t12.b",
+      "parent": "sec-hqc.p7.t12",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Autonomie économique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t12.c",
+      "parent": "sec-hqc.p7.t12",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Droits sexuels et reproductifs",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t12.d",
+      "parent": "sec-hqc.p7.t12",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Métiers non traditionnels et activités professionnelles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t13",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Effervescence socioculturelle",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t13.a",
+      "parent": "sec-hqc.p7.t13",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Chanson d’expression française",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t13.b",
+      "parent": "sec-hqc.p7.t13",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Émergence du théâtre québécois",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t13.c",
+      "parent": "sec-hqc.p7.t13",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Lieux de diffusion culturelle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t13.d",
+      "parent": "sec-hqc.p7.t13",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Diversité des manifestations culturelles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t14",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Affirmation des nations autochtones",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t14.a",
+      "parent": "sec-hqc.p7.t14",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Revendications territoriales et politiques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t14.b",
+      "parent": "sec-hqc.p7.t14",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Reconnaissance des droits ancestraux",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t14.c",
+      "parent": "sec-hqc.p7.t14",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Politique indienne du Gouvernement du Canada",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t14.d",
+      "parent": "sec-hqc.p7.t14",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Gouvernance",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t15",
+      "parent": "sec-hqc.p7",
+      "type": "theme",
+      "libelle": "Relations patronales-syndicales",
+      "ordre": 15,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t15.a",
+      "parent": "sec-hqc.p7.t15",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Syndicalisation des employés de l’État",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t15.b",
+      "parent": "sec-hqc.p7.t15",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Conflits",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t15.c",
+      "parent": "sec-hqc.p7.t15",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Fronts communs",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p7.t15.d",
+      "parent": "sec-hqc.p7.t15",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Action sociale et politique des syndicats",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 59
+      }
+    },
+    {
+      "id": "sec-hqc.p8",
+      "parent": null,
+      "type": "periode",
+      "libelle": "De 1980 à nos jours",
+      "ordre": 8,
+      "progression": {
+        "sec4": "prescrit"
+      },
+      "attributs": {
+        "realiteSociale": "Les choix de société dans le Québec contemporain",
+        "debut": 1980
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p8.c1",
+      "parent": "sec-hqc.p8",
+      "type": "concept",
+      "libelle": "Néolibéralisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p8.c2",
+      "parent": "sec-hqc.p8",
+      "type": "concept",
+      "libelle": "Société civile",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p8.c3",
+      "parent": "sec-hqc.p8",
+      "type": "concept",
+      "libelle": "Souverainisme",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 41
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t01",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Redéfinition du rôle de l’État",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t01.a",
+      "parent": "sec-hqc.p8.t01",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Politiques néolibérales",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t01.b",
+      "parent": "sec-hqc.p8.t01",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Financement des programmes sociaux",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t01.c",
+      "parent": "sec-hqc.p8.t01",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Économie sociale",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t01.d",
+      "parent": "sec-hqc.p8.t01",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Société civile",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t01.e",
+      "parent": "sec-hqc.p8.t01",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Consultations publiques",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t01.f",
+      "parent": "sec-hqc.p8.t01",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Neutralité de l’État",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t02",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Droits des Autochtones",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t02.a",
+      "parent": "sec-hqc.p8.t02",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Loi constitutionnelle de 1982",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t02.b",
+      "parent": "sec-hqc.p8.t02",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Crise d’Oka",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t02.c",
+      "parent": "sec-hqc.p8.t02",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Ententes et conventions",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t02.d",
+      "parent": "sec-hqc.p8.t02",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Commission de vérité et réconciliation du Canada",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t03",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Mondialisation de l’économie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t03.a",
+      "parent": "sec-hqc.p8.t03",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Québec inc.",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t03.b",
+      "parent": "sec-hqc.p8.t03",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Accords de libre-échange",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t03.c",
+      "parent": "sec-hqc.p8.t03",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Secteurs d’exportation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Statut politique du Québec",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.a",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Référendum sur la souveraineté-association",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.b",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Rapatriement de la Constitution",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.c",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Accord du lac Meech",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.d",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Commission Bélanger-Campeau",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.e",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Rapport Allaire",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.f",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "f",
+      "libelle": "Accord de Charlottetown",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.g",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "g",
+      "libelle": "Référendum sur la souveraineté",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t04.h",
+      "parent": "sec-hqc.p8.t04",
+      "type": "connaissance",
+      "code": "h",
+      "libelle": "Actions postréférendaires",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t05",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Évolution sociodémographique",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t05.a",
+      "parent": "sec-hqc.p8.t05",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Vieillissement de la population",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t05.b",
+      "parent": "sec-hqc.p8.t05",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Politique familiale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t05.c",
+      "parent": "sec-hqc.p8.t05",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Appartenance ethnoculturelle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t05.d",
+      "parent": "sec-hqc.p8.t05",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Santé publique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t05.e",
+      "parent": "sec-hqc.p8.t05",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Conditions de vie dans les collectivités autochtones",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t06",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Égalité hommes-femmes",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t06.a",
+      "parent": "sec-hqc.p8.t06",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Équité salariale",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t06.b",
+      "parent": "sec-hqc.p8.t06",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Parité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t06.c",
+      "parent": "sec-hqc.p8.t06",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Conciliation travail-famille",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t07",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Industrie culturelle",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t07.a",
+      "parent": "sec-hqc.p8.t07",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Financement de la culture",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t07.b",
+      "parent": "sec-hqc.p8.t07",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Diffusion de la culture",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t07.c",
+      "parent": "sec-hqc.p8.t07",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Politique culturelle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t08",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Question linguistique",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t08.a",
+      "parent": "sec-hqc.p8.t08",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Langue d’affichage",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t08.b",
+      "parent": "sec-hqc.p8.t08",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Langue d’enseignement",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t08.c",
+      "parent": "sec-hqc.p8.t08",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Langues autochtones",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t09",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Préoccupations environnementales",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t09.a",
+      "parent": "sec-hqc.p8.t09",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Contrôle des normes environnementales",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t09.b",
+      "parent": "sec-hqc.p8.t09",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Exploitation des ressources",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 64
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t10",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Dévitalisation de localités",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t10.a",
+      "parent": "sec-hqc.p8.t10",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Villes mono-industrielles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t10.b",
+      "parent": "sec-hqc.p8.t10",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Services de proximité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t10.c",
+      "parent": "sec-hqc.p8.t10",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Mouvements migratoires",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t10.d",
+      "parent": "sec-hqc.p8.t10",
+      "type": "connaissance",
+      "code": "d",
+      "libelle": "Relève agricole",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t10.e",
+      "parent": "sec-hqc.p8.t10",
+      "type": "connaissance",
+      "code": "e",
+      "libelle": "Poids politique",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t11",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Relations internationales",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t11.a",
+      "parent": "sec-hqc.p8.t11",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Représentation dans les organisations et conférences internationales",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t11.b",
+      "parent": "sec-hqc.p8.t11",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Missions économiques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t11.c",
+      "parent": "sec-hqc.p8.t11",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Missions à l’étranger de l’armée canadienne",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t12",
+      "parent": "sec-hqc.p8",
+      "type": "theme",
+      "libelle": "Ère de l’information",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t12.a",
+      "parent": "sec-hqc.p8.t12",
+      "type": "connaissance",
+      "code": "a",
+      "libelle": "Utilisation d’Internet",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t12.b",
+      "parent": "sec-hqc.p8.t12",
+      "type": "connaissance",
+      "code": "b",
+      "libelle": "Information continue",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.p8.t12.c",
+      "parent": "sec-hqc.p8.t12",
+      "type": "connaissance",
+      "code": "c",
+      "libelle": "Intégration et concentration des médias",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 65
+      }
+    },
+    {
+      "id": "sec-hqc.cc1",
+      "parent": null,
+      "type": "concept-commun",
+      "libelle": "culture",
+      "ordre": 101,
+      "progression": {
+        "sec3": "prescrit",
+        "sec4": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.cc2",
+      "parent": null,
+      "type": "concept-commun",
+      "libelle": "économie",
+      "ordre": 102,
+      "progression": {
+        "sec3": "prescrit",
+        "sec4": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.cc3",
+      "parent": null,
+      "type": "concept-commun",
+      "libelle": "pouvoir",
+      "ordre": 103,
+      "progression": {
+        "sec3": "prescrit",
+        "sec4": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.cc4",
+      "parent": null,
+      "type": "concept-commun",
+      "libelle": "société",
+      "ordre": 104,
+      "progression": {
+        "sec3": "prescrit",
+        "sec4": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-hqc.cc5",
+      "parent": null,
+      "type": "concept-commun",
+      "libelle": "territoire",
+      "ordre": 105,
+      "progression": {
+        "sec3": "prescrit",
+        "sec4": "prescrit"
+      },
+      "source": {
+        "fichier": "PFEQ-histoire-quebec-canada-secondaire.pdf",
+        "page": 20
+      }
+    }
+  ]
+}
