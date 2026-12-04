@@ -165,7 +165,7 @@
           "additionalProperties": false,
           "properties": {
             "fichier": { "type": "string" },
-            "page": { "type": "integer" }
+            "page": { "type": "integer", "description": "Numéro de page dans le PDF (pas le numéro imprimé), pour ouvrir le fichier à la bonne page." }
           }
         },
         "aVerifier": { "type": "string", "description": "Note laissée par l'extraction quand une validation humaine est requise." }

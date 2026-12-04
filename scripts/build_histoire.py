@@ -10,6 +10,9 @@ import sys
 SRC_PROG = "PFEQ-histoire-quebec-canada-secondaire.pdf"
 SRC_CADRE = "PFEQ-cadre-evaluation-histoire-quebec-canada-secondaire.pdf"
 PID = "sec-hqc"
+# Les pages sont celles du PDF (pour ouvrir le fichier à la bonne page), pas les numéros imprimés :
+# dans ce programme, page PDF = page imprimée + 4.
+DECALAGE = 4
 
 # Les 8 périodes, dans l'ordre du programme (schémas « Structure du programme »).
 # Les concepts particuliers viennent des schémas des pages 20 et 41 (3 par période).
@@ -44,7 +47,7 @@ def parse_section(blocs):
     for i, b in enumerate(blocs):
         if b.isdigit():
             for t in en_attente:
-                t[1] = int(b)
+                t[1] = int(b) + DECALAGE
             en_attente = []
             continue
         suivant = next((x for x in blocs[i + 1:] if not x.isdigit() and not x.startswith(HEADER)), "")
@@ -85,12 +88,12 @@ def construire(texte):
         noeuds.append({
             "id": pid, "parent": None, "type": "periode", "libelle": libelle, "ordre": p_idx,
             "progression": {niv: "prescrit"}, "attributs": attributs,
-            "source": {"fichier": SRC_PROG, "page": 20 if niv == "sec3" else 41},
+            "source": {"fichier": SRC_PROG, "page": (20 if niv == "sec3" else 41) + DECALAGE},
         })
         for c_idx, c in enumerate(concepts, start=1):
             noeuds.append({
                 "id": f"{pid}.c{c_idx}", "parent": pid, "type": "concept", "libelle": c, "ordre": c_idx,
-                "source": {"fichier": SRC_PROG, "page": 20 if niv == "sec3" else 41},
+                "source": {"fichier": SRC_PROG, "page": (20 if niv == "sec3" else 41) + DECALAGE},
             })
         for t_idx, (titre, page, items) in enumerate(parse_section(blocs_section(texte, pos)), start=1):
             tid = f"{pid}.t{t_idx:02d}"
@@ -166,7 +169,7 @@ def concepts_communs():
     return [{
         "id": f"{PID}.cc{i}", "parent": None, "type": "concept-commun", "libelle": c, "ordre": 100 + i,
         "progression": {"sec3": "prescrit", "sec4": "prescrit"},
-        "source": {"fichier": SRC_PROG, "page": 20},
+        "source": {"fichier": SRC_PROG, "page": 20 + DECALAGE},
     } for i, c in enumerate(["culture", "économie", "pouvoir", "société", "territoire"], start=1)]
 
 
