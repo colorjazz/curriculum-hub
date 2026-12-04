@@ -9,6 +9,7 @@ Usage (module) : lignes = extraire(pdf_path, pages, colonnes, niveaux)
 Chaque ligne : {"page", "texte", "progression": {niveau: statut}}
 """
 import pdfplumber
+import re
 from PIL import Image
 import subprocess
 import tempfile
@@ -45,18 +46,32 @@ def _forme(img, im):
 
 
 def _fusionner(images):
-    """Certains pictogrammes sont découpés en deux images superposées (ex. à une bordure de ligne) : on les réunit."""
-    images = sorted(images, key=lambda i: (round(i["x0"]), i["top"]))
-    sortie = []
-    for im in images:
-        d = {k: im[k] for k in ("x0", "x1", "top", "bottom")}
-        p = sortie[-1] if sortie else None
-        if p and abs(p["x0"] - d["x0"]) < 1.5 and -0.5 <= d["top"] - p["bottom"] < 1.5 and (d["bottom"] - p["top"]) < 16:
-            p["bottom"] = max(p["bottom"], d["bottom"])
-            p["x1"] = max(p["x1"], d["x1"])
-        else:
-            sortie.append(d)
-    return sortie
+    """Réunit les images qui forment un même pictogramme :
+    - copies superposées et légèrement décalées (certains PDF empilent plusieurs fois la même étoile);
+    - morceaux découpés à une bordure de ligne (un au-dessus de l'autre)."""
+    boites = [{k: im[k] for k in ("x0", "x1", "top", "bottom")} for im in images]
+    change = True
+    while change:
+        change = False
+        for i in range(len(boites)):
+            for j in range(i + 1, len(boites)):
+                a, b = boites[i], boites[j]
+                ca = ((a["x0"] + a["x1"]) / 2, (a["top"] + a["bottom"]) / 2)
+                cb = ((b["x0"] + b["x1"]) / 2, (b["top"] + b["bottom"]) / 2)
+                superposees = abs(ca[0] - cb[0]) < 4 and abs(ca[1] - cb[1]) < 4
+                empilees = (abs(a["x0"] - b["x0"]) < 1.5 and -0.5 <= b["top"] - a["bottom"] < 1.5
+                            and (b["bottom"] - a["top"]) < 16)
+                empilees = empilees or (abs(a["x0"] - b["x0"]) < 1.5 and -0.5 <= a["top"] - b["bottom"] < 1.5
+                                        and (a["bottom"] - b["top"]) < 16)
+                if superposees or empilees:
+                    boites[i] = {"x0": min(a["x0"], b["x0"]), "x1": max(a["x1"], b["x1"]),
+                                 "top": min(a["top"], b["top"]), "bottom": max(a["bottom"], b["bottom"])}
+                    del boites[j]
+                    change = True
+                    break
+            if change:
+                break
+    return boites
 
 
 def _cases_pixels(img, top, bot, colonnes):
@@ -91,19 +106,25 @@ def _rendre(pdf_path, page_no, dossier):
     return Image.open(prefixe + ".png")
 
 
-def _lignes_tableau(page, x_gauche, x_droite, x_fin):
+def _lignes_tableau(page, x_gauche, x_droite, x_fin, filets_seulement=False):
     """Lignes du tableau : intervalles entre deux bordures horizontales consécutives.
     Les bordures viennent soit des filets (rectangles très minces), soit du haut et du bas des fonds de ligne :
     selon les documents, le MEQ utilise l'un ou l'autre. Retourne (haut, bas, pleine_largeur)."""
-    bords = []
+    filets, fonds = [], []
     for r in page.rects:
         if abs(r["x0"] - x_gauche) > 3 or r["x1"] < x_droite - 3:
             continue
         if r["height"] < 3:
-            bords.append(((r["top"] + r["bottom"]) / 2, r["x1"] > x_droite + 50))
+            filets.append(((r["top"] + r["bottom"]) / 2, r["x1"] > x_droite + 50))
         elif 8 < r["height"] < 400:
-            bords.append((r["top"], r["x1"] > x_droite + 50))
-            bords.append((r["bottom"], r["x1"] > x_droite + 50))
+            fonds.append((r["top"], r["x1"] > x_droite + 50))
+            fonds.append((r["bottom"], r["x1"] > x_droite + 50))
+    # filets_seulement : dans certains documents (ex. mathématique au secondaire), les fonds de ligne sont découpés
+    # ligne de texte par ligne de texte et créeraient de fausses lignes; seuls les filets séparent alors les lignes.
+    bords = filets if filets_seulement else filets + fonds
+    for l in page.lines:
+        if abs(l["top"] - l["bottom"]) < 1 and abs(l["x0"] - x_gauche) <= 3 and l["x1"] >= x_droite - 3:
+            bords.append((l["top"], l["x1"] > x_droite + 50))
     bords.sort()
     fusion = []
     for y, large in bords:
@@ -111,10 +132,28 @@ def _lignes_tableau(page, x_gauche, x_droite, x_fin):
             fusion[-1] = (fusion[-1][0], fusion[-1][1] or large)
         else:
             fusion.append((y, large))
+    # première ligne d'une page sans bordure du haut (le tableau commençait à la page précédente) :
+    # texte du tableau (petits caractères) au-dessus du premier filet
+    if fusion:
+        haut = [w["top"] for w in page.extract_words(extra_attrs=["size"])
+                if x_gauche + 4 <= w["x0"] < x_droite and w["bottom"] < fusion[0][0] - 0.5 and w["size"] < 10.5
+                and w["top"] > 8]
+        cases = haut and any(r["x0"] >= x_droite - 2 and r["width"] < 45 and r["top"] >= min(haut) - 4
+                             and r["bottom"] <= fusion[0][0] + 2 for r in page.rects)
+        if haut and not cases:  # ligne de titre (ex. « k. Fonctions ») : commence par une étiquette
+            premiers = sorted((w for w in page.extract_words() if x_gauche + 4 <= w["x0"] < x_droite
+                               and min(haut) - 1 <= w["top"] < fusion[0][0] - 0.5), key=lambda w: (round(w["top"]), w["x0"]))
+            cases = bool(premiers) and re.match(r"^([a-z]{1,4}|\d{1,2}|[A-Z])\.$", premiers[0]["text"]) is not None
+        if haut and cases and fusion[0][0] - min(haut) > 8:
+            fusion.insert(0, (min(haut) - 2, False))
     # dernière ligne d'une page sans bordure du bas (le tableau continue à la page suivante)
     if fusion:
         bas = [w["bottom"] for w in page.extract_words()
-               if x_gauche <= w["x0"] < x_droite and w["top"] > fusion[-1][0] + 2 and w["bottom"] < page.height - 25 and not w["text"].isdigit()]
+               if x_gauche <= w["x0"] < x_droite and w["top"] > fusion[-1][0] + 2 and w["bottom"] < page.height - 15]
+        if bas:
+            # inclure les pictogrammes et étiquettes de séquence de cette dernière ligne
+            bas += [im["bottom"] for im in page.images if im["x0"] >= x_droite - 2 and im["top"] > fusion[-1][0]
+                    and im["bottom"] < page.height - 15 and im["top"] < max(bas) + 25]
         if bas and max(bas) - fusion[-1][0] > 8:
             fusion.append((max(bas) + 2, False))
     lignes = []
@@ -131,43 +170,57 @@ UNITES = {"m", "dm", "cm", "mm", "km"}
 
 
 def _mots(page, top, bot, x0, x1):
-    """Mots d'une zone, avec les exposants recollés au mot qui les précède.
-    Exposant lettre (1er, 2e) : recollé. Exposant chiffre : recollé après une unité (m2, cm3),
-    sinon c'est un appel de note de bas de page et on le retire."""
-    mots = [w for w in page.extract_words(extra_attrs=["size"])
+    """Mots d'une zone. Les exposants et indices (petits caractères collés à un mot plus grand, surélevés ou abaissés :
+    1er, m2, mv2, N2, Fg) restent dans le flux, ramenés sur la ligne de leur mot hôte.
+    Un chiffre en exposant après un mot ordinaire, en fin de ligne ou avant un autre mot, est un appel de note : retiré.
+    Les petits caractères au même niveau que le texte (ex. « Note : … ») restent des mots ordinaires."""
+    mots = [dict(w) for w in page.extract_words(extra_attrs=["size"])
             if w["x0"] >= x0 - 1 and w["x1"] <= x1 + 1 and w["top"] >= top - 1 and w["bottom"] <= bot + 1]
-    normaux = [w for w in mots if w["size"] >= 8.5]
-    taille = max((w["size"] for w in mots), default=0)
-    if not normaux:  # zone entièrement en petits caractères (ex. balises « centièmes »)
-        return [dict(w) for w in mots]
-    sortie = [dict(w) for w in normaux]
+    sortie = []
     for w in mots:
-        if w["size"] >= 8.5:
-            continue
-        hote = min((m for m in sortie if abs(m["x1"] - w["x0"]) < 2.5 and abs(m["top"] - w["top"]) < 6),
-                   key=lambda m: abs(m["x1"] - w["x0"]), default=None)
-        if hote is None:
-            continue
-        if w["text"].isdigit() and hote["text"].strip(",;.") not in UNITES:
-            continue  # appel de note
-        hote["text"] += w["text"]
-        hote["x1"] = w["x1"]
+        hote = None
+        if w["size"] < 8.5:
+            hote = min((m for m in mots if m is not w and m["size"] >= w["size"] + 0.8 and abs(m["x1"] - w["x0"]) < 2.5
+                        and abs(m["bottom"] - w["bottom"]) < 8
+                        and (m["bottom"] - w["bottom"] > 1.5 or w["top"] - m["top"] > 1.5)),
+                       key=lambda m: abs(m["x1"] - w["x0"]), default=None)
+        if hote is not None:
+            exposant = hote["bottom"] - w["bottom"] > 1.5
+            coeur = hote["text"].strip(",;.()")
+            suivant = any(abs(m["x0"] - w["x1"]) < 1.5 and abs(m["bottom"] - hote["bottom"]) < 2 for m in mots)
+            if exposant and w["text"].isdigit() and coeur not in UNITES and not any(c.isdigit() for c in coeur) \
+                    and (len(coeur) > 3 or not suivant):
+                continue  # appel de note de bas de page
+            w["bottom"] = hote["bottom"]  # même ligne que l'hôte
+            w["script"] = True
+        sortie.append(w)
     return sortie
 
 
 def _texte(page, top, bot, x_gauche, x_droite):
     mots = _mots(page, top, bot, x_gauche, x_droite)
-    mots.sort(key=lambda w: (round(w["bottom"] / 3), w["x0"]))
+    # regrouper par ligne (bas des caractères), puis joindre en tenant compte des écarts :
+    # un exposant ou un indice collé à son voisin ne reçoit pas d'espace
+    mots.sort(key=lambda w: w["bottom"])
     lignes, courante, y = [], [], None
     for w in mots:
         if y is not None and abs(w["bottom"] - y) > 3:
-            lignes.append(" ".join(courante))
+            lignes.append(courante)
             courante = []
-        courante.append(w["text"])
-        y = w["bottom"]
+        courante.append(w)
+        y = w["bottom"] if y is None or not courante[:-1] else y
     if courante:
-        lignes.append(" ".join(courante))
-    return lignes
+        lignes.append(courante)
+    sortie = []
+    for ligne in lignes:
+        ligne.sort(key=lambda w: w["x0"])
+        txt, prec = "", None
+        for w in ligne:
+            colle = prec is not None and (w.get("script") or prec.get("script")) and w["x0"] - prec["x1"] < 1.0
+            txt += ("" if prec is None or colle else " ") + w["text"]
+            prec = w
+        sortie.append(txt)
+    return sortie
 
 
 def _geometrie(page, x_gauche, x_fin, n):
@@ -182,10 +235,12 @@ def _geometrie(page, x_gauche, x_fin, n):
     return x_droite, [(x_droite + i * pas, x_droite + (i + 1) * pas) for i in range(n)]
 
 
-def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None):
+def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None, sequences=None, filets_seulement=False):
     """niveaux : clés des cases, de gauche à droite (ex. prim1 à prim6, ou STE:sec4 pour un parcours).
     geometrie : (x_droite, [(x0, x1), ...]) si les cases n'ont pas toutes la même largeur;
-    sinon elles sont déduites de chaque page."""
+    sinon elles sont déduites de chaque page.
+    sequences : (x0, x1, {indices de colonnes}, {initiale: nom}) quand certaines lignes sont subdivisées par séquence
+    (ex. CST / TS / SN en 4e et 5e secondaire) : la clé devient « CST:sec4 »."""
     sortie = []
     pdf = pdfplumber.open(pdf_path)
     with tempfile.TemporaryDirectory() as tmp:
@@ -215,22 +270,36 @@ def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None):
                 symboles.append(((im["top"] + im["bottom"]) / 2, col, "amorce" if ratio > SEUIL else "maitrise"))
             bleus = []
             for r in page.rects:
-                if r["x0"] >= colonnes[0][0] - 2 and _proche(r.get("non_stroking_color"), BLEU):
+                if r["x0"] >= colonnes[0][0] - 4 and _proche(r.get("non_stroking_color"), BLEU):
                     for i, (a, b) in enumerate(colonnes):
                         if r["x0"] <= (a + b) / 2 <= r["x1"]:
                             bleus.append((r["top"], r["bottom"], i))
             grandes = [im for im in page.images if im["x1"] - im["x0"] > 100 and im["x1"] > colonnes[0][0]]
-            for top, bot, large in _lignes_tableau(page, x_gauche, x_droite, x_fin):
+            for top, bot, large in _lignes_tableau(page, x_gauche, x_droite, x_fin, filets_seulement):
                 prog = {}
+                etiquettes = []
+                if sequences:
+                    etiquettes = [((w["top"] + w["bottom"]) / 2, w["text"]) for w in page.extract_words()
+                                  if sequences[0] - 2 <= w["x0"] and w["x1"] <= sequences[1] + 2
+                                  and top - 1 <= (w["top"] + w["bottom"]) / 2 <= bot + 1 and w["text"].isalpha()]
+
+                def cle(col, y):
+                    if etiquettes and col in sequences[2]:
+                        lettre = min(etiquettes, key=lambda e: abs(e[0] - y))[1][0]
+                        return sequences[3].get(lettre, lettre) + ":" + niveaux[col]
+                    return niveaux[col]
                 if not large and any(im["top"] < (top + bot) / 2 < im["bottom"] for im in grandes):
                     for col, statut in _cases_pixels(rendu, top, bot, colonnes).items():
                         prog[niveaux[col]] = statut
                 for y, col, statut in symboles:
                     if top <= y <= bot:
-                        prog[niveaux[col]] = statut
+                        prog[cle(col, y)] = statut
                 for t, b, col in bleus:
                     recouvre = min(b, bot) - max(t, top)
-                    if recouvre > 0.6 * (bot - top) and niveaux[col] not in prog:
+                    if etiquettes and col in sequences[2]:
+                        if top - 1 <= (t + b) / 2 <= bot + 1 and recouvre > 0:
+                            prog.setdefault(cle(col, (t + b) / 2), "reinvestissement")
+                    elif recouvre > 0.6 * (bot - top) and niveaux[col] not in prog:
                         prog[niveaux[col]] = "reinvestissement"
                 bruts = [w for w in page.extract_words(extra_attrs=["size"])
                          if w["x0"] >= x_droite - 1 and w["x1"] <= x_fin + 1 and w["top"] >= top - 1 and w["bottom"] <= bot + 1]
@@ -249,5 +318,6 @@ def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None):
                                "texteLarge": _texte(page, top, bot, x_gauche, x_fin),
                                "cases": {niveaux[c]: " ".join(v) for c, v in sorted(cases.items())},
                                "marques": sorted({m for y, m in marques if top <= y <= bot}),
-                               "progression": {n: prog[n] for n in niveaux if n in prog}})
+                               "sequences": [e[1] for e in etiquettes],
+                               "progression": dict(sorted(prog.items()))})
     return sortie

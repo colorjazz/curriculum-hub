@@ -35,6 +35,7 @@ scripts/build_<programme>.py
 | Programme | Fichier | Contenu |
 |---|---|---|
 | Mathématique (prim1-prim6) | `data/primaire/mathematique/mathematique.json` | 5 champs, 3 sous-champs, 23 sections, 143 savoirs, 84 précisions, 42 blocs de vocabulaire et symboles, chacun avec sa progression année par année; 3 compétences avec pondérations; 10 critères |
+| Mathématique (sec1-sec5), séquences CST, TS, SN | `data/secondaire/mathematique/mathematique.json` | 7 domaines, 15 sous-domaines, 30 sections, 258 savoirs, 193 précisions, 33 sous-précisions; colonne 6e primaire gardée (`prim6`) pour la continuité; progression par séquence en 4e et 5e dans `progressionParcours`; 65 notes du Ministère; 30 énoncés avec formule marqués `aVerifier`; 3 compétences (30 % / 70 %), 12 critères |
 | Science et technologie (sec1-sec4) et STE (sec4) | `data/secondaire/science-technologie/science-technologie.json` | 4 univers + techniques + stratégies, 27 sections, 295 concepts, 46 sous-concepts, 644 énoncés avec progression année par année (STE dans `progressionParcours`); énoncés propres à ST marqués `stSeulement`; acquis du primaire par section; 3 compétences (pratique 40 %, théorie 60 %), 9 critères |
 | Monde contemporain, 2 unités (sec5) | `data/secondaire/univers-social/monde-contemporain.json` | 3 thèmes (angle d'entrée, 2 enjeux, concepts prescrits), 17 sections, 23 sous-sections, 124 connaissances; 7 opérations intellectuelles |
 | Éducation financière (sec5) | `data/secondaire/univers-social/education-financiere.json` | 3 enjeux financiers, 10 concepts, 14 sections, 66 connaissances |
@@ -47,6 +48,8 @@ Les scripts lisent le PDF officiel (pas une copie retapée), ce qui permet de re
 - `scripts/extract_precision.py` : lecteur générique des listes « Précision des apprentissages » (1. / 1.1. / a.) du secondaire.
 - `scripts/extract_pda.py` : lecteur générique des tableaux de Progression des apprentissages. Il lit la géométrie du PDF (flèches et étoiles sont des images, le réinvestissement est une case bleue), parce que l'extraction de texte seule perd ces symboles.
 - Dépendances : Python 3, `pdfplumber`, `Pillow`, et `pdftoppm` (poppler).
+
+Chaque modification de `extract_pda.py` est vérifiée en reconstruisant les programmes déjà convertis : la sortie doit rester identique, ou chaque différence doit être une correction vérifiée.
 
 ```
 python3 scripts/build_mathematique_primaire.py PFEQ-progression-apprentissages-mathematique-primaire.pdf data/primaire/mathematique/mathematique.json

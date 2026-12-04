@@ -312,7 +312,7 @@
       "parent": "sec-science-technologie.mat.a.01.b",
       "type": "enonce",
       "code": "ii",
-      "libelle": "Choisir l’unité de mesure appropriée pour exprimer un volume (ex. : 120 mL ou 0,12 L ou 120 cm3 )",
+      "libelle": "Choisir l’unité de mesure appropriée pour exprimer un volume (ex. : 120 mL ou 0,12 L ou 120 cm3)",
       "ordre": 2,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -2362,7 +2362,7 @@
       "id": "sec-science-technologie.mat.b.03.i.i.e03",
       "parent": "sec-science-technologie.mat.b.03.i.i",
       "type": "enonce",
-      "libelle": "Identifier des molécules qui comportent une liaison covalente (ex. : N , CO )",
+      "libelle": "Identifier des molécules qui comportent une liaison covalente (ex. : N2, CO2)",
       "ordre": 3,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -2422,7 +2422,7 @@
       "id": "sec-science-technologie.mat.b.03.i.ii.e03",
       "parent": "sec-science-technologie.mat.b.03.i.ii",
       "type": "enonce",
-      "libelle": "Identifier des molécules qui comportent une liaison ionique (ex. : NaCl, NH OH)",
+      "libelle": "Identifier des molécules qui comportent une liaison ionique (ex. : NaCl, NH4OH)",
       "ordre": 3,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -3238,7 +3238,7 @@
       "parent": "sec-science-technologie.mat.b.05.j",
       "type": "enonce",
       "code": "ii",
-      "libelle": "Appliquer la relation mathématique entre l’énergie cinétique, la masse et la vitesse (Ek = ½mv )",
+      "libelle": "Appliquer la relation mathématique entre l’énergie cinétique, la masse et la vitesse (Ek = ½mv2)",
       "ordre": 2,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -3456,7 +3456,7 @@
       "parent": "sec-science-technologie.mat.c.01.c",
       "type": "enonce",
       "code": "i",
-      "libelle": "Définir un élément comme étant une substance pure formée d’une seule sorte d’atomes (ex. : Fe, N )",
+      "libelle": "Définir un élément comme étant une substance pure formée d’une seule sorte d’atomes (ex. : Fe, N2)",
       "ordre": 1,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -3897,7 +3897,7 @@
       "parent": "sec-science-technologie.mat.c.01.m",
       "type": "enonce",
       "code": "i",
-      "libelle": "Reconnaître des ions polyatomiques usuels (ex. : NH , OH, NO , CO , SO , PO ) à l’aide de leur nom, de leur formule ou de leur composition",
+      "libelle": "Reconnaître des ions polyatomiques usuels (ex. : NH4+ , OH, - NO3- , CO32- , SO42- , PO43- ) à l’aide de leur nom, de leur formule ou de leur composition",
       "ordre": 1,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -4826,7 +4826,7 @@
       "parent": "sec-science-technologie.mat.f.01.c",
       "type": "enonce",
       "code": "ii",
-      "libelle": "Appliquer la relation mathématique entre la tension, la résistance et l’intensité du courant dans un circuit électrique (U = R ) I",
+      "libelle": "Appliquer la relation mathématique entre la tension, la résistance et l’intensité du courant dans un circuit électrique (U = R I )",
       "ordre": 2,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -5148,7 +5148,7 @@
       "parent": "sec-science-technologie.mat.f.01.h",
       "type": "enonce",
       "code": "i",
-      "libelle": "Appliquer la relation mathématique entre la force électrique, les quantités de charges électriques et la distance qui sépare ces charges (F = kq q /r )",
+      "libelle": "Appliquer la relation mathématique entre la force électrique, les quantités de charges électriques et la distance qui sépare ces charges (F = kq1q2/r2)",
       "ordre": 1,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -6970,6 +6970,29 @@
       }
     },
     {
+      "id": "sec-science-technologie.viv.b.c.ii",
+      "parent": "sec-science-technologie.viv.b.c",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Décrire le rôle des principaux constituants cellulaires visibles au microscope",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
+        "page": 21
+      },
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement"
+      },
+      "progressionParcours": {
+        "STE": {
+          "sec4": "reinvestissement"
+        }
+      }
+    },
+    {
       "id": "sec-science-technologie.viv.b.d",
       "parent": "sec-science-technologie.viv.b",
       "type": "concept",
@@ -7800,7 +7823,7 @@
       "parent": "sec-science-technologie.viv.d.g1.02.c",
       "type": "enonce",
       "code": "i",
-      "libelle": "Déterminer la compatibilité ou l’incompatibilité des groupes sanguins entre eux (ex. : un individu du groupe A- ne peut recevoir que du sang de type O- ou A)",
+      "libelle": "Déterminer la compatibilité ou l’incompatibilité des groupes sanguins entre eux (ex. : un individu du groupe A- ne peut recevoir que du sang de type O- ou A) -",
       "ordre": 1,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -8453,7 +8476,7 @@
       "id": "sec-science-technologie.viv.d.g2.01.c.ii.e03",
       "parent": "sec-science-technologie.viv.d.g2.01.c.ii",
       "type": "enonce",
-      "libelle": "Décrire le rôle des canaux semi-circulaires dans le maintien de",
+      "libelle": "Décrire le rôle des canaux semi-circulaires dans le maintien de l’équilibre",
       "ordre": 3,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
@@ -11957,7 +11980,7 @@
         "page": 32
       },
       "attributs": {
-        "acquisPrimaire": "L’élève apprend que le cycle des jours et des nuits est lié à la rotation de la Terre. Il distingue étoile, planète et lune à l’intérieur du système solaire. Il décrit des changements saisonniers (ex. : variations de température, luminosité, types de"
+        "acquisPrimaire": "L’élève apprend que le cycle des jours et des nuits est lié à la rotation de la Terre. Il distingue étoile, planète et lune à l’intérieur du système solaire. Il décrit des changements saisonniers (ex. : variations de température, luminosité, types de précipitations), notamment la position apparente du Soleil et son influence sur la longueur des ombres."
       }
     },
     {
@@ -16412,7 +16435,7 @@
       "parent": "sec-science-technologie.tech.a.01.d",
       "type": "enonce",
       "code": "iii",
-      "libelle": "Coter des projections orthogonales à vues multiples en respectant les",
+      "libelle": "Coter des projections orthogonales à vues multiples en respectant les principales règles de cotation",
       "ordre": 3,
       "source": {
         "fichier": "PFEQ-progression-apprentissages-science-technologie-secondaire.pdf",
