@@ -45,6 +45,9 @@ scripts/build_<programme>.py
 | Monde contemporain, 2 unités (sec5) | `data/secondaire/univers-social/monde-contemporain.json` | 3 thèmes (angle d'entrée, 2 enjeux, concepts prescrits), 17 sections, 23 sous-sections, 124 connaissances; 7 opérations intellectuelles |
 | Éducation financière (sec5) | `data/secondaire/univers-social/education-financiere.json` | 3 enjeux financiers, 10 concepts, 14 sections, 66 connaissances |
 | Histoire du Québec et du Canada (sec3-sec4) | `data/secondaire/univers-social/histoire-quebec-canada.json` | 8 périodes, 103 thèmes, 428 connaissances, 24 concepts particuliers, 5 concepts communs, 4 critères, 7 opérations intellectuelles |
+| Français, langue d'enseignement (sec1-sec5) | `data/secondaire/francais/francais.json` | 7 modes de discours (description à poésie) et 4 ressources de la langue (nommer et caractériser, situer dans le temps, discours rapportés, modaliser); 1062 éléments, dont 739 avec progression; modalités L / É / O de chaque case dans `attributs.modalites`, et `statutsParModalite` quand une case porte deux symboles (19 cas); renvois en petites capitales (`renvois`), pages des programmes P1 / P2 (`pagesProgramme`), notions vues au primaire (`acquisPrimaire`); 3 compétences (écrire 50 % et oral 10 % en 5e), 16 critères |
+| Anglais, langue seconde, programme de base (sec1-sec5) | `data/secondaire/anglais/anglais-base.json` | 5 volets (culture, répertoire linguistique, stratégies, démarches, textes), 158 éléments avec progression; définition de chaque stratégie dans `description`; listes (domaines généraux de formation, compétences transversales) en éléments; Culture et Stratégies marqués `auBulletin: false` (rétroaction seulement); 3 compétences (40 / 30 / 30 %), 10 critères |
+| Anglais, langue seconde, programme enrichi (sec1-sec5) | `data/secondaire/anglais/anglais-enrichi.json` | Même structure, avec les sections de réflexion (B.2, C.2, D.2…); 165 éléments avec progression; pondérations 40 / 30 / 30 % (sec1-sec3) et 34 / 33 / 33 % (sec4-sec5) |
 
 ## Reconstruire un fichier
 
@@ -52,6 +55,7 @@ Les scripts lisent le PDF officiel (pas une copie retapée), ce qui permet de re
 
 - `scripts/extract_precision.py` : lecteur générique des listes « Précision des apprentissages » (1. / 1.1. / a.) du secondaire.
 - `scripts/extract_pda.py` : lecteur générique des tableaux de Progression des apprentissages. Il lit la géométrie du PDF (flèches et étoiles sont des images, le réinvestissement est une case bleue), parce que l'extraction de texte seule perd ces symboles.
+- `extract_pda.lire_cases` : relecture des cases dans le rendu de la page, symbole par symbole. Elle sert au français (une case peut porter une étoile pour L et une flèche pour É, que la lecture des images fusionnerait) et à l'anglais (le bleu du réinvestissement y est codé en CMJN, que la lecture par couleur PDF ne reconnaît pas).
 - Dépendances : Python 3, `pdfplumber`, `Pillow`, et `pdftoppm` (poppler).
 
 Chaque modification de `extract_pda.py` est vérifiée en reconstruisant les programmes déjà convertis : la sortie doit rester identique, ou chaque différence doit être une correction vérifiée.

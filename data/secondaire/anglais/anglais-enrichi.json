@@ -1,0 +1,4752 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "sec-anglais-enrichi",
+    "titre": "Anglais, langue seconde (programme enrichi)",
+    "domaine": "Langues",
+    "discipline": "Anglais, langue seconde",
+    "ordre": "secondaire",
+    "niveaux": [
+      "sec1",
+      "sec2",
+      "sec3",
+      "sec4",
+      "sec5"
+    ],
+    "anneePublication": 2010,
+    "sources": [
+      {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "driveId": "1q8xP0TJdsr5EdovVf3bqrvNED2tEPz-f",
+        "role": "progression"
+      },
+      {
+        "fichier": "PFEQ-anglais-langue-seconde-premier-cycle-secondaire.pdf",
+        "driveId": "18DOXRtT3b6NsIaUptipjjcOk4zMDZv0I",
+        "role": "programme"
+      },
+      {
+        "fichier": "PFEQ-anglais-langue-seconde-enrichi-deuxieme-cycle-secondaire.pdf",
+        "driveId": "1V5_Lo9NCBglyN8aLYCeEBi7f_1oancQQ",
+        "role": "programme"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-anglais-langue-seconde-secondaire.pdf",
+        "driveId": "1tKzSMLONY68yQOvTgh6TLGVE9AgkhPkI",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "sec-anglais-enrichi.comp1",
+      "numero": 1,
+      "enonce": "Interagir oralement en anglais",
+      "ponderation": {
+        "sec1": 40,
+        "sec2": 40,
+        "sec3": 40,
+        "sec4": 34,
+        "sec5": 34
+      },
+      "criteres": [
+        "sec-anglais-enrichi.crit1",
+        "sec-anglais-enrichi.crit2",
+        "sec-anglais-enrichi.crit3",
+        "sec-anglais-enrichi.crit4",
+        "sec-anglais-enrichi.crit5",
+        "sec-anglais-enrichi.crit6"
+      ]
+    },
+    {
+      "id": "sec-anglais-enrichi.comp2",
+      "numero": 2,
+      "enonce": "Réinvestir sa compréhension des textes",
+      "ponderation": {
+        "sec1": 30,
+        "sec2": 30,
+        "sec3": 30,
+        "sec4": 33,
+        "sec5": 33
+      },
+      "criteres": [
+        "sec-anglais-enrichi.crit1",
+        "sec-anglais-enrichi.crit7",
+        "sec-anglais-enrichi.crit8",
+        "sec-anglais-enrichi.crit5",
+        "sec-anglais-enrichi.crit6"
+      ]
+    },
+    {
+      "id": "sec-anglais-enrichi.comp3",
+      "numero": 3,
+      "enonce": "Écrire et produire des textes",
+      "ponderation": {
+        "sec1": 30,
+        "sec2": 30,
+        "sec3": 30,
+        "sec4": 33,
+        "sec5": 33
+      },
+      "criteres": [
+        "sec-anglais-enrichi.crit1",
+        "sec-anglais-enrichi.crit9",
+        "sec-anglais-enrichi.crit3",
+        "sec-anglais-enrichi.crit10",
+        "sec-anglais-enrichi.crit5",
+        "sec-anglais-enrichi.crit6"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "sec-anglais-enrichi.crit1",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages",
+      "description": "Culture et Stratégies : rétroaction seulement (voir attributs.auBulletin des volets)"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit2",
+      "libelle": "Participation aux interactions orales"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit3",
+      "libelle": "Contenu du message"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit4",
+      "libelle": "Articulation du message"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit5",
+      "libelle": "Utilisation de stratégies et de ressources (1er cycle)",
+      "auBulletin": false,
+      "description": "Fait l’objet d’une rétroaction, mais n’entre pas dans le résultat au bulletin"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit6",
+      "libelle": "Gestion des stratégies et des ressources (2e cycle)",
+      "auBulletin": false,
+      "description": "Fait l’objet d’une rétroaction, mais n’entre pas dans le résultat au bulletin"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit7",
+      "libelle": "Signes manifestes de la compréhension des textes au moyen de la démarche de réponse"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit8",
+      "libelle": "Utilisation des connaissances tirées des textes dans une tâche de réinvestissement"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit9",
+      "libelle": "Participation aux démarches d’écriture et de production",
+      "auBulletin": false,
+      "description": "Fait l’objet d’une rétroaction, mais n’entre pas dans le résultat au bulletin"
+    },
+    {
+      "id": "sec-anglais-enrichi.crit10",
+      "libelle": "Formulation du message"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "volet",
+      "etiquette": "Volet",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "rubrique",
+      "etiquette": "Rubrique",
+      "evaluable": true
+    },
+    {
+      "type": "sous-rubrique",
+      "etiquette": "Stratégie ou sous-rubrique",
+      "evaluable": true
+    },
+    {
+      "type": "precision",
+      "etiquette": "Précision",
+      "evaluable": true
+    },
+    {
+      "type": "element",
+      "etiquette": "Élément d’une liste",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "sec-anglais-enrichi.culture",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Culture",
+      "ordre": 1,
+      "attributs": {
+        "auBulletin": false
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sa",
+      "parent": "sec-anglais-enrichi.culture",
+      "type": "section",
+      "code": "A",
+      "libelle": "Dimension esthétique",
+      "ordre": 1,
+      "attributs": {
+        "description": "Produits culturels tels que le cinéma, la littérature, le théâtre, la musique, les médias qui représentent les cultures anglophones"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sa.a",
+      "parent": "sec-anglais-enrichi.culture.sa",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Explorer les produits culturels de cultures anglophones",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "amorce"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sa.b",
+      "parent": "sec-anglais-enrichi.culture.sa",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Comparer les produits culturels ciblés de cultures anglophones à ceux de sa propre culture",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sa.c",
+      "parent": "sec-anglais-enrichi.culture.sa",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Intégrer ses connaissances sur les produits culturels ciblés de cultures anglophones dans ses propres textes écrits et médiatiques",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sb",
+      "parent": "sec-anglais-enrichi.culture",
+      "type": "section",
+      "code": "B",
+      "libelle": "Dimension sociologique",
+      "ordre": 2,
+      "attributs": {
+        "description": "Modes de vie en lien avec différents thèmes comme la famille, les relations personnelles, les loisirs, les us et coutumes, les héros, l’histoire"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sb.a",
+      "parent": "sec-anglais-enrichi.culture.sb",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Explorer les modes de vie de cultures anglophones",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "amorce"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sb.b",
+      "parent": "sec-anglais-enrichi.culture.sb",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Comparer les modes de vie ciblés de cultures anglophones à ceux de sa propre culture",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sb.c",
+      "parent": "sec-anglais-enrichi.culture.sb",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Intégrer ses connaissances sur les modes de vie ciblés de cultures anglophones dans ses propres textes écrits et médiatiques",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sc",
+      "parent": "sec-anglais-enrichi.culture",
+      "type": "section",
+      "code": "C",
+      "libelle": "Dimension sociolinguistique",
+      "ordre": 3,
+      "attributs": {
+        "description": "Conventions de communication telles que les conventions sociales, les aptitudes paralinguistiques, le code linguistique, l’humour"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sc.a",
+      "parent": "sec-anglais-enrichi.culture.sc",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Explorer les conventions de communication de cultures anglophones",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "amorce"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sc.b",
+      "parent": "sec-anglais-enrichi.culture.sc",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Comparer les conventions de communication ciblées de cultures anglophones à celles de sa propre culture",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sc.c",
+      "parent": "sec-anglais-enrichi.culture.sc",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Utiliser ses connaissances sur les conventions de communication ciblées de cultures anglophones pour comprendre les autres et communiquer avec eux",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sd",
+      "parent": "sec-anglais-enrichi.culture",
+      "type": "section",
+      "code": "D",
+      "libelle": "Réflexion sur les trois dimensions culturelles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.culture.sd.a",
+      "parent": "sec-anglais-enrichi.culture.sd",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à sa connaissance des trois dimensions de cultures anglophones ciblées (ex. les outils d’autoévaluation, les discussions en classe, les journaux de bord)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Répertoire linguistique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa",
+      "parent": "sec-anglais-enrichi.repertoire",
+      "type": "section",
+      "code": "A",
+      "libelle": "Langue fonctionnelle",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01",
+      "parent": "sec-anglais-enrichi.repertoire.sa",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Participer à la vie de la classe",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.a",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Observer les conventions sociales pour :",
+      "ordre": 1,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.a.e01",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01.a",
+      "type": "element",
+      "libelle": "saluer quelqu’un (ex. How are you?)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.a.e02",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01.a",
+      "type": "element",
+      "libelle": "prendre congé (ex. See you later!)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.a.e03",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01.a",
+      "type": "element",
+      "libelle": "utiliser des expressions de politesse (ex. You’re more than welcome.)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.a.e04",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01.a",
+      "type": "element",
+      "libelle": "présenter des excuses (ex. Sorry, I didn’t mean to…)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.b",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Prendre du temps pour trouver quoi dire et comment le dire (ex. Wait a second.)",
+      "ordre": 2,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.c",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Inviter les interlocuteurs à prendre part à la conversation et à maintenir l’interaction au moyen de réparties et de connecteurs (ex. What about you? I see what you mean, but…)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.d",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Faire des mises en garde (ex. Be careful!)",
+      "ordre": 4,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.e",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "e",
+      "libelle": "Demander, accorder ou refuser une permission (ex. Do you mind if…? Sure, no problem.)",
+      "ordre": 5,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.f",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "f",
+      "libelle": "Donner des directives ou consignes et participer aux routines de classe (ex. Write this down. How was your weekend?)",
+      "ordre": 6,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.g",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "g",
+      "libelle": "Faire, accepter ou refuser des invitations (ex. Would you like to…? Yes, I’d love to.)",
+      "ordre": 7,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.h",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "h",
+      "libelle": "Solliciter, offrir et recevoir des clarifications (ex. Could you repeat, please? What does… mean? What I wanted to say is…)",
+      "ordre": 8,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.i",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "i",
+      "libelle": "Demander, offrir et recevoir de l’aide (ex. Can you help me with…? Let me give you a hand with…,That’s okay; I can manage on my own.)",
+      "ordre": 9,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.j",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "j",
+      "libelle": "Demander, offrir et recevoir des suggestions (ex. Let’s…, Should I…? Sure, that’s a good idea.)",
+      "ordre": 10,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.k",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "k",
+      "libelle": "Interrompre poliment une conversation (ex. Before you continue…)",
+      "ordre": 11,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.l",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "l",
+      "libelle": "Utiliser des mots de remplissage pour entretenir la conversation (ex. I mean…)",
+      "ordre": 12,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.m",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "m",
+      "libelle": "Utiliser des marqueurs de relation pour faire le lien entre les idées (ex. Then…, Next…)",
+      "ordre": 13,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.01.n",
+      "parent": "sec-anglais-enrichi.repertoire.sa.01",
+      "type": "precision",
+      "code": "n",
+      "libelle": "Demander, donner et recevoir des conseils et une rétroaction (ex. I think you should…, I can help you with..., I don’t see it that way because…, I see what you mean…)",
+      "ordre": 14,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02",
+      "parent": "sec-anglais-enrichi.repertoire.sa",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Partager de l’information",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.a",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Énoncer des capacités et se renseigner sur celles des autres (ex. I can/can’t…, Do they know how to…?)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.b",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Exprimer des sentiments et se renseigner sur ceux des autres (ex. I’m thrilled. How do you feel about…?)",
+      "ordre": 2,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.c",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Exprimer des intérêts, des goûts et des préférences et se renseigner sur ceux des autres (ex. I can’t stand…, What’s your favourite…?)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.d",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Exprimer son accord ou son désaccord et demander aux autres s’ils sont en accord ou en désaccord (ex. We don’t agree with..., Do you agree?)",
+      "ordre": 4,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.e",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "e",
+      "libelle": "Exprimer des besoins, des désirs et des obligations et se renseigner sur ceux des autres (ex. I need…, What does she want?)",
+      "ordre": 5,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.f",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "f",
+      "libelle": "Identifier et décrire des personnes, des animaux, des objets, des lieux et se renseigner sur ceux-ci (ex. He is…, It looks…, Who are they?)",
+      "ordre": 6,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.g",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "g",
+      "libelle": "Identifier et décrire des événements, des expériences, des idées, des problématiques et se renseigner sur ceux-ci (ex. This is about…, It is important because…, What happened next?)",
+      "ordre": 7,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.h",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "h",
+      "libelle": "Demander une information (ex. Who/What/Where/When/Why/How…? Does he…? Can they…? Are you…?)",
+      "ordre": 8,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.i",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "i",
+      "libelle": "Émettre des opinions et demander l’opinion des autres (ex. In my opinion…, What do you think?)",
+      "ordre": 9,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.j",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "j",
+      "libelle": "Appuyer ses opinions et demander aux autres d’appuyer les leurs (ex. I believe this because…, What are your arguments?)",
+      "ordre": 10,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.k",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "k",
+      "libelle": "Exprimer une décision ou une indécision et demander aux autres s’ils ont pris leur décision (ex. I decided that…, Have you made up your mind?)",
+      "ordre": 11,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.02.l",
+      "parent": "sec-anglais-enrichi.repertoire.sa.02",
+      "type": "precision",
+      "code": "l",
+      "libelle": "Commencer et terminer des conversations téléphoniques et utiliser la messagerie vocale (ex. Hello, I’m calling about…, Please leave a message.)",
+      "ordre": 12,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.03",
+      "parent": "sec-anglais-enrichi.repertoire.sa",
+      "type": "rubrique",
+      "code": "3",
+      "libelle": "Promouvoir la coopération",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.03.a",
+      "parent": "sec-anglais-enrichi.repertoire.sa.03",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Favoriser le travail d’équipe et les échanges harmonieux (ex. We need to agree on this…, I think it would be better if…, I can take care of…, I’ll take notes.)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.03.b",
+      "parent": "sec-anglais-enrichi.repertoire.sa.03",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Faire part de ses réflexions sur le travail de l’équipe (ex. Our team has to…, I didn’t follow our plan…, We need to adjust…, Next time we should…)",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.04",
+      "parent": "sec-anglais-enrichi.repertoire.sa",
+      "type": "rubrique",
+      "code": "4",
+      "libelle": "Utiliser la démarche de réponse pour construire le sens des textes avec les",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.04.a",
+      "parent": "sec-anglais-enrichi.repertoire.sa.04",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Discuter de sa compréhension du sens littéral des textes explorés avec les autres (ex. The title means…, What did you notice about this text? Based on the pictures, I think…)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.04.b",
+      "parent": "sec-anglais-enrichi.repertoire.sa.04",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Discuter de sa compréhension du sens figuré des textes explorés avec les autres (ex. What the author is trying to say…, I think the message of the text is…, The title suggests…)",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.04.c",
+      "parent": "sec-anglais-enrichi.repertoire.sa.04",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Discuter avec les autres des liens personnels établis avec les textes (ex. This happened to me once…, Two years ago, my sister…, Would you react in the same way?)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.04.d",
+      "parent": "sec-anglais-enrichi.repertoire.sa.04",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Discuter avec les autres des généralisations faites à partir des problématiques des textes (ex. Our school would probably…, What could we do about this situation?)",
+      "ordre": 4,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.05",
+      "parent": "sec-anglais-enrichi.repertoire.sa",
+      "type": "rubrique",
+      "code": "5",
+      "libelle": "Utiliser les démarches d’écriture et de production",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.05.a",
+      "parent": "sec-anglais-enrichi.repertoire.sa.05",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Discuter des éléments constitutifs dans les modèles de textes écrits et médiatiques avant de s’engager dans les démarches (ex. A chart is useful to…, I noticed that this text has…, The table of contents is important for…)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.05.b",
+      "parent": "sec-anglais-enrichi.repertoire.sa.05",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Discuter des caractéristiques internes (le sujet ou l’information, le langage, les éléments constitutifs) et contextuelles (l’intention de communication, le destinataire, les repères culturels) au moment d’analyser des modèles de textes écrits et médiatiques (ex. What type of language does the author use? What’s the purpose of this text? The audience for this text is…)",
+      "ordre": 2,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.05.c",
+      "parent": "sec-anglais-enrichi.repertoire.sa.05",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Discuter des idées au moment de se préparer à écrire ou produire un texte (ex. We need to do some research on this. What media should we use? I have some ideas about…)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.05.d",
+      "parent": "sec-anglais-enrichi.repertoire.sa.05",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Discuter de la rétroaction reçue au moment de réviser et de corriger des textes écrits et médiatiques (ex. This paragraph is unclear; maybe you can…, Are you sure of the spelling of this word? Let’s add…)",
+      "ordre": 4,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.06",
+      "parent": "sec-anglais-enrichi.repertoire.sa",
+      "type": "rubrique",
+      "code": "6",
+      "libelle": "Réfléchir à son apprentissage de l’anglais",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.06.a",
+      "parent": "sec-anglais-enrichi.repertoire.sa.06",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Faire part de ses réflexions sur son évolution en tant que communicateur (ex. I contribute to discussions. I need to improve my pronunciation. This expression is useful when…)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.06.b",
+      "parent": "sec-anglais-enrichi.repertoire.sa.06",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Faire part de ses réflexions sur son évolution en tant qu’auditeur, lecteur et spectateur (ex. When I read texts, I should…, This text was difficult because…, It’s much easier to watch a video in English than…)",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.06.c",
+      "parent": "sec-anglais-enrichi.repertoire.sa.06",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Faire part de ses réflexions sur son évolution en tant qu’auteur et producteur (ex. It was difficult to work in a team…, My writing has improved because…, I’m good at…)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sa.06.d",
+      "parent": "sec-anglais-enrichi.repertoire.sa.06",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Faire part de ses propres objectifs d’apprentissage à court et à long terme (ex. I would like to…, By the end of the term, I hope to…, I will text my friends in English.)",
+      "ordre": 4,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1",
+      "parent": "sec-anglais-enrichi.repertoire",
+      "type": "section",
+      "code": "B.1",
+      "libelle": "Vocabulaire",
+      "ordre": 21,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.a",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser le vocabulaire ciblé lié à l’environnement immédiat (ex. nine-day schedule, after-school activities)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.b",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Utiliser le vocabulaire ciblé lié aux champs d’intérêt et aux besoins de l’élève (ex. text messaging, relationships)",
+      "ordre": 2,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.c",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Utiliser le vocabulaire ciblé lié aux problématiques relevant des domaines généraux de formation",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "amorce"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.c.e01",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.c",
+      "type": "element",
+      "libelle": "Santé et bien-être (ex. hygiene)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.c.e02",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.c",
+      "type": "element",
+      "libelle": "Orientation et entrepreneuriat (ex. occupations)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.c.e03",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.c",
+      "type": "element",
+      "libelle": "Environnement et consommation (ex. pollution)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.c.e04",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.c",
+      "type": "element",
+      "libelle": "Médias (ex. copyrights)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.c.e05",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.c",
+      "type": "element",
+      "libelle": "Vivre-ensemble et citoyenneté (ex. democracy)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Utiliser le vocabulaire ciblé lié au développement des compétences transversales",
+      "ordre": 4,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "amorce"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e01",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Exploiter l’information (ex. source)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e02",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Résoudre des problèmes (ex. solution)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e03",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Exercer son jugement critique (ex. viewpoints)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e04",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Mettre en œuvre sa pensée créatrice (ex. trial and error)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e05",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Se donner des méthodes de travail efficaces (ex. process)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e06",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Exploiter les technologies de l’information et de la communication (ex. networks)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e07",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Actualiser son potentiel (ex. autonomy)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e08",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Coopérer (ex. teammates)",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.d.e09",
+      "parent": "sec-anglais-enrichi.repertoire.sb1.d",
+      "type": "element",
+      "libelle": "Communiquer de façon appropriée (ex. audience)",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.e",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "e",
+      "libelle": "Utiliser le vocabulaire ciblé lié aux stratégies de communication et d’apprentissage (ex. skim: quick read)",
+      "ordre": 5,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.f",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "f",
+      "libelle": "Utiliser le vocabulaire ciblé lié aux démarches de réponse, d’écriture et de production (ex. response process: exploring, connecting, generalizing)",
+      "ordre": 6,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.g",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "g",
+      "libelle": "Utiliser le vocabulaire ciblé lié aux conventions linguistiques (intonation, prononciation et grammaire) (ex. talk: silent letter ‘l’)",
+      "ordre": 7,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb1.h",
+      "parent": "sec-anglais-enrichi.repertoire.sb1",
+      "type": "precision",
+      "code": "h",
+      "libelle": "Utiliser le vocabulaire ciblé lié aux textes (ex. text type: popular; text component: subtitle; text feature: topic)",
+      "ordre": 8,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb2",
+      "parent": "sec-anglais-enrichi.repertoire",
+      "type": "section",
+      "code": "B.2",
+      "libelle": "Réfléchir au vocabulaire",
+      "ordre": 22,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sb2.a",
+      "parent": "sec-anglais-enrichi.repertoire.sb2",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’acquisition et à l’emploi du vocabulaire ciblé (ex. les outils d’autoévaluation, les discussions en classe, la rétroaction par les pairs) C. Conventions linguistiques Dans les programmes enrichis d’ALS du secondaire, les « conventions linguistiques » prononciation et à la grammaire. L’intonation correspond à la variation de la hauteur de la voix qu’à l’accent mis sur chaque syllabe à l’intérieur du mot. La prononciation renvoie à la des mots anglais. La grammaire comprend les structures grammaticales, l’emploi des ponctuation et l’orthographe d’usage. Les structures grammaticales incluent les parties du conjonctions, les prépositions), les types de phrases (ex. affirmatives, négatives, simples, mots (ex. les préfixes, les suffixes, les gérondifs) et l’accord (ex. sujet-verbe, L’élève qui connaît les conventions linguistiques développe davantage sa compétence",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1",
+      "parent": "sec-anglais-enrichi.repertoire",
+      "type": "section",
+      "code": "C.1",
+      "libelle": "Conventions linguistiques",
+      "ordre": 31,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.01",
+      "parent": "sec-anglais-enrichi.repertoire.sc1",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Intonation et prononciation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.01.a",
+      "parent": "sec-anglais-enrichi.repertoire.sc1.01",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Varier la hauteur de la voix pour moduler le sens (ex. hausser la voix pour exprimer sa surprise : It’s snowing?_↑)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.01.b",
+      "parent": "sec-anglais-enrichi.repertoire.sc1.01",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Mettre l’accent au bon endroit et bien prononcer les mots utilisés fréquemment pour participer à la vie de la classe (ex. Wednesday: \\' wenz-day\\)",
+      "ordre": 2,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.01.c",
+      "parent": "sec-anglais-enrichi.repertoire.sc1.01",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Mettre l’accent au bon endroit et bien prononcer les mots ciblés liés à la réalisation des tâches (ex. government: \\'go-vern-ment\\)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "amorce"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.02",
+      "parent": "sec-anglais-enrichi.repertoire.sc1",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Grammaire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.02.a",
+      "parent": "sec-anglais-enrichi.repertoire.sc1.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser la connaissance de l’emploi des majuscules, des règles de ponctuation et de l’orthographe d’usage ciblés pour construire le sens des textes",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.02.b",
+      "parent": "sec-anglais-enrichi.repertoire.sc1.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Utiliser la connaissance de l’emploi des majuscules, des règles de ponctuation et de l’orthographe d’usage ciblés pour écrire et produire des textes",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.02.c",
+      "parent": "sec-anglais-enrichi.repertoire.sc1.02",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Utiliser la connaissance des structures grammaticales ciblées pour construire le sens des messages oraux et écrits",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc1.02.d",
+      "parent": "sec-anglais-enrichi.repertoire.sc1.02",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Utiliser les structures grammaticales ciblées pour formuler des messages oraux et écrits",
+      "ordre": 4,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc2",
+      "parent": "sec-anglais-enrichi.repertoire",
+      "type": "section",
+      "code": "C.2",
+      "libelle": "Réfléchir aux conventions linguistiques",
+      "ordre": 32,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sc2.a",
+      "parent": "sec-anglais-enrichi.repertoire.sc2",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’apprentissage et à l’emploi des conventions linguistiques ciblées (ex. les outils d’autoévaluation, les discussions en classe, la rétroaction par les pairs) D. Registre de langue et destinataire Dans les programmes enrichis d’ALS du secondaire, le registre de langue renvoie au niveau contexte donné selon le destinataire, l’intention de communication, les repères culturels et le secondaire, l’élève des programmes enrichis se familiarise avec divers registres de langue en écrivant et en produisant des textes variés. Au primaire, l’élève a été exposé à divers registres de langue et a tenu compte du destinataire textes. Tout au long du secondaire, l’élève des programmes enrichis expérimente des registres registre familier (ex. l’argot, les expressions familières, les contractions) au registre formel (ex. textes spécialisés, les conventions sociales de politesse). L'élève est de plus en plus adopter en fonction du destinataire ciblé. Au 1 er cycle, l’élève des programmes enrichis se sert de sa connaissance des divers registres sens des textes, pour interagir, de même que pour écrire et produire ses propres textes. Au 2 e davantage de registres de langue dans différents contextes de communication. Le registre de langue et le destinataire contribuent au développement des trois compétences, anglais, Réinvestir sa compréhension des textes et Écrire et produire des textes.",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sd1",
+      "parent": "sec-anglais-enrichi.repertoire",
+      "type": "section",
+      "code": "D.1",
+      "libelle": "Registre de langue et destinataire",
+      "ordre": 41,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sd1.a",
+      "parent": "sec-anglais-enrichi.repertoire.sd1",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser la connaissance du registre de langue et du destinataire ciblés pour construire le sens au moment d’écouter, de lire ou de visionner des textes variés",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sd1.b",
+      "parent": "sec-anglais-enrichi.repertoire.sd1",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Utiliser le registre de langue qui convient au destinataire pour interagir avec les autres et pour écrire et produire des textes variés",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sd2",
+      "parent": "sec-anglais-enrichi.repertoire",
+      "type": "section",
+      "code": "D.2",
+      "libelle": "Réfléchir au registre de langue et au destinataire",
+      "ordre": 42,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.repertoire.sd2.a",
+      "parent": "sec-anglais-enrichi.repertoire.sd2",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir au registre de langue et au destinataire ciblés (ex. les outils d’autoévaluation, les discussions en classe, la rétroaction par les pairs)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Stratégies",
+      "ordre": 3,
+      "attributs": {
+        "auBulletin": false
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa",
+      "parent": "sec-anglais-enrichi.strategies",
+      "type": "section",
+      "code": "A",
+      "libelle": "Stratégies de communication",
+      "ordre": 1,
+      "attributs": {
+        "description": "Stratégies servant à résoudre les problèmes qui surviennent lorsque l’élève participe à une interaction ou l’entretient"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.01",
+      "parent": "sec-anglais-enrichi.strategies.sa",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Liste des stratégies de communication",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.01.01",
+      "parent": "sec-anglais-enrichi.strategies.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.1",
+      "libelle": "Faire des gestes",
+      "ordre": 1,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Recourir à une action physique pour transmettre ou appuyer son message"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.01.02",
+      "parent": "sec-anglais-enrichi.strategies.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.2",
+      "libelle": "Reprendre",
+      "ordre": 2,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Répéter ce qu’une personne vient de dire pour vérifier sa propre compréhension"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.01.03",
+      "parent": "sec-anglais-enrichi.strategies.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.3",
+      "libelle": "Reformuler",
+      "ordre": 3,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Exprimer d’une autre façon"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.01.04",
+      "parent": "sec-anglais-enrichi.strategies.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.4",
+      "libelle": "Faire de courtes pauses",
+      "ordre": 4,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Se donner le temps de réagir pour trouver quoi dire et comment le dire"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.01.05",
+      "parent": "sec-anglais-enrichi.strategies.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.5",
+      "libelle": "Substituer",
+      "ordre": 5,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Utiliser une expression ou des mots moins précis pour remplacer un mot non connu"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02",
+      "parent": "sec-anglais-enrichi.strategies.sa",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Autorégulation des stratégies de communication",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02.a",
+      "parent": "sec-anglais-enrichi.strategies.sa.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’efficacité d’une stratégie de communication donnée (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02.b",
+      "parent": "sec-anglais-enrichi.strategies.sa.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Gérer un répertoire de stratégies de communication",
+      "ordre": 2,
+      "progression": {
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02.b.e01",
+      "parent": "sec-anglais-enrichi.strategies.sa.02.b",
+      "type": "element",
+      "libelle": "Reconnaître les stratégies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02.b.e02",
+      "parent": "sec-anglais-enrichi.strategies.sa.02.b",
+      "type": "element",
+      "libelle": "Choisir celles qui conviennent à la tâche à réaliser",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02.b.e03",
+      "parent": "sec-anglais-enrichi.strategies.sa.02.b",
+      "type": "element",
+      "libelle": "Savoir comment les utiliser",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02.b.e04",
+      "parent": "sec-anglais-enrichi.strategies.sa.02.b",
+      "type": "element",
+      "libelle": "Analyser leur efficacité",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sa.02.b.e05",
+      "parent": "sec-anglais-enrichi.strategies.sa.02.b",
+      "type": "element",
+      "libelle": "Apporter les modifications nécessaires",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb",
+      "parent": "sec-anglais-enrichi.strategies",
+      "type": "section",
+      "code": "B",
+      "libelle": "Stratégies métacognitives",
+      "ordre": 2,
+      "attributs": {
+        "description": "Stratégies servant à réguler ses apprentissages"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01",
+      "parent": "sec-anglais-enrichi.strategies.sb",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Liste des stratégies métacognitives",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01.01",
+      "parent": "sec-anglais-enrichi.strategies.sb.01",
+      "type": "sous-rubrique",
+      "code": "1.1",
+      "libelle": "Prêter une attention dirigée",
+      "ordre": 1,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Prêter attention à la tâche et éviter consciemment les distractions"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01.02",
+      "parent": "sec-anglais-enrichi.strategies.sb.01",
+      "type": "sous-rubrique",
+      "code": "1.2",
+      "libelle": "Prêter une attention sélective",
+      "ordre": 2,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Décider à l’avance de porter attention à certains détails"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01.03",
+      "parent": "sec-anglais-enrichi.strategies.sb.01",
+      "type": "sous-rubrique",
+      "code": "1.3",
+      "libelle": "Planifier",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Déterminer les éléments nécessaires à la réalisation d’une tâche"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01.04",
+      "parent": "sec-anglais-enrichi.strategies.sb.01",
+      "type": "sous-rubrique",
+      "code": "1.4",
+      "libelle": "Rechercher ou créer des occasions pour s’exercer",
+      "ordre": 4,
+      "progression": {
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Trouver des situations où pratiquer l’anglais à l’extérieur de la classe"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01.05",
+      "parent": "sec-anglais-enrichi.strategies.sb.01",
+      "type": "sous-rubrique",
+      "code": "1.5",
+      "libelle": "S’autoévaluer",
+      "ordre": 5,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Évaluer ses progrès en réfléchissant à ce qui a été appris et à la façon dont on s’y est pris"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01.06",
+      "parent": "sec-anglais-enrichi.strategies.sb.01",
+      "type": "sous-rubrique",
+      "code": "1.6",
+      "libelle": "S’autocorriger",
+      "ordre": 6,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Vérifier et corriger ce que l’on dit ou écrit"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.01.07",
+      "parent": "sec-anglais-enrichi.strategies.sb.01",
+      "type": "sous-rubrique",
+      "code": "1.7",
+      "libelle": "Se fixer des buts et des objectifs d’apprentissage",
+      "ordre": 7,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Établir des objectifs personnels à court et à long terme pour apprendre l’anglais"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02",
+      "parent": "sec-anglais-enrichi.strategies.sb",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Autorégulation des stratégies métacognitives",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02.a",
+      "parent": "sec-anglais-enrichi.strategies.sb.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser divers moyens pour réfléchir à l’efficacité d’une stratégie métacognitive donnée (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02.b",
+      "parent": "sec-anglais-enrichi.strategies.sb.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Gérer un répertoire de stratégies métacognitives",
+      "ordre": 2,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02.b.e01",
+      "parent": "sec-anglais-enrichi.strategies.sb.02.b",
+      "type": "element",
+      "libelle": "Reconnaître les stratégies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02.b.e02",
+      "parent": "sec-anglais-enrichi.strategies.sb.02.b",
+      "type": "element",
+      "libelle": "Choisir celles qui conviennent à la tâche à réaliser",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02.b.e03",
+      "parent": "sec-anglais-enrichi.strategies.sb.02.b",
+      "type": "element",
+      "libelle": "Savoir comment les utiliser",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02.b.e04",
+      "parent": "sec-anglais-enrichi.strategies.sb.02.b",
+      "type": "element",
+      "libelle": "Analyser leur efficacité",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sb.02.b.e05",
+      "parent": "sec-anglais-enrichi.strategies.sb.02.b",
+      "type": "element",
+      "libelle": "Apporter les modifications nécessaires",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc",
+      "parent": "sec-anglais-enrichi.strategies",
+      "type": "section",
+      "code": "C",
+      "libelle": "Stratégies cognitives",
+      "ordre": 3,
+      "attributs": {
+        "description": "Stratégies servant à s’approprier les contenus à l’étude et à interagir avec ceux-ci"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01",
+      "parent": "sec-anglais-enrichi.strategies.sc",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Liste des stratégies cognitives",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.01",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.1",
+      "libelle": "Activer les connaissances antérieures",
+      "ordre": 1,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Établir un lien entre l’information nouvelle et ce qui est connu"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.02",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.2",
+      "libelle": "Comparer",
+      "ordre": 2,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Noter les similitudes et les différences importantes"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.03",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.3",
+      "libelle": "Retarder la réponse",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Prendre le temps d’écouter et prendre la parole quand on est prêt"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.04",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.4",
+      "libelle": "Inférer",
+      "ordre": 4,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Deviner intelligemment à partir de tous les indices disponibles comme le contexte, les mots apparentés, les mots et expressions connus, les indices visuels, l’intonation"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.05",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.5",
+      "libelle": "Pratiquer",
+      "ordre": 5,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Réutiliser les notions linguistiques apprises en classe d’ALS"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.06",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.6",
+      "libelle": "Prédire",
+      "ordre": 6,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Formuler des hypothèses à partir de ses connaissances antérieures, du sujet, de la tâche à accomplir, des éléments constitutifs d’un texte ou en survolant le texte"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.07",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.7",
+      "libelle": "Recombiner",
+      "ordre": 7,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Construire une phrase qui a du sens en réunissant d’une nouvelle façon des mots et des expressions connus"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.08",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.8",
+      "libelle": "Repérer",
+      "ordre": 8,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Chercher un renseignement précis dans un texte"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.09",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.9",
+      "libelle": "Survoler",
+      "ordre": 9,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Lire rapidement un texte pour en avoir un aperçu global"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.10",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.10",
+      "libelle": "Prendre des notes",
+      "ordre": 10,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Consigner l’information pertinente de façon structurée (ex. les organisateurs graphiques, les questions, les amorces)"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.11",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.11",
+      "libelle": "Transférer",
+      "ordre": 11,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Utiliser les acquis récents dans un nouveau contexte"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.01.12",
+      "parent": "sec-anglais-enrichi.strategies.sc.01",
+      "type": "sous-rubrique",
+      "code": "1.12",
+      "libelle": "Établir des correspondances sémantiques",
+      "ordre": 12,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Grouper des idées selon des attributs communs pour établir des liens entre les concepts"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02",
+      "parent": "sec-anglais-enrichi.strategies.sc",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Autorégulation des stratégies cognitives",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02.a",
+      "parent": "sec-anglais-enrichi.strategies.sc.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’efficacité d’une stratégie cognitive donnée (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02.b",
+      "parent": "sec-anglais-enrichi.strategies.sc.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Gérer un répertoire de stratégies cognitives",
+      "ordre": 2,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02.b.e01",
+      "parent": "sec-anglais-enrichi.strategies.sc.02.b",
+      "type": "element",
+      "libelle": "Reconnaître les stratégies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02.b.e02",
+      "parent": "sec-anglais-enrichi.strategies.sc.02.b",
+      "type": "element",
+      "libelle": "Choisir celles qui conviennent à la tâche à réaliser",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02.b.e03",
+      "parent": "sec-anglais-enrichi.strategies.sc.02.b",
+      "type": "element",
+      "libelle": "Savoir comment les utiliser",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02.b.e04",
+      "parent": "sec-anglais-enrichi.strategies.sc.02.b",
+      "type": "element",
+      "libelle": "Analyser leur efficacité",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sc.02.b.e05",
+      "parent": "sec-anglais-enrichi.strategies.sc.02.b",
+      "type": "element",
+      "libelle": "Apporter les modifications nécessaires",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd",
+      "parent": "sec-anglais-enrichi.strategies",
+      "type": "section",
+      "code": "D",
+      "libelle": "Stratégies socioaffectives",
+      "ordre": 4,
+      "attributs": {
+        "description": "Stratégies servant à apprendre avec les autres et à contrôler les aspects sociaux et affectifs de l’apprentissage"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01",
+      "parent": "sec-anglais-enrichi.strategies.sd",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Liste des stratégies socioaffectives",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01.01",
+      "parent": "sec-anglais-enrichi.strategies.sd.01",
+      "type": "sous-rubrique",
+      "code": "1.1",
+      "libelle": "Demander de l’aide, de répéter, de clarifier ou de confirmer",
+      "ordre": 1,
+      "progression": {
+        "sec1": "reinvestissement",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Solliciter de l’aide, de la répétition, de la clarification ou du renforcement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01.02",
+      "parent": "sec-anglais-enrichi.strategies.sd.01",
+      "type": "sous-rubrique",
+      "code": "1.2",
+      "libelle": "Poser des questions",
+      "ordre": 2,
+      "progression": {
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Demander un conseil, une rétroaction ou d’être corrigé pour favoriser l’apprentissage"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01.03",
+      "parent": "sec-anglais-enrichi.strategies.sd.01",
+      "type": "sous-rubrique",
+      "code": "1.3",
+      "libelle": "Coopérer",
+      "ordre": 3,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Travailler avec d’autres vers un but commun"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01.04",
+      "parent": "sec-anglais-enrichi.strategies.sd.01",
+      "type": "sous-rubrique",
+      "code": "1.4",
+      "libelle": "Se familiariser avec les repères culturels",
+      "ordre": 4,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Essayer de communiquer avec une personne anglophone, en apprendre le plus possible sur les cultures anglophones et s’exercer à s’exprimer en anglais avec d’autres"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01.05",
+      "parent": "sec-anglais-enrichi.strategies.sd.01",
+      "type": "sous-rubrique",
+      "code": "1.5",
+      "libelle": "S’encourager/se récompenser et encourager/récompenser les autres",
+      "ordre": 5,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Faire des commentaires positifs pendant une tâche et se féliciter et féliciter les autres une fois la tâche accomplie"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01.06",
+      "parent": "sec-anglais-enrichi.strategies.sd.01",
+      "type": "sous-rubrique",
+      "code": "1.6",
+      "libelle": "Diminuer l’anxiété",
+      "ordre": 6,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "description": "Atténuer la tension en se rappelant les buts visés, les progrès accomplis et les ressources disponibles"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.01.07",
+      "parent": "sec-anglais-enrichi.strategies.sd.01",
+      "type": "sous-rubrique",
+      "code": "1.7",
+      "libelle": "Prendre des risques",
+      "ordre": 7,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true,
+        "description": "Oser communiquer en anglais en acceptant la possibilité de faire des erreurs"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02",
+      "parent": "sec-anglais-enrichi.strategies.sd",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Autorégulation des stratégies socioaffectives",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02.a",
+      "parent": "sec-anglais-enrichi.strategies.sd.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’efficacité d’une stratégie socioaffective donnée (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02.b",
+      "parent": "sec-anglais-enrichi.strategies.sd.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Gérer un répertoire de stratégies socioaffectives",
+      "ordre": 2,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02.b.e01",
+      "parent": "sec-anglais-enrichi.strategies.sd.02.b",
+      "type": "element",
+      "libelle": "Reconnaître les stratégies",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02.b.e02",
+      "parent": "sec-anglais-enrichi.strategies.sd.02.b",
+      "type": "element",
+      "libelle": "Choisir celles qui conviennent à la tâche à réaliser",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02.b.e03",
+      "parent": "sec-anglais-enrichi.strategies.sd.02.b",
+      "type": "element",
+      "libelle": "Savoir comment les utiliser",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02.b.e04",
+      "parent": "sec-anglais-enrichi.strategies.sd.02.b",
+      "type": "element",
+      "libelle": "Analyser leur efficacité",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.strategies.sd.02.b.e05",
+      "parent": "sec-anglais-enrichi.strategies.sd.02.b",
+      "type": "element",
+      "libelle": "Apporter les modifications nécessaires",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Démarches",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa",
+      "parent": "sec-anglais-enrichi.demarches",
+      "type": "section",
+      "code": "A",
+      "libelle": "Démarche de réponse",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01",
+      "parent": "sec-anglais-enrichi.demarches.sa",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Explorer le texte",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.01",
+      "parent": "sec-anglais-enrichi.demarches.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.1",
+      "libelle": "Avant l’écoute, la lecture ou le visionnement d’un texte",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.01.a",
+      "parent": "sec-anglais-enrichi.demarches.sa.01.01",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des stratégies, les questions, les amorces et la connaissance des éléments constitutifs des textes pour se préparer à réagir au texte",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.01.b",
+      "parent": "sec-anglais-enrichi.demarches.sa.01.01",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Utiliser la connaissance des caractéristiques des textes pour se préparer à réagir au texte",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.02",
+      "parent": "sec-anglais-enrichi.demarches.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.2",
+      "libelle": "Pendant l’écoute, la lecture ou le visionnement d’un texte",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.02.a",
+      "parent": "sec-anglais-enrichi.demarches.sa.01.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Repérer les détails jugés importants",
+      "ordre": 1,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.02.b",
+      "parent": "sec-anglais-enrichi.demarches.sa.01.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Déterminer le message global",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.03",
+      "parent": "sec-anglais-enrichi.demarches.sa.01",
+      "type": "sous-rubrique",
+      "code": "1.3",
+      "libelle": "Après l’écoute, la lecture ou le visionnement d’un texte",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.03.a",
+      "parent": "sec-anglais-enrichi.demarches.sa.01.03",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Répondre individuellement aux questions et compléter les amorces liées au sens propre du texte",
+      "ordre": 1,
+      "progression": {
+        "sec1": "maitrise",
+        "sec2": "reinvestissement",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.03.b",
+      "parent": "sec-anglais-enrichi.demarches.sa.01.03",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Répondre individuellement aux questions et compléter les amorces liées au sens figuré du texte",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.01.03.c",
+      "parent": "sec-anglais-enrichi.demarches.sa.01.03",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Discuter avec les autres de sa compréhension du texte pour la vérifier, la clarifier et l’approfondir",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.02",
+      "parent": "sec-anglais-enrichi.demarches.sa",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Établir un lien personnel avec le texte",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.02.a",
+      "parent": "sec-anglais-enrichi.demarches.sa.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Répondre individuellement aux questions et compléter les amorces pour établir un lien personnel avec le texte",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.02.b",
+      "parent": "sec-anglais-enrichi.demarches.sa.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Discuter avec les autres des liens personnels établis avec le texte pour approfondir sa compréhension",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.03",
+      "parent": "sec-anglais-enrichi.demarches.sa",
+      "type": "rubrique",
+      "code": "3",
+      "libelle": "Généraliser au-delà du cadre du texte",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.03.a",
+      "parent": "sec-anglais-enrichi.demarches.sa.03",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Répondre individuellement aux questions et compléter les amorces liées aux problématiques présentées dans le texte sous une perspective plus vaste, plus générale",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa.03.b",
+      "parent": "sec-anglais-enrichi.demarches.sa.03",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Discuter avec les autres des généralisations faites à partir des problématiques abordées dans le texte pour élargir sa vision du monde",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa1",
+      "parent": "sec-anglais-enrichi.demarches",
+      "type": "section",
+      "code": "A.1",
+      "libelle": "Réfléchir à la démarche de réponse",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sa1.a",
+      "parent": "sec-anglais-enrichi.demarches.sa1",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’utilisation de la démarche de réponse (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs) B. Démarche d’écriture Dans les programmes enrichis d’ALS du secondaire, la « démarche d’écriture » permet à cohérente et structurée. Elle se divise en cinq étapes : la préparation, la rédaction de et la publication (étape facultative). Au primaire, l’élève a été initié à l’écriture en tant que démarche et a écrit une variété de courts l’aide de modèles. Tout au long du secondaire, l’élève des programmes enrichis utilise les d’écriture afin de rédiger une variété de textes courants, littéraires et informatifs. Il fait stratégies et a recourt à la coopération et la discussion avec ses pairs et l’enseignant. Cette d’améliorer la qualité de son écriture et de ses productions finales. Au 1 er cycle du secondaire, l’élève des programmes enrichis s’approprie la démarche écrire une variété de textes personnalisés et bien structurés. Au 2 e cycle, avant de s’engager il analyse des textes analogues à ceux qu’il s’apprête à écrire. Il prend le temps d’examiner et comparer les similitudes et les différences. Il repère ainsi les caractéristiques internes (le sujet les éléments constitutifs) et contextuelles (le destinataire, l’intention de communication, les dégagent de ces textes. L’élève est davantage en mesure de faire appel à la démarche efficacité pour écrire des textes plus élaborés qui portent sur des problématiques de plus en de plus en plus abstraites. Avec le temps, l’élève des programmes enrichis utilise la démarche d’autonomie tout en respectant les exigences de la tâche. La démarche d’écriture contribue directement au développement de la compétence Écrire et celui des compétences Interagir oralement en anglais et Réinvestir sa compréhension des",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb",
+      "parent": "sec-anglais-enrichi.demarches",
+      "type": "section",
+      "code": "B",
+      "libelle": "Démarche d’écriture",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.01",
+      "parent": "sec-anglais-enrichi.demarches.sb",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Avant de s’engager dans la démarche d’écriture",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.01.a",
+      "parent": "sec-anglais-enrichi.demarches.sb.01",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Identifier les éléments constitutifs dans les modèles de textes écrits",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.01.b",
+      "parent": "sec-anglais-enrichi.demarches.sb.01",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Analyser des exemples de textes écrits",
+      "ordre": 2,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.02",
+      "parent": "sec-anglais-enrichi.demarches.sb",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Préparation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.02.a",
+      "parent": "sec-anglais-enrichi.demarches.sb.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Effectuer avec d’autres un exercice de remue-méninges afin de trouver des idées sur le sujet",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.02.b",
+      "parent": "sec-anglais-enrichi.demarches.sb.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Effectuer des recherches sur le sujet",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.02.c",
+      "parent": "sec-anglais-enrichi.demarches.sb.02",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Tenir compte de l’intention de communication, du destinataire et des repères culturels",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.02.d",
+      "parent": "sec-anglais-enrichi.demarches.sb.02",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Choisir le niveau de langage approprié (ex. le vocabulaire, les temps de verbe, le registre de langue)",
+      "ordre": 4,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.02.e",
+      "parent": "sec-anglais-enrichi.demarches.sb.02",
+      "type": "precision",
+      "code": "e",
+      "libelle": "Faire un plan",
+      "ordre": 5,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.03",
+      "parent": "sec-anglais-enrichi.demarches.sb",
+      "type": "rubrique",
+      "code": "3",
+      "libelle": "Rédaction de l’ébauche",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.03.a",
+      "parent": "sec-anglais-enrichi.demarches.sb.03",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Noter ses idées, ses opinions, ses réflexions et ses impressions en se reportant au plan",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.03.b",
+      "parent": "sec-anglais-enrichi.demarches.sb.03",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Intégrer des repères culturels ciblés",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.03.c",
+      "parent": "sec-anglais-enrichi.demarches.sb.03",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Ajuster le plan",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.04",
+      "parent": "sec-anglais-enrichi.demarches.sb",
+      "type": "rubrique",
+      "code": "4",
+      "libelle": "Révision",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.04.a",
+      "parent": "sec-anglais-enrichi.demarches.sb.04",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Partager son ébauche avec d’autres pour obtenir leur rétroaction sur le contenu du texte (ex. l’organisation, la clarté, la cohérence)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.04.b",
+      "parent": "sec-anglais-enrichi.demarches.sb.04",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Vérifier si l’ébauche convient à l’intention de communication et au destinataire ciblé",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.04.c",
+      "parent": "sec-anglais-enrichi.demarches.sb.04",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Vérifier si l’ébauche intègre des repères culturels ciblés",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.04.d",
+      "parent": "sec-anglais-enrichi.demarches.sb.04",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Ajouter, substituer, supprimer et réorganiser des idées, des mots et des phrases pour améliorer l’ébauche",
+      "ordre": 4,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.05",
+      "parent": "sec-anglais-enrichi.demarches.sb",
+      "type": "rubrique",
+      "code": "5",
+      "libelle": "Correction",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.05.a",
+      "parent": "sec-anglais-enrichi.demarches.sb.05",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Partager son ébauche avec d’autres pour obtenir leur rétroaction concernant les structures grammaticales, l’emploi des majuscules, les règles de ponctuation et l’orthographe d’usage",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.05.b",
+      "parent": "sec-anglais-enrichi.demarches.sb.05",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Corriger les erreurs relevées",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.05.c",
+      "parent": "sec-anglais-enrichi.demarches.sb.05",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Rédiger la version finale",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.06",
+      "parent": "sec-anglais-enrichi.demarches.sb",
+      "type": "rubrique",
+      "code": "6",
+      "libelle": "Publication (facultative)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb.06.a",
+      "parent": "sec-anglais-enrichi.demarches.sb.06",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Partager son propre avec le destinataire ciblé",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb1",
+      "parent": "sec-anglais-enrichi.demarches",
+      "type": "section",
+      "code": "B.1",
+      "libelle": "Réfléchir à la démarche d’écriture",
+      "ordre": 21,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sb1.a",
+      "parent": "sec-anglais-enrichi.demarches.sb1",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’utilisation de la démarche d’écriture et à la version finale du texte écrit (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs) C. Démarche de production Dans les programmes enrichis d’ALS du secondaire, la « démarche de production » permet à textes médiatiques (ex. les présentations multimédias, les baladodiffusions, les brochures). la préproduction, la production et la postproduction. En expérimentant la production de textes approfondit sa compréhension des médias, que ce soit en sa qualité de producteur ou de Bien que la démarche de production n’existe pas dans les programmes du primaire, l’élève a connaissances sur les textes médiatiques en explorant des produits culturels. Il a aussi créé l’aide des modèles fournis (ex. les affiches, les publicités, les bandes dessinées). Tout au démarche de production repose sur la coopération et la discussion, puisque l’élève est appelé prendre des décisions avec les autres membres de son équipe de production. La démarche de également que l'élève ait recours à diverses stratégies. Dans certains cas, la démarche",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc",
+      "parent": "sec-anglais-enrichi.demarches",
+      "type": "section",
+      "code": "C",
+      "libelle": "Démarche de production",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.01",
+      "parent": "sec-anglais-enrichi.demarches.sc",
+      "type": "rubrique",
+      "code": "1",
+      "libelle": "Avant de s’engager dans la démarche de production",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.01.a",
+      "parent": "sec-anglais-enrichi.demarches.sc.01",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Identifier les éléments constitutifs dans les modèles de textes médiatiques",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.01.b",
+      "parent": "sec-anglais-enrichi.demarches.sc.01",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Analyser des exemples de textes médiatiques",
+      "ordre": 2,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02",
+      "parent": "sec-anglais-enrichi.demarches.sc",
+      "type": "rubrique",
+      "code": "2",
+      "libelle": "Préproduction",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.a",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Effectuer avec d’autres un exercice de remue-méninges afin de trouver des idées sur le sujet",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.b",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Effectuer des recherches sur le sujet",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.c",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Choisir le support médiatique et les conventions correspondantes (ex. une affiche : titre accrocheur, slogan, photo de grand format)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.d",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "d",
+      "libelle": "Choisir le niveau de langage approprié (ex. le vocabulaire, les temps de verbe, le registre de langue)",
+      "ordre": 4,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.e",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "e",
+      "libelle": "Cibler l’intention de communication, le destinataire et les repères culturels",
+      "ordre": 5,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.f",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "f",
+      "libelle": "Écrire une phrase qui résume l’objectif de la production et qui guidera le groupe tout au long de la tâche",
+      "ordre": 6,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.g",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "g",
+      "libelle": "Faire un plan du texte médiatique (ex. un scénario-maquette)",
+      "ordre": 7,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.h",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "h",
+      "libelle": "Intégrer les repères culturels ciblés",
+      "ordre": 8,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.02.i",
+      "parent": "sec-anglais-enrichi.demarches.sc.02",
+      "type": "precision",
+      "code": "i",
+      "libelle": "Valider ses idées avec les autres et apporter des modifications selon la rétroaction reçue",
+      "ordre": 9,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.03",
+      "parent": "sec-anglais-enrichi.demarches.sc",
+      "type": "rubrique",
+      "code": "3",
+      "libelle": "Production",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.03.a",
+      "parent": "sec-anglais-enrichi.demarches.sc.03",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Créer la version préliminaire du texte médiatique avec les membres de l’équipe",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.03.b",
+      "parent": "sec-anglais-enrichi.demarches.sc.03",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Utiliser les conventions médiatiques appropriées",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.03.c",
+      "parent": "sec-anglais-enrichi.demarches.sc.03",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Valider la version préliminaire du texte médiatique auprès d’un groupe témoin et apporter des modifications selon la rétroaction reçue (corrections et dernières retouches)",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.04",
+      "parent": "sec-anglais-enrichi.demarches.sc",
+      "type": "rubrique",
+      "code": "4",
+      "libelle": "Postproduction",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc.04.a",
+      "parent": "sec-anglais-enrichi.demarches.sc.04",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Partager la version finale du texte médiatique avec le destinataire ciblé",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "maitrise",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc1",
+      "parent": "sec-anglais-enrichi.demarches",
+      "type": "section",
+      "code": "C.1",
+      "libelle": "Réfléchir à la démarche de production",
+      "ordre": 31,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.demarches.sc1.a",
+      "parent": "sec-anglais-enrichi.demarches.sc1",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à l’utilisation de la démarche de production et à la version finale du texte médiatique (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 21
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Textes",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sa",
+      "parent": "sec-anglais-enrichi.textes",
+      "type": "section",
+      "code": "A",
+      "libelle": "Types de textes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sa.a",
+      "parent": "sec-anglais-enrichi.textes.sa",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Explorer une variété de textes courants, littéraires et informatifs",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "amorce",
+        "sec5": "amorce"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sa.b",
+      "parent": "sec-anglais-enrichi.textes.sa",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Reconnaître les types et les genres de textes au moment de se préparer à écouter, à lire et à visionner une variété de textes",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sb",
+      "parent": "sec-anglais-enrichi.textes",
+      "type": "section",
+      "code": "B",
+      "libelle": "Éléments constitutifs des textes, registre de langue et destinataire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sb.a",
+      "parent": "sec-anglais-enrichi.textes.sb",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser les éléments constitutifs des textes, le registre de langue employé et le destinataire ciblé pour construire le sens d’une variété de textes au moment d’en écouter, d’en lire ou d’en visionner",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sb.b",
+      "parent": "sec-anglais-enrichi.textes.sb",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Comparer des textes en fonction de leurs éléments constitutifs, du registre de langue et du destinataire",
+      "ordre": 2,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sb.c",
+      "parent": "sec-anglais-enrichi.textes.sb",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Appliquer ses connaissances des éléments constitutifs des textes, du registre de langue et du destinataire pour écrire et produire des textes variés",
+      "ordre": 3,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "maitrise",
+        "sec3": "reinvestissement",
+        "sec4": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "attributs": {
+        "acquisPrimaire": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sc",
+      "parent": "sec-anglais-enrichi.textes",
+      "type": "section",
+      "code": "C",
+      "libelle": "Caractéristiques des textes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sc.a",
+      "parent": "sec-anglais-enrichi.textes.sc",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser les caractéristiques internes et contextuelles des textes pour en construire le sens au moment d’écouter, de lire ou de visionner une variété de textes",
+      "ordre": 1,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sc.b",
+      "parent": "sec-anglais-enrichi.textes.sc",
+      "type": "precision",
+      "code": "b",
+      "libelle": "Comparer des textes en fonction de leurs caractéristiques internes et contextuelles",
+      "ordre": 2,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sc.c",
+      "parent": "sec-anglais-enrichi.textes.sc",
+      "type": "precision",
+      "code": "c",
+      "libelle": "Appliquer ses connaissances des caractéristiques internes et contextuelles des textes pour écrire et produire des textes variés",
+      "ordre": 3,
+      "progression": {
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 22
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sd",
+      "parent": "sec-anglais-enrichi.textes",
+      "type": "section",
+      "code": "D",
+      "libelle": "Réfléchir à sa connaissance des textes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 23
+      }
+    },
+    {
+      "id": "sec-anglais-enrichi.textes.sd.a",
+      "parent": "sec-anglais-enrichi.textes.sd",
+      "type": "precision",
+      "code": "a",
+      "libelle": "Utiliser des moyens variés pour réfléchir à sa connaissance des textes (ex. les grilles d’autoévaluation, les discussions en classe, la rétroaction par les pairs)",
+      "ordre": 1,
+      "progression": {
+        "sec1": "amorce",
+        "sec2": "amorce",
+        "sec3": "amorce",
+        "sec4": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-enrichi-secondaire.pdf",
+        "page": 23
+      }
+    }
+  ]
+}

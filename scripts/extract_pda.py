@@ -18,6 +18,7 @@ import os
 BLEU = (0.715, 0.77, 0.887)  # couleur du réinvestissement dans la légende
 ECHELLE = 2.0  # rendu à 144 ppp
 RATIOS = []
+BLEU_RENDU = (183, 195, 226)  # le même bleu, une fois la page rendue (sa couleur PDF varie : RVB ou CMJN)
 SEUIL = 1.2  # rapport largeur/hauteur : étoile ~1,0, flèche ~1,4
 
 
@@ -90,6 +91,14 @@ def _cases_pixels(img, top, bot, colonnes):
         gris = sum(fond) / 3
         encre = [(x, y) for x in range(w) for y in range(h) if sum(px[x, y]) / 3 < gris - 80]
         if len(encre) >= 8:
+            # garder le premier amas vertical : le symbole, sans les codes (L, É, O…) imprimés sous lui
+            rangs = sorted({y for _, y in encre})
+            fin = rangs[0]
+            for y in rangs[1:]:
+                if y - fin > 2:
+                    break
+                fin = y
+            encre = [(x, y) for x, y in encre if y <= fin]
             xs = [x for x, _ in encre]
             ys = [y for _, y in encre]
             ratio = (max(xs) - min(xs) + 1) / (max(ys) - min(ys) + 1)
@@ -318,7 +327,11 @@ def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None, s
                 lettres = sorted((c for c in page.chars if x_gauche <= c["x0"] < x_droite and top <= c["top"] <= bot
                                   and c["text"].isalpha()), key=lambda c: (round(c["top"] / 3), c["x0"]))[2:24]
                 gras = bool(lettres) and sum("Bold" in c["fontname"] for c in lettres) > 0.6 * len(lettres)
-                sortie.append({"page": no, "top": top, "large": large, "gras": gras,
+                # retrait de la première ligne : sert à situer les items non étiquetés (tirets, puces)
+                mt = _mots(page, top, bot, x_gauche, x_droite)
+                b0 = min((w["bottom"] for w in mt), default=None)
+                x0 = min((w["x0"] for w in mt if abs(w["bottom"] - b0) <= 3), default=None)
+                sortie.append({"page": no, "top": top, "bas": bot, "x0": x0, "large": large, "gras": gras,
                                "texte": _texte(page, top, bot, x_gauche, x_droite),
                                "texteLarge": _texte(page, top, bot, x_gauche, x_fin),
                                "cases": {niveaux[c]: " ".join(v) for c, v in sorted(cases.items())},
@@ -326,3 +339,100 @@ def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None, s
                                "sequences": [e[1] for e in etiquettes],
                                "progression": dict(sorted(prog.items()))})
     return sortie
+
+
+def lire_cases(pdf_path, lignes, niveaux, codes="", x_gauche=50, x_fin=536):
+    """Relit chaque case dans le rendu de la page. Une case peut porter plusieurs symboles empilés, chacun suivi
+    de ses modalités (ex. étoile + « L », puis flèche + « É ») : extract_pda les fusionnerait en un seul symbole.
+    Dans le rendu, les symboles sont gris (~100) et les lettres noires (~50), ce qui permet de les séparer.
+    Une case sans symbole dont le fond est bleu donne [("reinvestissement", None)].
+    codes : lettres des modalités imprimées sous les symboles (ex. « LÉO » en français), ou "" s'il n'y en a pas.
+    Retourne {(page, top): {niveau: [(statut, modalites ou None), ...]}}."""
+    sortie = {}
+    pdf = pdfplumber.open(pdf_path)
+    E = ECHELLE
+    with tempfile.TemporaryDirectory() as tmp:
+        for no in sorted({l["page"] for l in lignes}):
+            page = pdf.pages[no - 1]
+            x_droite, colonnes = _geometrie(page, x_gauche, x_fin, len(niveaux))
+            im = _rendre(pdf_path, no, tmp).convert("RGB")
+            mots = [w for w in page.extract_words() if set(w["text"]) <= set(codes or "\0")]
+            for l in lignes:
+                if l["page"] != no:
+                    continue
+                res = {}
+                for i, (a, b) in enumerate(colonnes):
+                    box = (int((a + 1.5) * E), int((l["top"] + 1.5) * E), int((b - 1.5) * E), int((l["bas"] - 1.5) * E))
+                    c = im.crop(box)
+                    w, h = c.size
+                    if w < 4 or h < 4:
+                        continue
+                    px = c.load()
+                    pixels = sorted((sum(px[x, y]) / 3 for x in range(w) for y in range(h)))
+                    fond = pixels[len(pixels) // 2]
+                    encre = {(x, y): sum(px[x, y]) / 3 for x in range(w) for y in range(h) if sum(px[x, y]) / 3 < fond - 60}
+                    # retirer les filets du tableau (colonnes ou lignes de pixels presque entièrement encrées)
+                    import collections
+                    par_x = collections.Counter(x for x, _ in encre)
+                    par_y = collections.Counter(y for _, y in encre)
+                    # (y compris un filet vertical partiel collé au bord, sous la fin du tableau)
+                    # (y compris un filet vertical partiel, sous la fin du tableau : une colonne de pixels encrée
+                    # sans interruption sur plus de 22 px, ce qu'aucun symbole ni aucune lettre n'atteint)
+                    filets_x = {x for x, n in par_x.items() if n > 0.7 * h}
+                    for x in par_x:
+                        run = 0
+                        for y in range(h):
+                            run = run + 1 if (x, y) in encre else 0
+                            if run > 22:
+                                filets_x.add(x)
+                                break
+                    filets_y = set()
+                    for y in par_y:  # filet horizontal : un trait continu sur presque toute la largeur
+                        run = best = 0
+                        for x in range(w):
+                            run = run + 1 if (x, y) in encre else 0
+                            best = max(best, run)
+                        if best > 0.85 * w:
+                            filets_y.add(y)
+                    encre = {p: v for p, v in encre.items() if p[0] not in filets_x and p[1] not in filets_y}
+                    rangs = sorted({y for _, y in encre})
+                    if not rangs:
+                        rgb = sorted((px[x, y] for x in range(w) for y in range(h)), key=sum)[len(pixels) // 2]
+                        if all(abs(a_ - b_) <= 14 for a_, b_ in zip(rgb, BLEU_RENDU)):
+                            res[niveaux[i]] = [("reinvestissement", None)]
+                        continue
+                    amas, debut, prec = [], None, None
+                    for y in rangs + [None]:
+                        if y is None or (prec is not None and y - prec > 1):
+                            pts = [(x, yy) for (x, yy) in encre if debut <= yy <= prec]
+                            xs = [x for x, _ in pts]
+                            amas.append((debut, prec, min(xs), max(xs), min(encre[p] for p in pts), len(pts)))
+                            debut = y
+                        if debut is None:
+                            debut = y
+                        prec = y
+                    symboles = []
+                    for y0, y1, x0, x1, sombre, n in amas:
+                        hauteur, largeur = y1 - y0 + 1, x1 - x0 + 1
+                        if hauteur <= 3 or largeur <= 3 or n < 30 or sombre > 150:
+                            continue  # filets, poussière
+                        if 75 < sombre <= 150 and hauteur >= 8:
+                            statut = "amorce" if largeur / hauteur > 1.15 else "maitrise"  # étoile ~1,07; flèche ~1,2-1,3
+                            symboles.append([(y0 + y1) / 2 / E + l["top"] + 1.5, statut, None])
+                    if not symboles:
+                        rgb = sorted((px[x, y] for x in range(w) for y in range(h)), key=sum)[len(pixels) // 2]
+                        if all(abs(a_ - b_) <= 14 for a_, b_ in zip(rgb, BLEU_RENDU)):
+                            res[niveaux[i]] = [("reinvestissement", None)]
+                        continue
+                    for m in mots:
+                        cx = (m["x0"] + m["x1"]) / 2
+                        if a <= cx <= b and l["top"] - 1 <= m["top"] and m["bottom"] <= l["bas"] + 1:
+                            dessus = [s for s in symboles if s[0] < m["top"] + 2]
+                            if dessus:
+                                cible = max(dessus, key=lambda s: s[0])
+                                cible[2] = (cible[2] or "") + m["text"]
+                    res[niveaux[i]] = [(st, "".join(c for c in codes if c in (md or "")) or None)
+                                       for _, st, md in sorted(symboles)]
+                sortie[(no, l["top"])] = res
+    return sortie
+
