@@ -56,8 +56,24 @@ def _ligne_suivante_lettree(lignes, l):
     return False
 
 
-def construire(pdf):
-    lignes = extract_pda.extraire(pdf, range(6, 50), CLES, geometrie=GEOMETRIE)
+CONFIG_ST = {
+    "pid": PID, "src": SRC_PDA, "cles": CLES, "geometrie": GEOMETRIE, "decoupage": DECOUPAGE,
+    "losange": "stSeulement",  # losange : énoncé propre au programme obligatoire de ce document
+    "prealables": False,       # lignes sans étiquette = rappels d'autres programmes (chimie, physique)
+}
+
+
+def construire(pdf, cfg=None):
+    cfg = cfg or CONFIG_ST
+    PID, SRC_PDA = cfg["pid"], cfg["src"]  # noqa: N806
+    pages_doc = sorted({p for pages, _, _ in cfg["decoupage"] for p in pages})
+    # certaines pages (stratégies) ont une colonne de plus (primaire, 1er cycle) : géométrie propre
+    speciales = cfg.get("pages_speciales", {})
+    normales = [p for p in pages_doc if p not in speciales]
+    lignes = extract_pda.extraire(pdf, normales, cfg["cles"], geometrie=cfg["geometrie"])
+    for p, (geom, cles) in speciales.items():
+        lignes += extract_pda.extraire(pdf, [p], cles, geometrie=geom)
+    lignes.sort(key=lambda l: (l["page"], l["top"]))
     noeuds, alertes, par_id = [], [], {}
 
     def ajouter(n):
@@ -69,18 +85,21 @@ def construire(pdf):
         return n
 
     def progression(n, prog, marque):
+        # colonnes descriptives (ex. « primaire » des stratégies, lue comme texte) : pas une année
+        prog = {k: v for k, v in prog.items() if ":" in k or k.startswith(("prim", "sec", "presco"))}
         commun, parcours = separer(prog)
         if commun:
             n["progression"] = commun
         if parcours:
             n["progressionParcours"] = parcours
         if marque:  # losange : énoncé propre au programme obligatoire ST
-            n.setdefault("attributs", {})["stSeulement"] = True
+            n.setdefault("attributs", {})[cfg["losange"]] = True
 
-    for u_idx, (pages, code, libelle) in enumerate(DECOUPAGE, start=1):
+    for u_idx, (pages, code, libelle) in enumerate(cfg["decoupage"], start=1):
         uid = f"{PID}.{code}"
         ajouter({"id": uid, "parent": None, "type": "univers", "libelle": libelle, "ordre": u_idx,
                  "source": {"fichier": SRC_PDA, "page": pages[0]}})
+        univers = par_id[uid]
         section = groupe = sous = concept = sous_concept = dernier = None
         attendu_num, n_groupes = {}, 0
 
@@ -94,8 +113,9 @@ def construire(pdf):
             losange = "losange" in l["marques"]
             src = {"fichier": SRC_PDA, "page": l["page"]}
             # suite d'une ligne coupée par un saut de page (pas d'étiquette, pas de tiret, haut de page)
+            titre_prealable = cfg["prealables"] and l["large"] and not l["progression"] and len(texte) <= 2
             if l["top"] < 20 and not m and dernier is not None and "tiret" not in l["marques"] \
-                    and not premier.startswith(("Primaire", "Secondaire")):
+                    and not premier.startswith(("Primaire", "Secondaire")) and not titre_prealable:
                 if texte:
                     dernier["libelle"] = joindre([dernier["libelle"]] + texte)
                 c, p = separer(l["progression"])
@@ -106,6 +126,11 @@ def construire(pdf):
                         dernier.setdefault("progressionParcours", {}).setdefault(par, {}).setdefault(k, v)
                 continue
             if not texte or premier.startswith(("L’élève apprend", "Secondaire")):
+                continue
+            if cfg["prealables"] and premier.endswith("cycle du secondaire"):
+                # bloc de rappel (« 1er cycle du secondaire » : concepts déjà vus) ou avertissement (« 2e cycle … »)
+                cle = "rappelPremierCycle" if premier.startswith("1er") else "noteDeuxiemeCycle"
+                univers.setdefault("attributs", {})[cle] = joindre(l["texteLarge"][1:])
                 continue
             if premier.startswith("Primaire"):
                 if section:
@@ -128,6 +153,13 @@ def construire(pdf):
                     groupe = ajouter({"id": f"{section['id']}.g{n_groupes}", "parent": section["id"], "type": "regroupement",
                                       "libelle": premier, "ordre": 50 + n_groupes, "source": src})
                     sous = concept = sous_concept = None
+                elif cfg["prealables"] and l["large"] and len(texte) <= 2:
+                    # concept préalable (vu dans un programme antérieur) : regroupe les énoncés sans numéro qui suivent
+                    parent = (sous or section or univers)
+                    rang = enfants(parent["id"]) + 1
+                    sous_concept = dernier = ajouter({
+                        "id": f"{parent['id']}.p{rang:02d}", "parent": parent["id"], "type": "prealable",
+                        "libelle": joindre(texte), "ordre": 100 + rang, "source": src})
                 else:
                     alertes.append(f"p.{l['page']} ligne ignorée : {premier[:70]}")
                 continue
@@ -151,6 +183,8 @@ def construire(pdf):
                      "libelle": txt, "ordre": num, "source": src}
                 if l["progression"]:  # stratégies : énoncé numéroté directement évaluable
                     n["type"] = "enonce"
+                    if l.get("cases", {}).get("primaire") == "P":
+                        n["attributs"] = {"acquisPrimaire": True}
                     if re.search(r"\sP$", txt):
                         n["libelle"] = txt[:-2]
                         n["attributs"] = {"acquisPrimaire": True}
@@ -167,6 +201,14 @@ def construire(pdf):
             romain = (lab in ROMAINS and concept is not None
                       and ROMAINS.index(lab) + 1 == enfants(concept["id"]) + 1
                       and not (concept.get("type") == "enonce"))
+            # « i. » directement sous une sous-section numérotée, sans concept (chimie, physique)
+            if lab in ROMAINS and l["progression"] and concept is None and sous is not None \
+                    and ROMAINS.index(lab) == sum(1 for n in noeuds if n["parent"] == sous["id"] and n.get("code") in ROMAINS):
+                n = {"id": f"{sous['id']}.{lab}", "parent": sous["id"], "type": "enonce", "code": lab,
+                     "libelle": txt, "ordre": ROMAINS.index(lab) + 1, "source": src, "_romain": True}
+                progression(n, l["progression"], losange)
+                dernier = ajouter(n)
+                continue
             if romain:
                 rang = ROMAINS.index(lab) + 1
                 if l["progression"]:
@@ -189,7 +231,8 @@ def construire(pdf):
                 continue
             parent = (sous or groupe or section or {"id": uid})["id"]
             rang = ord(lab) - 96
-            if rang != sum(1 for n in noeuds if n["parent"] == parent and n["type"] in ("concept", "enonce")) + 1:
+            if rang != sum(1 for n in noeuds if n["parent"] == parent and n["type"] in ("concept", "enonce")
+                           and not n.get("_romain")) + 1:
                 alertes.append(f"p.{l['page']} lettre {lab} inattendue sous {parent}")
             n = {"id": f"{parent}.{lab}", "parent": parent, "type": "concept", "code": lab,
                  "libelle": txt, "ordre": rang, "source": src}
@@ -203,7 +246,9 @@ def construire(pdf):
                 concept = dernier = ajouter(n)
 
     for n in noeuds:
-        if n["type"] in ("concept", "sous-concept") and not any(c["parent"] == n["id"] for c in noeuds):
+        n.pop("_romain", None)
+    for n in noeuds:
+        if n["type"] in ("concept", "sous-concept", "prealable") and not any(c["parent"] == n["id"] for c in noeuds):
             alertes.append(f"{n['id']} : concept sans énoncé")
         if n["type"] == "enonce" and not n.get("progression") and not n.get("progressionParcours"):
             alertes.append(f"{n['id']} : aucune progression lue")
@@ -274,7 +319,7 @@ def document(noeuds):
 
 
 if __name__ == "__main__":
-    noeuds, alertes = construire(sys.argv[1])
+    noeuds, alertes = construire(sys.argv[1], CONFIG_ST)
     for a in alertes:
         print("ALERTE", a, file=sys.stderr)
     with open(sys.argv[2], "w", encoding="utf-8") as f:

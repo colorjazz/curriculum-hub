@@ -1,0 +1,3843 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "sec-physique",
+    "titre": "Physique (programme optionnel de 5e secondaire)",
+    "domaine": "Mathématique, science et technologie",
+    "discipline": "Physique",
+    "ordre": "secondaire",
+    "niveaux": [
+      "sec5"
+    ],
+    "parcours": [
+      "ATS",
+      "ATS-SE",
+      "ST",
+      "ST-STE"
+    ],
+    "anneePublication": 2011,
+    "sources": [
+      {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "driveId": "1sqb1-UiNJPEmXYzY13y2gq4j6vMPqCx4",
+        "role": "progression"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-physique-secondaire.pdf",
+        "driveId": "1PVjfCXDHCTIWL_zozb0YVltEwOcM-WvV",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "sec-physique.comp1",
+      "numero": 1,
+      "enonce": "Chercher des réponses ou des solutions à des problèmes relevant de la physique",
+      "composantes": [
+        "Volet pratique, évalué avec la compétence 3"
+      ],
+      "ponderation": {
+        "sec5": 40
+      },
+      "criteres": [
+        "sec-physique.crit1",
+        "sec-physique.crit2",
+        "sec-physique.crit3",
+        "sec-physique.crit4",
+        "sec-physique.crit5"
+      ]
+    },
+    {
+      "id": "sec-physique.comp2",
+      "numero": 2,
+      "enonce": "Mettre à profit ses connaissances en physique",
+      "composantes": [
+        "Volet théorique, évalué avec la compétence 3"
+      ],
+      "ponderation": {
+        "sec5": 60
+      },
+      "criteres": [
+        "sec-physique.crit6",
+        "sec-physique.crit7",
+        "sec-physique.crit8",
+        "sec-physique.crit9"
+      ]
+    },
+    {
+      "id": "sec-physique.comp3",
+      "numero": 3,
+      "enonce": "Communiquer sur des questions de physique à l’aide des langages utilisés en science et en technologie",
+      "composantes": [
+        "Évaluée avec les compétences 1 et 2"
+      ],
+      "criteres": [
+        "sec-physique.crit2",
+        "sec-physique.crit3",
+        "sec-physique.crit4",
+        "sec-physique.crit5",
+        "sec-physique.crit6",
+        "sec-physique.crit7",
+        "sec-physique.crit8",
+        "sec-physique.crit9"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "sec-physique.crit1",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages (volet pratique)",
+      "description": "Techniques; les stratégies font l’objet d’une rétroaction seulement"
+    },
+    {
+      "id": "sec-physique.crit2",
+      "libelle": "Représentation adéquate de la situation"
+    },
+    {
+      "id": "sec-physique.crit3",
+      "libelle": "Élaboration d’un plan d’action pertinent"
+    },
+    {
+      "id": "sec-physique.crit4",
+      "libelle": "Mise en œuvre adéquate du plan d’action"
+    },
+    {
+      "id": "sec-physique.crit5",
+      "libelle": "Élaboration d’explications, de solutions ou de conclusions pertinentes"
+    },
+    {
+      "id": "sec-physique.crit6",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages (volet théorique)",
+      "description": "Les stratégies font l’objet d’une rétroaction seulement"
+    },
+    {
+      "id": "sec-physique.crit7",
+      "libelle": "Interprétation appropriée de la problématique"
+    },
+    {
+      "id": "sec-physique.crit8",
+      "libelle": "Utilisation pertinente des connaissances en physique"
+    },
+    {
+      "id": "sec-physique.crit9",
+      "libelle": "Production adéquate d’explications"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "univers",
+      "etiquette": "Thème",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "regroupement",
+      "etiquette": "Regroupement",
+      "evaluable": false
+    },
+    {
+      "type": "sous-section",
+      "etiquette": "Sous-section",
+      "evaluable": true
+    },
+    {
+      "type": "concept",
+      "etiquette": "Concept",
+      "evaluable": true
+    },
+    {
+      "type": "sous-concept",
+      "etiquette": "Sous-concept",
+      "evaluable": true
+    },
+    {
+      "type": "prealable",
+      "etiquette": "Concept préalable (programme antérieur)",
+      "evaluable": true
+    },
+    {
+      "type": "enonce",
+      "etiquette": "Énoncé",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "sec-physique.cin",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Cinématique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "attributs": {
+        "rappelPremierCycle": "Types de mouvements Repérer des pièces qui effectuent des mouvements spécifiques dans un objet technique (mouvement de translation rectiligne, de rotation, hélicoïdal) Effets d’une force Expliquer les effets d’une force dans un objet technique (modification du mouvement d’un objet ou déformation d’un matériau)",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de physique sont précédés d'un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-physique.cin.p01",
+      "parent": "sec-physique.cin",
+      "type": "prealable",
+      "libelle": "Relation entre la vitesse, la distance et le temps",
+      "ordre": 101,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.p01.e01",
+      "parent": "sec-physique.cin.p01",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre la vitesse, la distance et le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.cin.p01.e02",
+      "parent": "sec-physique.cin.p01",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre la vitesse constante, la distance et le temps (v = d/Δt)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.cin.01",
+      "parent": "sec-physique.cin",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Système de référence",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.01.i",
+      "parent": "sec-physique.cin.01",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Choisir un système de référence approprié à la situation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.02",
+      "parent": "sec-physique.cin",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Mouvement rectiligne uniforme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.02.a",
+      "parent": "sec-physique.cin.02",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Relation entre la position par rapport à l’origine, la vitesse et le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.02.a.i",
+      "parent": "sec-physique.cin.02.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement et à l’aide d’un graphique la relation entre la position d’un objet par rapport à l’origine (déplacement), sa vitesse et le temps pendant lequel il est en mouvement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.02.a.ii",
+      "parent": "sec-physique.cin.02.a",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Appliquer la relation mathématique entre la position par rapport à l’origine (déplacement), la vitesse et le temps (Δs = vΔt) dans une situation donnée",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.02.b",
+      "parent": "sec-physique.cin.02",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Déplacement et distance parcourue",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.02.b.i",
+      "parent": "sec-physique.cin.02.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Distinguer le déplacement de la distance parcourue",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.02.p03",
+      "parent": "sec-physique.cin.02",
+      "type": "prealable",
+      "libelle": "Changements de vitesse",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.02.p03.e01",
+      "parent": "sec-physique.cin.02.p03",
+      "type": "enonce",
+      "libelle": "Utiliser des mécanismes permettant des variations de vitesse dans la conception d’objets techniques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.cin.03",
+      "parent": "sec-physique.cin",
+      "type": "sous-section",
+      "code": "3",
+      "libelle": "Mouvement rectiligne uniformément accéléré",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.a",
+      "parent": "sec-physique.cin.03",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Relation entre l’accélération, la variation de la vitesse et le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.a.i",
+      "parent": "sec-physique.cin.03.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement et à l’aide d’un graphique la relation entre l’accélération d’un corps, la variation de sa vitesse et le temps pendant lequel elle varie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.a.ii",
+      "parent": "sec-physique.cin.03.a",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Appliquer la relation mathématique entre l’accélération, la variation de la vitesse et le temps (a = Δv/Δt) dans une situation donnée",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.b",
+      "parent": "sec-physique.cin.03",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Relation entre l’accélération, la distance parcourue et le temps",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.b.i",
+      "parent": "sec-physique.cin.03.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement et à l’aide d’un graphique la relation entre l’accélération d’un corps, la distance qu’il a parcourue et le temps écoulé",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.b.ii",
+      "parent": "sec-physique.cin.03.b",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Appliquer la relation mathématique entre l’accélération, la distance parcourue et le temps (Δs = viΔt + ½aΔt ) dans une situation donnée",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.c",
+      "parent": "sec-physique.cin.03",
+      "type": "concept",
+      "code": "c",
+      "libelle": "Vitesse moyenne et vitesse instantanée",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.c.i",
+      "parent": "sec-physique.cin.03.c",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Déterminer la vitesse moyenne d’un objet",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.c.ii",
+      "parent": "sec-physique.cin.03.c",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Déterminer la vitesse instantanée d’un objet",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.c.iii",
+      "parent": "sec-physique.cin.03.c",
+      "type": "enonce",
+      "code": "iii",
+      "libelle": "Expliquer la distinction entre vitesse moyenne et vitesse instantanée",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.d",
+      "parent": "sec-physique.cin.03",
+      "type": "concept",
+      "code": "d",
+      "libelle": "Chute libre",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.d.i",
+      "parent": "sec-physique.cin.03.d",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement et à l’aide d’un graphique le mouvement d’un corps en chute libre (position, déplacement, vitesse moyenne, vitesse instantanée, accélération)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.d.ii",
+      "parent": "sec-physique.cin.03.d",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Déterminer la position, le déplacement, la vitesse moyenne, la vitesse instantanée ou l’accélération d’un corps en chute libre",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.e",
+      "parent": "sec-physique.cin.03",
+      "type": "concept",
+      "code": "e",
+      "libelle": "Mouvement d’un corps sur un plan incliné",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.e.i",
+      "parent": "sec-physique.cin.03.e",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement et à l’aide d’un graphique le mouvement d’un corps sur un plan incliné (position, déplacement, vitesse moyenne, vitesse instantanée, accélération)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.03.e.ii",
+      "parent": "sec-physique.cin.03.e",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Déterminer la position, le déplacement, la vitesse moyenne, la vitesse instantanée ou l’accélération d’un corps sur un plan incliné",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.04",
+      "parent": "sec-physique.cin",
+      "type": "sous-section",
+      "code": "4",
+      "libelle": "Mouvement des projectiles",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-physique.cin.04.a",
+      "parent": "sec-physique.cin.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer le mouvement d’un projectile (combinaison d’un mouvement rectiligne uniforme et d’un mouvement rectiligne uniformément accéléré)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.cin.04.b",
+      "parent": "sec-physique.cin.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Déterminer la position, le déplacement, la vitesse instantanée d’un projectile ou le temps écoulé",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Dynamique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "attributs": {
+        "rappelPremierCycle": "Masse Définir le concept de masse Effets d’une force Expliquer les effets d’une force dans un objet technique (modification du mouvement d’un objet ou déformation d’un matériau) Machines simples Repérer des roues, des plans inclinés et des leviers dans des objets techniques simples (ex. : une brouette est constituée d'un levier interrésistant et d’une roue) Décrire qualitativement l’avantage mécanique de différents types de leviers (interappui, intermoteur ou interforce, interrésistant) dans des applications variées",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de physique sont précédés d'un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p01",
+      "parent": "sec-physique.dyn",
+      "type": "prealable",
+      "libelle": "Relation entre le travail, la force et le déplacement",
+      "ordre": 101,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p01.e01",
+      "parent": "sec-physique.dyn.p01",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre le travail, la force appliquée sur un corps et son déplacement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p01.e02",
+      "parent": "sec-physique.dyn.p01",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre le travail, la force efficace et le déplacement (W = FΔs)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p02",
+      "parent": "sec-physique.dyn",
+      "type": "prealable",
+      "libelle": "Relation entre la masse et le poids",
+      "ordre": 102,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p02.e01",
+      "parent": "sec-physique.dyn.p02",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre la masse et le poids",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p02.e02",
+      "parent": "sec-physique.dyn.p02",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre la masse et le poids (Fg = mg)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p03",
+      "parent": "sec-physique.dyn",
+      "type": "prealable",
+      "libelle": "Force efficace",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p03.e01",
+      "parent": "sec-physique.dyn.p03",
+      "type": "enonce",
+      "libelle": "Définir la force efficace comme étant la composante de la force appliquée qui est exercée parallèlement au déplacement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.p03.e02",
+      "parent": "sec-physique.dyn.p03",
+      "type": "enonce",
+      "libelle": "Déterminer graphiquement la grandeur de la force efficace dans une situation donnée",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.01",
+      "parent": "sec-physique.dyn",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Accélération gravitationnelle",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-physique.dyn.01.a",
+      "parent": "sec-physique.dyn.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Comparer les valeurs moyennes de l’accélération gravitationnelle terrestre et lunaire (9,8 m/s sur Terre, 1,6 m/s sur la Lune)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.02",
+      "parent": "sec-physique.dyn",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Force gravitationnelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-physique.dyn.02.a",
+      "parent": "sec-physique.dyn.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Associer la chute libre d’un corps à l’effet de la force gravitationnelle",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.02.b",
+      "parent": "sec-physique.dyn.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Associer la force gravitationnelle d’un corps à son poids",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.02.c",
+      "parent": "sec-physique.dyn.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Déterminer la composante de la force gravitationnelle parallèle au déplacement d’un corps (ex. : plan incliné)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03",
+      "parent": "sec-physique.dyn",
+      "type": "sous-section",
+      "code": "3",
+      "libelle": "Lois de Newton",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.a",
+      "parent": "sec-physique.dyn.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire qualitativement le principe d’inertie (1re loi de Newton)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.b",
+      "parent": "sec-physique.dyn.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire qualitativement la relation entre la force appliquée sur un corps, sa masse et son accélération (2e loi de Newton)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.c",
+      "parent": "sec-physique.dyn.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Appliquer la relation mathématique entre la force appliquée, la masse et l’accélération (F = ma)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.d",
+      "parent": "sec-physique.dyn.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire qualitativement le principe d’action-réaction (3e loi de Newton)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.e",
+      "parent": "sec-physique.dyn.03",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Expliquer un phénomène ou le fonctionnement d’un objet technique à l’aide des lois de Newton",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.p06",
+      "parent": "sec-physique.dyn.03",
+      "type": "prealable",
+      "libelle": "Pression",
+      "ordre": 106,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.p06.e01",
+      "parent": "sec-physique.dyn.03.p06",
+      "type": "enonce",
+      "libelle": "Définir la pression comme étant la force exercée par les particules lorsqu’elles entrent en collision avec une surface contraignante",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.p07",
+      "parent": "sec-physique.dyn.03",
+      "type": "prealable",
+      "libelle": "Adhérence et frottement entre les pièces",
+      "ordre": 107,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.03.p07.e01",
+      "parent": "sec-physique.dyn.03.p07",
+      "type": "enonce",
+      "libelle": "Décrire les avantages et les inconvénients liés à l’adhérence et au frottement entre les pièces dans un objet technique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.04",
+      "parent": "sec-physique.dyn",
+      "type": "sous-section",
+      "code": "4",
+      "libelle": "Force de frottement",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.04.a",
+      "parent": "sec-physique.dyn.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer les effets possibles d’une force de frottement (ralentir, arrêter ou empêcher le mouvement d’un corps)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.04.b",
+      "parent": "sec-physique.dyn.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des facteurs qui modifient la grandeur de la force de frottement pour une situation donnée (ex. : nature des surfaces en contact, forme d’un corps qui se déplace dans un fluide)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.04.c",
+      "parent": "sec-physique.dyn.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Déterminer la valeur de la force de frottement dans une situation donnée (force de frottement = force motrice - force résultante)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.04.p04",
+      "parent": "sec-physique.dyn.04",
+      "type": "prealable",
+      "libelle": "Contraintes",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.04.p04.e01",
+      "parent": "sec-physique.dyn.04.p04",
+      "type": "enonce",
+      "libelle": "Décrire les contraintes auxquelles sont soumis divers objets techniques : traction, compression, torsion (ex. : la partie supérieure d’une poutre subit des contraintes de compression)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.04.p04.e02",
+      "parent": "sec-physique.dyn.04.p04",
+      "type": "enonce",
+      "libelle": "Décrire les contraintes auxquelles sont soumis divers objets techniques : traction, compression, torsion, flexion, cisaillement (ex. : un tremplin est soumis à des contraintes de flexion)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.dyn.05",
+      "parent": "sec-physique.dyn",
+      "type": "sous-section",
+      "code": "5",
+      "libelle": "Force centripète",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.05.a",
+      "parent": "sec-physique.dyn.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer qualitativement l’effet d’une force centripète sur un corps en mouvement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.06",
+      "parent": "sec-physique.dyn",
+      "type": "sous-section",
+      "code": "6",
+      "libelle": "Diagramme de corps libre",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.06.a",
+      "parent": "sec-physique.dyn.06",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Représenter les forces qui s’exercent sur un corps à l’aide de vecteurs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.07",
+      "parent": "sec-physique.dyn",
+      "type": "sous-section",
+      "code": "7",
+      "libelle": "Équilibre et résultante de plusieurs forces",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-physique.dyn.07.a",
+      "parent": "sec-physique.dyn.07",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Déterminer la grandeur et l’orientation du vecteur associé à la force résultante d’un système de forces",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.dyn.07.b",
+      "parent": "sec-physique.dyn.07",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Déterminer la grandeur et l’orientation du vecteur associé à la force équilibrante d’un système de forces",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.ene",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Transformation de l’énergie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "attributs": {
+        "rappelPremierCycle": "Lumière Définir la lumière comme étant une forme d’énergie rayonnante Transformation de l’énergie Associer l’énergie à un rayonnement, à de la chaleur ou à un mouvement Définir la transformation de l’énergie Repérer des transformations d’énergie dans un objet technique ou un système technologique",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de physique sont précédés d'un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-physique.ene.p01",
+      "parent": "sec-physique.ene",
+      "type": "prealable",
+      "libelle": "Formes d’énergie",
+      "ordre": 101,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-physique.ene.p01.e01",
+      "parent": "sec-physique.ene.p01",
+      "type": "enonce",
+      "libelle": "Décrire les formes d’énergie chimique, thermique, mécanique et rayonnante",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p01.e02",
+      "parent": "sec-physique.ene.p01",
+      "type": "enonce",
+      "libelle": "Définir le joule comme étant l’unité de mesure de l’énergie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p02",
+      "parent": "sec-physique.ene",
+      "type": "prealable",
+      "libelle": "Loi de la conservation de l’énergie",
+      "ordre": 102,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-physique.ene.p02.e01",
+      "parent": "sec-physique.ene.p02",
+      "type": "enonce",
+      "libelle": "Expliquer qualitativement la loi de la conservation de l’énergie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p02.e02",
+      "parent": "sec-physique.ene.p02",
+      "type": "enonce",
+      "libelle": "Appliquer la loi de la conservation de l’énergie dans divers contextes",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p03",
+      "parent": "sec-physique.ene",
+      "type": "prealable",
+      "libelle": "Rendement énergétique",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-physique.ene.p03.e01",
+      "parent": "sec-physique.ene.p03",
+      "type": "enonce",
+      "libelle": "Définir le rendement énergétique d’un appareil ou d’un système comme étant la proportion de l’énergie consommée qui est transformée en travail efficace (quantité d’énergie utile / quantité d’énergie consommée × 100)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p03.e02",
+      "parent": "sec-physique.ene.p03",
+      "type": "enonce",
+      "libelle": "Relation entre le travail, la force et le déplacement",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p03.e03",
+      "parent": "sec-physique.ene.p03",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre le travail, la force appliquée sur un corps et son déplacement",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p03.e04",
+      "parent": "sec-physique.ene.p03",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre le travail, la force efficace et le déplacement (W = FΔs)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p04",
+      "parent": "sec-physique.ene",
+      "type": "prealable",
+      "libelle": "Relation entre l’énergie potentielle, la masse, l’accélération et le déplacement",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-physique.ene.p04.e01",
+      "parent": "sec-physique.ene.p04",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre l’énergie potentielle d’un corps, sa masse, l’accélération gravitationnelle et son déplacement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p04.e02",
+      "parent": "sec-physique.ene.p04",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre l’énergie potentielle, la masse, l’accélération gravitationnelle et le déplacement (Ep = mgh)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p05",
+      "parent": "sec-physique.ene",
+      "type": "prealable",
+      "libelle": "Relation entre l’énergie cinétique, la masse et la vitesse Décrire qualitativement la relation entre l’énergie cinétique d’un corps, sa masse et sa vitesse",
+      "ordre": 105,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p05.e01",
+      "parent": "sec-physique.ene.p05",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre l’énergie cinétique, la masse et la vitesse (Ek = ½mv2)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p06",
+      "parent": "sec-physique.ene",
+      "type": "prealable",
+      "libelle": "Relation entre le travail et l’énergie",
+      "ordre": 106,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-physique.ene.p06.e01",
+      "parent": "sec-physique.ene.p06",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre le travail effectué sur un corps et sa variation d’énergie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.p06.e02",
+      "parent": "sec-physique.ene.p06",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre le travail et l’énergie (W = ΔE)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.01",
+      "parent": "sec-physique.ene",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Énergie mécanique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-physique.ene.01.a",
+      "parent": "sec-physique.ene.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer qualitativement une transformation d’énergie mécanique dans une situation donnée (ex. : un manège en mouvement)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.ene.01.b",
+      "parent": "sec-physique.ene.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Appliquer les relations mathématiques associées à l’énergie cinétique, aux types d’énergie potentielle (gravitationnelle, élastique), au travail et à la chaleur",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.ene.01.c",
+      "parent": "sec-physique.ene.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Analyser quantitativement une transformation d’énergie mécanique dans une situation donnée",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.ene.02",
+      "parent": "sec-physique.ene",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Loi de Hooke",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-physique.ene.02.a",
+      "parent": "sec-physique.ene.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer qualitativement la relation entre l’énergie d’un ressort hélicoïdal, sa constante d’élasticité et la variation de sa longueur par rapport à celle au repos, dans une situation donnée (ex. : les ressorts d’un matelas)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.ene.02.b",
+      "parent": "sec-physique.ene.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Appliquer la relation mathématique entre l’énergie potentielle élastique, la constante d’élasticité et la variation de longueur dans une situation donnée (E = ½k l2)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.ene.02.p03",
+      "parent": "sec-physique.ene.02",
+      "type": "prealable",
+      "libelle": "Relation entre puissance et énergie électrique",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-physique.ene.02.p03.e01",
+      "parent": "sec-physique.ene.02.p03",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre l’énergie électrique consommée par un appareil, sa puissance et son temps d’utilisation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.02.p03.e02",
+      "parent": "sec-physique.ene.02.p03",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre l’énergie électrique consommée, la puissance d’un appareil électrique et le temps d’utilisation (E = PΔt)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.ene.03",
+      "parent": "sec-physique.ene",
+      "type": "sous-section",
+      "code": "3",
+      "libelle": "Relation entre la puissance, le travail et le temps",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-physique.ene.03.a",
+      "parent": "sec-physique.ene.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer qualitativement la relation entre la puissance d’un système, le travail accompli et le temps pendant lequel il s’effectue",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.ene.03.b",
+      "parent": "sec-physique.ene.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Appliquer la relation mathématique entre la puissance, le travail et le temps (P = W/Δt)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Optique géométrique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "attributs": {
+        "rappelPremierCycle": "Lumière Décrire des propriétés de la lumière : propagation en ligne droite, réflexion diffuse par des surfaces Expliquer divers phénomènes à l’aide des propriétés de la lumière (cycle du jour et de la nuit, saisons, phases de la Lune, éclipse)",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de physique sont précédés d'un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-physique.opt.p01",
+      "parent": "sec-physique.opt",
+      "type": "prealable",
+      "libelle": "Déviation des ondes lumineuses",
+      "ordre": 101,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-physique.opt.p01.e01",
+      "parent": "sec-physique.opt.p01",
+      "type": "enonce",
+      "libelle": "Décrire la façon dont les rayons lumineux sont déviés par une surface réfléchissante plane",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.opt.p01.e02",
+      "parent": "sec-physique.opt.p01",
+      "type": "enonce",
+      "libelle": "Déterminer l’angle de réflexion d’un rayon lumineux à la surface d’un miroir plan",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.opt.p01.e03",
+      "parent": "sec-physique.opt.p01",
+      "type": "enonce",
+      "libelle": "Décrire la façon dont les rayons lumineux sont déviés lorsqu’ils traversent la surface d’une substance translucide convexe ou concave",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.opt.01",
+      "parent": "sec-physique.opt",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Lois de Snell-Descartes (réflexion)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.a",
+      "parent": "sec-physique.opt.01",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Rayons incident et réfléchi",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.a.i",
+      "parent": "sec-physique.opt.01.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Définir un rayon lumineux comme étant une construction théorique indiquant la direction de la propagation de la lumière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.a.ii",
+      "parent": "sec-physique.opt.01.a",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Identifier les rayons incident et réfléchi sur une représentation schématique ou dans une situation réelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.a.iii",
+      "parent": "sec-physique.opt.01.a",
+      "type": "enonce",
+      "code": "iii",
+      "libelle": "Distinguer la réflexion diffuse de la réflexion spéculaire dans diverses situations",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.b",
+      "parent": "sec-physique.opt.01",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Angles d’incidence et de réflexion",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.b.i",
+      "parent": "sec-physique.opt.01.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Mesurer les angles d’incidence et de réflexion sur une représentation schématique ou expérimentalement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.b.ii",
+      "parent": "sec-physique.opt.01.b",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Expliquer qualitativement et quantitativement un phénomène à l’aide de la loi de la réflexion (ex. : hauteur minimale d’un miroir nécessaire pour qu’une personne voie son corps en entier, étendue d’un champ de vision)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.p03",
+      "parent": "sec-physique.opt.01",
+      "type": "prealable",
+      "libelle": "Foyer d’une lentille",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.p03.e01",
+      "parent": "sec-physique.opt.01.p03",
+      "type": "enonce",
+      "libelle": "Déterminer la position du foyer d’une lentille concave et d’une lentille convexe",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.p03.e02",
+      "parent": "sec-physique.opt.01.p03",
+      "type": "enonce",
+      "libelle": "Décrire le lien entre la position du foyer d’une lentille et le degré de déviation des rayons lumineux dans diverses situations (ex. : accommodation du cristallin, choix de verres correcteurs)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.p04",
+      "parent": "sec-physique.opt.01",
+      "type": "prealable",
+      "libelle": "Récepteurs sensoriels (Œil)",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.p04.e01",
+      "parent": "sec-physique.opt.01.p04",
+      "type": "enonce",
+      "libelle": "Identifier les principales parties de l’œil impliquées dans la vision (iris, cornée, cristallin, rétine)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.opt.01.p04.e02",
+      "parent": "sec-physique.opt.01.p04",
+      "type": "enonce",
+      "libelle": "Décrire la fonction des principales parties de l’œil",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.opt.02",
+      "parent": "sec-physique.opt",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Loi de Snell-Descartes (réfraction)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.a",
+      "parent": "sec-physique.opt.02",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Rayons incident et réfracté",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.a.i",
+      "parent": "sec-physique.opt.02.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Identifier les rayons incident et réfracté sur une représentation schématique ou dans une situation réelle",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.b",
+      "parent": "sec-physique.opt.02",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Angles d’incidence et de réfraction",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.b.i",
+      "parent": "sec-physique.opt.02.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Mesurer les angles d’incidence et de réfraction sur une représentation schématique ou expérimentalement",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.c",
+      "parent": "sec-physique.opt.02",
+      "type": "concept",
+      "code": "c",
+      "libelle": "Indice de réfraction",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.c.i",
+      "parent": "sec-physique.opt.02.c",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Définir l’indice de réfraction d’un milieu comme étant le rapport entre la vitesse de propagation de la lumière dans le vide et sa vitesse dans ce milieu (n = c/v)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.c.ii",
+      "parent": "sec-physique.opt.02.c",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Déterminer expérimentalement ou mathématiquement l’indice de réfraction de divers milieux",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.c.iii",
+      "parent": "sec-physique.opt.02.c",
+      "type": "enonce",
+      "code": "iii",
+      "libelle": "Expliquer qualitativement et quantitativement un phénomène à l’aide de la loi de la réfraction (n1sinΘ1= n2sinΘ2) (ex. : paille dans un verre d’eau)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.02.c.iv",
+      "parent": "sec-physique.opt.02.c",
+      "type": "enonce",
+      "code": "iv",
+      "libelle": "Expliquer le phénomène de réflexion totale interne (ex. : mirage, fibre optique)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.03",
+      "parent": "sec-physique.opt",
+      "type": "sous-section",
+      "code": "3",
+      "libelle": "Images",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.03.a",
+      "parent": "sec-physique.opt.03",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Type d’image",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.03.a.i",
+      "parent": "sec-physique.opt.03.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer la distinction entre image réelle et image virtuelle",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.03.b",
+      "parent": "sec-physique.opt.03",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Caractéristiques de l’image",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-physique.opt.03.b.i",
+      "parent": "sec-physique.opt.03.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Déterminer les caractéristiques de l’image obtenue dans une situation donnée (miroirs et lentilles)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.opt.03.b.ii",
+      "parent": "sec-physique.opt.03.b",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Appliquer les relations mathématiques qui permettent de déterminer la position, l’orientation et la hauteur d’un objet ou de son image dans le cas de miroirs ou de lentilles (Gr = hi/ho = -di/do = -q/p = li/lf = lf/lo ; 1/lf = 1/di + 1/do)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.tech",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Techniques",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-physique.tech.a",
+      "parent": "sec-physique.tech",
+      "type": "section",
+      "code": "A",
+      "libelle": "Techniques liées aux manipulations",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-physique.tech.a.01",
+      "parent": "sec-physique.tech.a",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Techniques d’utilisation sécuritaire du matériel de laboratoire ou d'atelier",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-physique.tech.a.01.a",
+      "parent": "sec-physique.tech.a.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser le matériel de laboratoire de façon sécuritaire (ex. : ne jamais orienter un faisceau laser en direction d’un visage, s’assurer de bien fixer les montages)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.a.02",
+      "parent": "sec-physique.tech.a",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Techniques d’utilisation d’instruments d’observation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-physique.tech.a.02.a",
+      "parent": "sec-physique.tech.a.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser de façon adéquate un instrument d’observation (ex. : appareil photo, caméra vidéo, sonde)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.b",
+      "parent": "sec-physique.tech",
+      "type": "section",
+      "code": "B",
+      "libelle": "Techniques liées aux mesures",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.01",
+      "parent": "sec-physique.tech.b",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Vérification de la fidélité, de la justesse et de la sensibilité des instruments de mesure",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.01.a",
+      "parent": "sec-physique.tech.b.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Effectuer plusieurs fois la même mesure pour vérifier la fidélité de l’instrument utilisé",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.01.b",
+      "parent": "sec-physique.tech.b.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Effectuer les opérations requises pour s’assurer de la justesse d’un instrument de mesure (ex. : calibrer une sonde, positionner adéquatement un instrument de mesure dans un montage)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.01.c",
+      "parent": "sec-physique.tech.b.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Choisir un instrument de mesure en tenant compte de la sensibilité de l’instrument (ex. : utiliser un chronomètre au lieu d’une montre analogique)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.02",
+      "parent": "sec-physique.tech.b",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Interprétation des résultats de la mesure",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.02.a",
+      "parent": "sec-physique.tech.b.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Déterminer l’erreur attribuable à un instrument de mesure (ex. : l’erreur sur la mesure effectuée à l’aide d’un dynamomètre correspond à la moitié de la plus petite graduation, celle d’un ruban à mesurer correspond à la valeur de la plus petite graduation)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.02.b",
+      "parent": "sec-physique.tech.b.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Estimer les erreurs associées à l’utilisateur et à l’environnement lors d’une mesure (ex. : pour un chronomètre, on estime à 0,1 seconde l’erreur attribuable au temps de réaction)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.02.c",
+      "parent": "sec-physique.tech.b.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Exprimer un résultat avec un nombre de chiffres significatifs qui tient compte des erreurs sur la mesure (ex. : une mesure de 10,35 cm effectuée avec une règle graduée au millimètre devrait s’exprimer 10,4 cm ou 104 mm)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.tech.b.02.d",
+      "parent": "sec-physique.tech.b.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Exprimer la valeur d’une mesure avec son incertitude absolue ou relative (ex. : 24,1 ± 0,1 cm3 ou 24,1 cm3 ± 0,4 %)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-physique.strat",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Stratégies",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-physique.strat.a",
+      "parent": "sec-physique.strat",
+      "type": "section",
+      "code": "A",
+      "libelle": "Stratégies d’exploration",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.01",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Aborder un problème ou un phénomène à partir de divers cadres de référence (ex. : social, environnemental, historique, économique)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.02",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Discerner les éléments pertinents à la résolution du problème",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.03",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Évoquer des problèmes similaires déjà résolus",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.04",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Prendre conscience de ses représentations préalables",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.05",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Schématiser ou illustrer le problème",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.06",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "6",
+      "libelle": "Formuler des questions",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.07",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "7",
+      "libelle": "Émettre des hypothèses (ex. : seul, en équipe, en groupe)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.08",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "8",
+      "libelle": "Explorer diverses avenues de solution",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.09",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "9",
+      "libelle": "Anticiper les résultats de sa démarche",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.10",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "10",
+      "libelle": "Imaginer des solutions à un problème à partir de ses explications",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.11",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "11",
+      "libelle": "Prendre en considération les contraintes en jeu dans la résolution d’un problème ou la réalisation d’un objet (ex. : cahier des charges, ressources disponibles, temps alloué)",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.12",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "12",
+      "libelle": "Réfléchir sur ses erreurs afin d’en identifier la source",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.13",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "13",
+      "libelle": "Faire appel à divers modes de raisonnement (ex. : induire, déduire, inférer, comparer, classifier)",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.14",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "14",
+      "libelle": "Recourir à des démarches empiriques (ex. : tâtonnement, analyse, exploration à l’aide des sens)",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.15",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "15",
+      "libelle": "Vérifier la cohérence de sa démarche et effectuer les ajustements nécessaires",
+      "ordre": 15,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.16",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "16",
+      "libelle": "Inventorier le plus grand nombre possible d’informations scientifiques, technologiques et contextuelles éventuellement utiles pour cerner un problème ou prévoir des tendances",
+      "ordre": 16,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.17",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "17",
+      "libelle": "Généraliser à partir de plusieurs cas particuliers structurellement semblables",
+      "ordre": 17,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.18",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "18",
+      "libelle": "Élaborer divers scénarios possibles",
+      "ordre": 18,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.a.19",
+      "parent": "sec-physique.strat.a",
+      "type": "enonce",
+      "code": "19",
+      "libelle": "Envisager divers points de vue liés aux problématiques scientifiques ou technologiques",
+      "ordre": 19,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.b",
+      "parent": "sec-physique.strat",
+      "type": "section",
+      "code": "B",
+      "libelle": "Stratégies d’instrumentation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-physique.strat.b.01",
+      "parent": "sec-physique.strat.b",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Recourir à différentes sources d’information (ex. : livre, journal, site Web, revue, expert)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.b.02",
+      "parent": "sec-physique.strat.b",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Valider les sources d’information",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.b.03",
+      "parent": "sec-physique.strat.b",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Recourir au dessin pour illustrer une solution (ex. : schéma, croquis, dessin technique)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.b.04",
+      "parent": "sec-physique.strat.b",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Recourir à des outils de consignation (ex. : schéma, notes, graphique, protocole, journal de bord)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.b.05",
+      "parent": "sec-physique.strat.b",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Recourir à des techniques ou des outils d’observation variés",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.b.06",
+      "parent": "sec-physique.strat.b",
+      "type": "enonce",
+      "code": "6",
+      "libelle": "Sélectionner des techniques ou des outils d’observation",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.c",
+      "parent": "sec-physique.strat",
+      "type": "section",
+      "code": "C",
+      "libelle": "Stratégies d’analyse",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-physique.strat.c.01",
+      "parent": "sec-physique.strat.c",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Déterminer les contraintes et les éléments importants pour la résolution d’un problème",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.c.02",
+      "parent": "sec-physique.strat.c",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Diviser un problème complexe en sous-problèmes plus simples",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.c.03",
+      "parent": "sec-physique.strat.c",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Faire appel à divers modes de raisonnement pour traiter les informations (ex. : inférer, induire, déduire, comparer, classifier, sérier)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.c.04",
+      "parent": "sec-physique.strat.c",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Raisonner par analogie pour traiter des informations à l’aide de ses connaissances scientifiques et technologiques",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.c.05",
+      "parent": "sec-physique.strat.c",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Sélectionner des critères qui permettent de se positionner au regard d’une problématique scientifique ou technologique",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.d",
+      "parent": "sec-physique.strat",
+      "type": "section",
+      "code": "D",
+      "libelle": "Stratégies de communication",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "sec-physique.strat.d.01",
+      "parent": "sec-physique.strat.d",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Recourir à des modes de communication variés pour proposer des explications ou des solutions (ex. : exposé, texte, protocole)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.d.02",
+      "parent": "sec-physique.strat.d",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Organiser les données en vue de les présenter (ex. : tableau, diagramme, graphique)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.d.03",
+      "parent": "sec-physique.strat.d",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Échanger des informations",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.d.04",
+      "parent": "sec-physique.strat.d",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Confronter différentes explications ou solutions possibles à un problème pour en évaluer la pertinence (ex. : séance plénière)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-physique.strat.d.05",
+      "parent": "sec-physique.strat.d",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Recourir à des outils permettant de représenter des données sous forme de tableaux et de graphiques ou de tracer des diagrammes",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-physique-secondaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    }
+  ]
+}

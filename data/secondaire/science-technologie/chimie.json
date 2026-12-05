@@ -1,0 +1,4262 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "sec-chimie",
+    "titre": "Chimie (programme optionnel de 5e secondaire)",
+    "domaine": "Mathématique, science et technologie",
+    "discipline": "Chimie",
+    "ordre": "secondaire",
+    "niveaux": [
+      "sec5"
+    ],
+    "parcours": [
+      "ATS",
+      "ATS-SE",
+      "ST",
+      "ST-STE"
+    ],
+    "anneePublication": 2011,
+    "sources": [
+      {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "driveId": "1LkClJ_AtNf1z_2og8a9uK7ok4MocachX",
+        "role": "progression"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-chimie-secondaire.pdf",
+        "driveId": "1pTid7Ms_tu14BRvzCJRAb08-wqMYz6g-",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "sec-chimie.comp1",
+      "numero": 1,
+      "enonce": "Chercher des réponses ou des solutions à des problèmes relevant de la chimie",
+      "composantes": [
+        "Volet pratique, évalué avec la compétence 3"
+      ],
+      "ponderation": {
+        "sec5": 40
+      },
+      "criteres": [
+        "sec-chimie.crit1",
+        "sec-chimie.crit2",
+        "sec-chimie.crit3",
+        "sec-chimie.crit4",
+        "sec-chimie.crit5"
+      ]
+    },
+    {
+      "id": "sec-chimie.comp2",
+      "numero": 2,
+      "enonce": "Mettre à profit ses connaissances en chimie",
+      "composantes": [
+        "Volet théorique, évalué avec la compétence 3"
+      ],
+      "ponderation": {
+        "sec5": 60
+      },
+      "criteres": [
+        "sec-chimie.crit6",
+        "sec-chimie.crit7",
+        "sec-chimie.crit8",
+        "sec-chimie.crit9"
+      ]
+    },
+    {
+      "id": "sec-chimie.comp3",
+      "numero": 3,
+      "enonce": "Communiquer sur des questions de chimie à l’aide des langages utilisés en science et en technologie",
+      "composantes": [
+        "Évaluée avec les compétences 1 et 2"
+      ],
+      "criteres": [
+        "sec-chimie.crit2",
+        "sec-chimie.crit3",
+        "sec-chimie.crit4",
+        "sec-chimie.crit5",
+        "sec-chimie.crit6",
+        "sec-chimie.crit7",
+        "sec-chimie.crit8",
+        "sec-chimie.crit9"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "sec-chimie.crit1",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages (volet pratique)",
+      "description": "Techniques; les stratégies font l’objet d’une rétroaction seulement"
+    },
+    {
+      "id": "sec-chimie.crit2",
+      "libelle": "Représentation adéquate de la situation"
+    },
+    {
+      "id": "sec-chimie.crit3",
+      "libelle": "Élaboration d’un plan d’action pertinent"
+    },
+    {
+      "id": "sec-chimie.crit4",
+      "libelle": "Mise en œuvre adéquate du plan d’action"
+    },
+    {
+      "id": "sec-chimie.crit5",
+      "libelle": "Élaboration d’explications, de solutions ou de conclusions pertinentes"
+    },
+    {
+      "id": "sec-chimie.crit6",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages (volet théorique)",
+      "description": "Les stratégies font l’objet d’une rétroaction seulement"
+    },
+    {
+      "id": "sec-chimie.crit7",
+      "libelle": "Interprétation appropriée de la problématique"
+    },
+    {
+      "id": "sec-chimie.crit8",
+      "libelle": "Utilisation pertinente des connaissances en chimie"
+    },
+    {
+      "id": "sec-chimie.crit9",
+      "libelle": "Production adéquate d’explications"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "univers",
+      "etiquette": "Thème",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "regroupement",
+      "etiquette": "Regroupement",
+      "evaluable": false
+    },
+    {
+      "type": "sous-section",
+      "etiquette": "Sous-section",
+      "evaluable": true
+    },
+    {
+      "type": "concept",
+      "etiquette": "Concept",
+      "evaluable": true
+    },
+    {
+      "type": "sous-concept",
+      "etiquette": "Sous-concept",
+      "evaluable": true
+    },
+    {
+      "type": "prealable",
+      "etiquette": "Concept préalable (programme antérieur)",
+      "evaluable": true
+    },
+    {
+      "type": "enonce",
+      "etiquette": "Énoncé",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "sec-chimie.gaz",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Gaz",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      },
+      "attributs": {
+        "rappelPremierCycle": "Masse Définir le concept de masse Volume Définir le concept de volume Température Décrire l’effet d’un apport de chaleur sur le degré d’agitation des particules Définir la température comme étant une mesure du degré d’agitation des particules États de la matière Nommer les différents changements d’état de la matière Propriétés caractéristiques Associer une propriété caractéristique d’une substance ou d’un matériau à l’usage qu’on en fait (ex. : on utilise le métal pour fabriquer une casserole parce qu’il conduit bien la chaleur) Changements physiques Reconnaître différents changements physiques Molécule Décrire une molécule à l’aide du modèle atomique de Dalton (combinaison d’atomes liés chimiquement)",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de chimie sont précédés d’un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.01",
+      "parent": "sec-chimie.gaz",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Propriétés chimiques des gaz",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.01.a",
+      "parent": "sec-chimie.gaz.01",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Réactivité",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.01.a.i",
+      "parent": "sec-chimie.gaz.01.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Associer l’utilisation de certains gaz dans diverses applications à leur réactivité chimique (ex. : l’argon dans les ampoules, l’azote dans les sacs de croustilles, l’acétylène dans les torches à souder)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.01.p02",
+      "parent": "sec-chimie.gaz.01",
+      "type": "prealable",
+      "libelle": "Fluides compressible et incompressible",
+      "ordre": 102,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.01.p02.e01",
+      "parent": "sec-chimie.gaz.01.p02",
+      "type": "enonce",
+      "libelle": "Distinguer un fluide compressible d’un fluide incompressible",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02",
+      "parent": "sec-chimie.gaz",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Propriétés physiques des gaz",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.a",
+      "parent": "sec-chimie.gaz.02",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Théorie cinétique des gaz",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.a.i",
+      "parent": "sec-chimie.gaz.02.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer le comportement macroscopique d’un gaz (ex. : compressibilité, expansion, diffusion) à l’aide de la théorie cinétique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p02",
+      "parent": "sec-chimie.gaz.02",
+      "type": "prealable",
+      "libelle": "Pression",
+      "ordre": 102,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p02.e01",
+      "parent": "sec-chimie.gaz.02.p02",
+      "type": "enonce",
+      "libelle": "Définir la pression comme étant la force exercée par les particules lorsqu’elles entrent en collision avec une surface contraignante",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p02.e02",
+      "parent": "sec-chimie.gaz.02.p02",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement les principaux facteurs qui influencent la pression exercée par un fluide",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p03",
+      "parent": "sec-chimie.gaz.02",
+      "type": "prealable",
+      "libelle": "Relation entre pression et volume",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p03.e01",
+      "parent": "sec-chimie.gaz.02.p03",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre la pression et le volume d’un gaz (ex. : inspiration et expiration, pompe à vélo)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p04",
+      "parent": "sec-chimie.gaz.02",
+      "type": "prealable",
+      "libelle": "Nombre d’Avogadro",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p04.e01",
+      "parent": "sec-chimie.gaz.02.p04",
+      "type": "enonce",
+      "libelle": "Exprimer une quantité de particules à l’aide du nombre d’Avogadro",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p05",
+      "parent": "sec-chimie.gaz.02",
+      "type": "prealable",
+      "libelle": "Notion de mole",
+      "ordre": 105,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p05.e01",
+      "parent": "sec-chimie.gaz.02.p05",
+      "type": "enonce",
+      "libelle": "Définir la mole comme étant l’unité de mesure de la quantité de matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.p05.e02",
+      "parent": "sec-chimie.gaz.02.p05",
+      "type": "enonce",
+      "libelle": "Exprimer en mole une quantité de matière",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.b",
+      "parent": "sec-chimie.gaz.02",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Loi générale des gaz",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.b.i",
+      "parent": "sec-chimie.gaz.02.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Déterminer la relation entre la pression d’un gaz et son volume à température et quantité de matière constantes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.b.ii",
+      "parent": "sec-chimie.gaz.02.b",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Déterminer la relation entre la pression d’un gaz et sa température à quantité de matière et volume constants",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.b.iii",
+      "parent": "sec-chimie.gaz.02.b",
+      "type": "enonce",
+      "code": "iii",
+      "libelle": "Déterminer la relation entre le volume d’un gaz et sa température à pression et quantité de matière constantes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.b.iv",
+      "parent": "sec-chimie.gaz.02.b",
+      "type": "enonce",
+      "code": "iv",
+      "libelle": "Déterminer la relation entre la pression d’un gaz et sa quantité de matière à température et volume constants",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.b.v",
+      "parent": "sec-chimie.gaz.02.b",
+      "type": "enonce",
+      "code": "v",
+      "libelle": "Déterminer la relation entre le volume d’un gaz et sa quantité de matière à température et pression constantes",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.b.vi",
+      "parent": "sec-chimie.gaz.02.b",
+      "type": "enonce",
+      "code": "vi",
+      "libelle": "Appliquer la relation mathématique entre la pression, le volume, la quantité de matière (mole) et la température d’un gaz (p1V1/n1T1 = p2V2/n2T2)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.c",
+      "parent": "sec-chimie.gaz.02",
+      "type": "concept",
+      "code": "c",
+      "libelle": "Loi des gaz parfaits",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.c.i",
+      "parent": "sec-chimie.gaz.02.c",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement la relation entre des facteurs liés au comportement des gaz (pression, volume, quantité de matière, température) dans une situation donnée (ex. : un ballon de baudruche soumis au froid, fonctionnement d’une pompe à vélo)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.c.ii",
+      "parent": "sec-chimie.gaz.02.c",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Appliquer la relation mathématique entre la pression, le volume, la quantité de matière, la constante des gaz parfaits et la température d’un gaz (pV = nRT)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.d",
+      "parent": "sec-chimie.gaz.02",
+      "type": "concept",
+      "code": "d",
+      "libelle": "Loi de Dalton",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.d.i",
+      "parent": "sec-chimie.gaz.02.d",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement la loi des pressions partielles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.d.ii",
+      "parent": "sec-chimie.gaz.02.d",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Appliquer la relation mathématique entre la pression totale d’un mélange gazeux et les pressions partielles des gaz qui le composent (ptotale = ppA + ppB + ppC + …)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.e",
+      "parent": "sec-chimie.gaz.02",
+      "type": "concept",
+      "code": "e",
+      "libelle": "Hypothèse d’Avogadro",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.e.i",
+      "parent": "sec-chimie.gaz.02.e",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Utiliser l’hypothèse d’Avogadro pour prédire la quantité de matière présente dans des volumes de gaz soumis aux mêmes conditions de température et de pression",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.f",
+      "parent": "sec-chimie.gaz.02",
+      "type": "concept",
+      "code": "f",
+      "libelle": "Volume molaire gazeux",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.f.i",
+      "parent": "sec-chimie.gaz.02.f",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Calculer le volume molaire gazeux à des conditions de température et de pression normales",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.f.ii",
+      "parent": "sec-chimie.gaz.02.f",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Calculer le volume molaire gazeux à des conditions de température ambiante et de pression normale",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.gaz.02.f.iii",
+      "parent": "sec-chimie.gaz.02.f",
+      "type": "enonce",
+      "code": "iii",
+      "libelle": "Déterminer le volume molaire d’un gaz à une température et une pression données",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.ene",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Aspect énergétique des transformations",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "attributs": {
+        "rappelPremierCycle": "Changement chimique Définir le concept de masse Atome Définir l’atome comme étant l’unité de base de la molécule Molécule Représenter la formation d’une molécule à l’aide du modèle atomique de Dalton",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de chimie sont précédés d’un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p01",
+      "parent": "sec-chimie.ene",
+      "type": "prealable",
+      "libelle": "Formes d'énergie",
+      "ordre": 101,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p01.e01",
+      "parent": "sec-chimie.ene.p01",
+      "type": "enonce",
+      "libelle": "Définir le joule comme étant l’unité de mesure de l’énergie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p02",
+      "parent": "sec-chimie.ene",
+      "type": "prealable",
+      "libelle": "Combustion",
+      "ordre": 102,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p02.e01",
+      "parent": "sec-chimie.ene.p02",
+      "type": "enonce",
+      "libelle": "Décrire les manifestations perceptibles d’une combustion vive (ex. : dégagement de chaleur, production de lumière)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p03",
+      "parent": "sec-chimie.ene",
+      "type": "prealable",
+      "libelle": "Réactions endothermique et exothermique",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p03.e01",
+      "parent": "sec-chimie.ene.p03",
+      "type": "enonce",
+      "libelle": "Distinguer une réaction endothermique d’une réaction exothermique à l’aide de manifestations perceptibles (ex. : variation de température, dégagement de lumière)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p03.e02",
+      "parent": "sec-chimie.ene.p03",
+      "type": "enonce",
+      "libelle": "Distinguer une réaction endothermique d’une réaction exothermique à l’aide de la position du terme énergétique dans l’équation chimique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p04",
+      "parent": "sec-chimie.ene",
+      "type": "prealable",
+      "libelle": "Distinction entre la chaleur et la température",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p04.e01",
+      "parent": "sec-chimie.ene.p04",
+      "type": "enonce",
+      "libelle": "Décrire la chaleur comme étant une manifestation de l’énergie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p04.e02",
+      "parent": "sec-chimie.ene.p04",
+      "type": "enonce",
+      "libelle": "Décrire le lien entre la chaleur et la température",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p05",
+      "parent": "sec-chimie.ene",
+      "type": "prealable",
+      "libelle": "Notion de mole",
+      "ordre": 105,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p05.e01",
+      "parent": "sec-chimie.ene.p05",
+      "type": "enonce",
+      "libelle": "Définir la mole comme étant l’unité de mesure de la quantité de matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.p05.e02",
+      "parent": "sec-chimie.ene.p05",
+      "type": "enonce",
+      "libelle": "Exprimer en mole une quantité de matière",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.01",
+      "parent": "sec-chimie.ene",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Diagramme énergétique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "sec-chimie.ene.01.a",
+      "parent": "sec-chimie.ene.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Représenter le bilan énergétique d’une transformation chimique sous la forme d’un diagramme énergétique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.ene.01.b",
+      "parent": "sec-chimie.ene.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Interpréter le diagramme énergétique d’une transformation chimique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.ene.02",
+      "parent": "sec-chimie.ene",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Énergie d’activation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.02.a",
+      "parent": "sec-chimie.ene.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Déterminer l’énergie d’activation d’une transformation à l’aide de son diagramme énergétique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03",
+      "parent": "sec-chimie.ene",
+      "type": "sous-section",
+      "code": "3",
+      "libelle": "Variation d’enthalpie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.a",
+      "parent": "sec-chimie.ene.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer qualitativement la variation de l’enthalpie des substances au cours d’une réaction chimique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.b",
+      "parent": "sec-chimie.ene.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Déterminer la variation d’enthalpie d’une transformation à l’aide de son diagramme énergétique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p03",
+      "parent": "sec-chimie.ene.03",
+      "type": "prealable",
+      "libelle": "Décomposition et synthèse",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p03.e01",
+      "parent": "sec-chimie.ene.03.p03",
+      "type": "enonce",
+      "libelle": "Représenter une réaction de décomposition ou de synthèse à l’aide du modèle particulaire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p03.e02",
+      "parent": "sec-chimie.ene.03.p03",
+      "type": "enonce",
+      "libelle": "Associer des réactions chimiques connues à des réactions de décomposition ou de synthèse (ex. : respiration, photosynthèse, combustion, digestion)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p04",
+      "parent": "sec-chimie.ene.03",
+      "type": "prealable",
+      "libelle": "Oxydation",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p04.e01",
+      "parent": "sec-chimie.ene.03.p04",
+      "type": "enonce",
+      "libelle": "Représenter une réaction d’oxydation à l’aide du modèle particulaire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p04.e02",
+      "parent": "sec-chimie.ene.03.p04",
+      "type": "enonce",
+      "libelle": "Associer des réactions chimiques connues à des réactions d’oxydation (ex. : combustion, formation de la rouille)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p04.e03",
+      "parent": "sec-chimie.ene.03.p04",
+      "type": "enonce",
+      "libelle": "Associer une équation dont le dioxygène est l’un des réactifs à l'un des cas possibles d’oxydation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p05",
+      "parent": "sec-chimie.ene.03",
+      "type": "prealable",
+      "libelle": "Précipitation",
+      "ordre": 105,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p05.e01",
+      "parent": "sec-chimie.ene.03.p05",
+      "type": "enonce",
+      "libelle": "Décrire la manifestation visible d’une précipitation (formation d’un dépôt solide lors du mélange de deux solutions aqueuses)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p05.e02",
+      "parent": "sec-chimie.ene.03.p05",
+      "type": "enonce",
+      "libelle": "Représenter une réaction de précipitation à l’aide du modèle particulaire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p06",
+      "parent": "sec-chimie.ene.03",
+      "type": "prealable",
+      "libelle": "Combustion",
+      "ordre": 106,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p06.e01",
+      "parent": "sec-chimie.ene.03.p06",
+      "type": "enonce",
+      "libelle": "Décrire les manifestations perceptibles d’une combustion vive (ex. : dégagement de chaleur, production de lumière)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p06.e02",
+      "parent": "sec-chimie.ene.03.p06",
+      "type": "enonce",
+      "libelle": "Expliquer une réaction de combustion à l’aide du triangle de feu",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p07",
+      "parent": "sec-chimie.ene.03",
+      "type": "prealable",
+      "libelle": "Réaction de neutralisation acidobasique",
+      "ordre": 107,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p07.e01",
+      "parent": "sec-chimie.ene.03.p07",
+      "type": "enonce",
+      "libelle": "Donner des exemples de réaction de neutralisation acidobasique (ex. : l’ajout de chaux pour neutraliser l’acidité d’un lac)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p07.e02",
+      "parent": "sec-chimie.ene.03.p07",
+      "type": "enonce",
+      "libelle": "Nommer les produits formés lors d’une neutralisation acidobasique (sel et eau)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p07.e03",
+      "parent": "sec-chimie.ene.03.p07",
+      "type": "enonce",
+      "libelle": "Reconnaître une neutralisation acidobasique à l’aide de son équation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p08",
+      "parent": "sec-chimie.ene.03",
+      "type": "prealable",
+      "libelle": "Relation entre l’énergie thermique, la capacité thermique massique, la masse et la variation",
+      "ordre": 108,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p08.e01",
+      "parent": "sec-chimie.ene.03.p08",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre la variation de l’énergie thermique (quantité de chaleur) d’une substance, sa masse, sa capacité thermique massique et la variation de température qu’elle subit",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.03.p08.e02",
+      "parent": "sec-chimie.ene.03.p08",
+      "type": "enonce",
+      "libelle": "Appliquer la relation mathématique entre la variation de l’énergie thermique, la masse, la capacité thermique massique et la variation de température (ΔE = Q = mcΔT)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.ene.04",
+      "parent": "sec-chimie.ene",
+      "type": "sous-section",
+      "code": "4",
+      "libelle": "Chaleur molaire de réaction",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "sec-chimie.ene.04.a",
+      "parent": "sec-chimie.ene.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Déterminer la chaleur molaire d’une réaction à l’aide d’un calorimètre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.ene.04.b",
+      "parent": "sec-chimie.ene.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Déterminer la chaleur molaire d’une réaction à l’aide de la loi de Hess ou des enthalpies de liaison",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Vitesse de réaction",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "attributs": {
+        "rappelPremierCycle": "Température Décrire l’effet d’un apport de chaleur sur le degré d’agitation des particules Définir la température comme étant une mesure du degré d’agitation des particules",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de chimie sont précédés d’un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-chimie.vit.p01",
+      "parent": "sec-chimie.vit",
+      "type": "prealable",
+      "libelle": "Concentration",
+      "ordre": 101,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.p01.e01",
+      "parent": "sec-chimie.vit.p01",
+      "type": "enonce",
+      "libelle": "Décrire l’effet d’une variation de la quantité de soluté ou de solvant sur la concentration d’une solution",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.vit.p01.e02",
+      "parent": "sec-chimie.vit.p01",
+      "type": "enonce",
+      "libelle": "Déterminer la concentration d’une solution aqueuse (g/L, pourcentage, ppm, mol/L)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.vit.p02",
+      "parent": "sec-chimie.vit",
+      "type": "prealable",
+      "libelle": "Stœchiométrie",
+      "ordre": 102,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.p02.e01",
+      "parent": "sec-chimie.vit.p02",
+      "type": "enonce",
+      "libelle": "Déterminer des quantités de réactifs ou de produits à l’aide de calculs stœchiométriques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01",
+      "parent": "sec-chimie.vit",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Facteurs qui influencent la vitesse de réaction",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.i",
+      "parent": "sec-chimie.vit.01",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Déterminer expérimentalement des moyens d’influer sur la vitesse d’une réaction",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.a",
+      "parent": "sec-chimie.vit.01",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Nature des réactifs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.a.i",
+      "parent": "sec-chimie.vit.01.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet de la nature des réactifs sur la vitesse d’une réaction",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.b",
+      "parent": "sec-chimie.vit.01",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Concentration",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.b.i",
+      "parent": "sec-chimie.vit.01.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet de la concentration des réactifs sur la vitesse d’une réaction",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.c",
+      "parent": "sec-chimie.vit.01",
+      "type": "concept",
+      "code": "c",
+      "libelle": "Surface de contact",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.c.i",
+      "parent": "sec-chimie.vit.01.c",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet de la surface de contact des réactifs sur la vitesse d’une réaction",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.d",
+      "parent": "sec-chimie.vit.01",
+      "type": "concept",
+      "code": "d",
+      "libelle": "Température",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.d.i",
+      "parent": "sec-chimie.vit.01.d",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet de la température des réactifs sur la vitesse d’une réaction",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.e",
+      "parent": "sec-chimie.vit.01",
+      "type": "concept",
+      "code": "e",
+      "libelle": "Catalyseurs",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "sec-chimie.vit.01.e.i",
+      "parent": "sec-chimie.vit.01.e",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet d’un catalyseur sur la vitesse d’une réaction",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit.02",
+      "parent": "sec-chimie.vit",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Loi des vitesses de réaction",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "sec-chimie.vit.02.a",
+      "parent": "sec-chimie.vit.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la relation entre la concentration des réactifs et la vitesse d’une réaction à l’aide d’expressions algébriques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.vit.02.b",
+      "parent": "sec-chimie.vit.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Déterminer l’effet d’une variation de la concentration d’un réactif sur la vitesse d’une réaction à l’aide de son expression algébrique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Équilibre chimique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "attributs": {
+        "rappelPremierCycle": "Température Décrire l’effet d’un apport de chaleur sur le degré d’agitation des particules Définir la température comme étant une mesure du degré d’agitation des particules",
+        "noteDeuxiemeCycle": "Seuls les concepts propres au programme de chimie sont précédés d’un chiffre. Les énoncés sur fond bleu pâle indiquent que l'élève a abordé ces connaissances en 3e ou en 4e secondaire."
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p01",
+      "parent": "sec-chimie.equ",
+      "type": "prealable",
+      "libelle": "Pression",
+      "ordre": 101,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p01.e01",
+      "parent": "sec-chimie.equ.p01",
+      "type": "enonce",
+      "libelle": "Définir la pression comme étant la force exercée par les particules lorsqu’elles entrent en collision avec une surface contraignante",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p01.e02",
+      "parent": "sec-chimie.equ.p01",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement les principaux facteurs qui influencent la pression exercée par un fluide",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p02",
+      "parent": "sec-chimie.equ",
+      "type": "prealable",
+      "libelle": "Relation entre pression et volume",
+      "ordre": 102,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p02.e01",
+      "parent": "sec-chimie.equ.p02",
+      "type": "enonce",
+      "libelle": "Décrire qualitativement la relation entre la pression et le volume d’un gaz (ex. : inspiration et expiration, pompe à vélo)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p03",
+      "parent": "sec-chimie.equ",
+      "type": "prealable",
+      "libelle": "Concentration",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p03.e01",
+      "parent": "sec-chimie.equ.p03",
+      "type": "enonce",
+      "libelle": "Décrire l’effet d’une variation de la quantité de soluté ou de solvant sur la concentration d’une solution",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p03.e02",
+      "parent": "sec-chimie.equ.p03",
+      "type": "enonce",
+      "libelle": "Déterminer la concentration d’une solution aqueuse (g/L, pourcentage, ppm, mol/L)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p04",
+      "parent": "sec-chimie.equ",
+      "type": "prealable",
+      "libelle": "Notion de mole",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p04.e01",
+      "parent": "sec-chimie.equ.p04",
+      "type": "enonce",
+      "libelle": "Définir la mole comme étant l’unité de mesure de la quantité de matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.p04.e02",
+      "parent": "sec-chimie.equ.p04",
+      "type": "enonce",
+      "libelle": "Exprimer en mole une quantité de matière",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01",
+      "parent": "sec-chimie.equ",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Facteurs qui influencent l’état d’équilibre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01.i",
+      "parent": "sec-chimie.equ.01",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer qualitativement l’état d’équilibre dynamique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01.a",
+      "parent": "sec-chimie.equ.01",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Température",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01.a.i",
+      "parent": "sec-chimie.equ.01.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet d’une modification de la température sur l’état d’équilibre d’un système",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01.b",
+      "parent": "sec-chimie.equ.01",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Pression",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01.b.i",
+      "parent": "sec-chimie.equ.01.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet d’une modification de la pression sur l’état d’équilibre d’un système",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01.c",
+      "parent": "sec-chimie.equ.01",
+      "type": "concept",
+      "code": "c",
+      "libelle": "Concentration",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.01.c.i",
+      "parent": "sec-chimie.equ.01.c",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer l’effet d’une modification de la concentration d’un réactif ou d’un produit sur l’état d’équilibre d’un système",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02",
+      "parent": "sec-chimie.equ",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Principe de Le Chatelier",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.a",
+      "parent": "sec-chimie.equ.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Prévoir le sens du déplacement de l’état d’équilibre d’un système à la suite d’une modification de la concentration, de la température ou de la pression",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.b",
+      "parent": "sec-chimie.equ.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Prévoir les effets du déplacement de l’état d’équilibre d’un système sur les concentrations des réactifs et des produits",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p03",
+      "parent": "sec-chimie.equ.02",
+      "type": "prealable",
+      "libelle": "Nature de la liaison (Ionique)",
+      "ordre": 103,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p03.e01",
+      "parent": "sec-chimie.equ.02.p03",
+      "type": "enonce",
+      "libelle": "Définir une liaison ionique comme étant une liaison qui résulte d’un gain ou d’une perte d’électron",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p03.e02",
+      "parent": "sec-chimie.equ.02.p03",
+      "type": "enonce",
+      "libelle": "Représenter schématiquement une liaison ionique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p03.e03",
+      "parent": "sec-chimie.equ.02.p03",
+      "type": "enonce",
+      "libelle": "Identifier des molécules qui comportent une liaison ionique (ex. : NaCl, NH4OH)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p03.e04",
+      "parent": "sec-chimie.equ.02.p03",
+      "type": "enonce",
+      "libelle": "Associer la présence d’une liaison ionique à une substance électrolytique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p04",
+      "parent": "sec-chimie.equ.02",
+      "type": "prealable",
+      "libelle": "Force des électrolytes",
+      "ordre": 104,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p04.e01",
+      "parent": "sec-chimie.equ.02.p04",
+      "type": "enonce",
+      "libelle": "Associer qualitativement la force d’un électrolyte à son degré de dissociation",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p05",
+      "parent": "sec-chimie.equ.02",
+      "type": "prealable",
+      "libelle": "Conductibilité électrique",
+      "ordre": 105,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p05.e01",
+      "parent": "sec-chimie.equ.02.p05",
+      "type": "enonce",
+      "libelle": "Décrire le mécanisme permettant la conductibilité électrique dans une solution aqueuse (dissolution électrolytique d’un soluté, formation d’ions mobiles)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p06",
+      "parent": "sec-chimie.equ.02",
+      "type": "prealable",
+      "libelle": "Réaction de neutralisation acidobasique",
+      "ordre": 106,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p06.e01",
+      "parent": "sec-chimie.equ.02.p06",
+      "type": "enonce",
+      "libelle": "Donner des exemples de réaction de neutralisation acidobasique (ex. : l’ajout de chaux pour neutraliser l’acidité d’un lac)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p06.e02",
+      "parent": "sec-chimie.equ.02.p06",
+      "type": "enonce",
+      "libelle": "Nommer les produits formés lors d’une neutralisation acidobasique (sel et eau)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p06.e03",
+      "parent": "sec-chimie.equ.02.p06",
+      "type": "enonce",
+      "libelle": "Reconnaître une neutralisation acidobasique à l’aide de son équation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p07",
+      "parent": "sec-chimie.equ.02",
+      "type": "prealable",
+      "libelle": "Sels",
+      "ordre": 107,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p07.e01",
+      "parent": "sec-chimie.equ.02.p07",
+      "type": "enonce",
+      "libelle": "Déterminer la formule moléculaire du sel produit lors de la neutralisation d’un acide et d’une base donnés",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p08",
+      "parent": "sec-chimie.equ.02",
+      "type": "prealable",
+      "libelle": "Échelle pH",
+      "ordre": 108,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.02.p08.e01",
+      "parent": "sec-chimie.equ.02.p08",
+      "type": "enonce",
+      "libelle": "Décrire l’échelle pH (acidité, alcalinité, neutralité, valeurs croissantes et décroissantes)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03",
+      "parent": "sec-chimie.equ",
+      "type": "sous-section",
+      "code": "3",
+      "libelle": "Constante d’équilibre",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.a",
+      "parent": "sec-chimie.equ.03",
+      "type": "concept",
+      "code": "a",
+      "libelle": "Constantes d’acidité et de basicité",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.a.i",
+      "parent": "sec-chimie.equ.03.a",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Exprimer sous forme d’une expression algébrique la constante d’équilibre de la dissociation d’un acide ou d’une base",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.a.ii",
+      "parent": "sec-chimie.equ.03.a",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Déterminer expérimentalement la constante d’acidité ou la constante de basicité d’un système",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.a.iii",
+      "parent": "sec-chimie.equ.03.a",
+      "type": "enonce",
+      "code": "iii",
+      "libelle": "Associer la force des acides et des bases à la valeur de leur constante d’acidité ou de basicité",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.b",
+      "parent": "sec-chimie.equ.03",
+      "type": "concept",
+      "code": "b",
+      "libelle": "Constante du produit de solubilité",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.b.i",
+      "parent": "sec-chimie.equ.03.b",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Exprimer sous forme d’une expression algébrique la constante d’équilibre de la dissociation de diverses substances dans l’eau",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.b.ii",
+      "parent": "sec-chimie.equ.03.b",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Calculer la constante du produit de solubilité d’une substance",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.b.iii",
+      "parent": "sec-chimie.equ.03.b",
+      "type": "enonce",
+      "code": "iii",
+      "libelle": "Expliquer l’utilisation de diverses substances à l’aide de leur constante du produit de solubilité (ex. : les sels à dissolution rapide ont une constante élevée)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.c",
+      "parent": "sec-chimie.equ.03",
+      "type": "concept",
+      "code": "c",
+      "libelle": "Constante d’ionisation de l’eau",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.c.i",
+      "parent": "sec-chimie.equ.03.c",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Exprimer sous forme d’une expression algébrique la constante d’équilibre de l’ionisation de l’eau",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.03.c.ii",
+      "parent": "sec-chimie.equ.03.c",
+      "type": "enonce",
+      "code": "ii",
+      "libelle": "Calculer la concentration molaire des ions hydronium et hydroxyde à l’aide de la constante d’ionisation de l’eau, à 25°C",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.04",
+      "parent": "sec-chimie.equ",
+      "type": "sous-section",
+      "code": "4",
+      "libelle": "Relation entre le pH et la concentration molaire des ions hydronium et hydroxyde",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "sec-chimie.equ.04.a",
+      "parent": "sec-chimie.equ.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la relation entre le pH et la concentration molaire des ions hydronium et hydroxyde",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.equ.04.b",
+      "parent": "sec-chimie.equ.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Appliquer la relation entre le pH et la concentration molaire des ions hydronium (pH = -log10 [H+])",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.tech",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Techniques",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a",
+      "parent": "sec-chimie.tech",
+      "type": "section",
+      "code": "A",
+      "libelle": "Techniques liées aux manipulations",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.01",
+      "parent": "sec-chimie.tech.a",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Techniques d’utilisation sécuritaire du matériel de laboratoire ou d'atelier 2",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.01.a",
+      "parent": "sec-chimie.tech.a.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser le matériel de laboratoire de façon sécuritaire (ex. : laisser refroidir une plaque chauffante, utiliser une pince à bécher)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.01.b",
+      "parent": "sec-chimie.tech.a.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Manipuler les produits chimiques de façon sécuritaire (ex. : prélever à l’aide d’une spatule, aspirer avec une poire à pipette)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.02",
+      "parent": "sec-chimie.tech.a",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Techniques d’utilisation d’instruments d’observation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.02.a",
+      "parent": "sec-chimie.tech.a.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser de façon adéquate un instrument d’observation (ex. : loupe, stéréomicroscope [binoculaire], microscope)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.03",
+      "parent": "sec-chimie.tech.a",
+      "type": "sous-section",
+      "code": "3",
+      "libelle": "Techniques de préparation de solutions",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.03.a",
+      "parent": "sec-chimie.tech.a.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Préparer une solution aqueuse de concentration donnée à partir d’un soluté solide",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.03.b",
+      "parent": "sec-chimie.tech.a.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Préparer une solution aqueuse de concentration donnée à partir d’une solution aqueuse concentrée",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.04",
+      "parent": "sec-chimie.tech.a",
+      "type": "sous-section",
+      "code": "4",
+      "libelle": "Techniques de collecte d’échantillons",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.a.04.a",
+      "parent": "sec-chimie.tech.a.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Prélever des échantillons de façon adéquate (ex. : stériliser le contenant, utiliser une spatule, réfrigérer l’échantillon)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b",
+      "parent": "sec-chimie.tech",
+      "type": "section",
+      "code": "B",
+      "libelle": "Techniques liées aux mesures",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.01",
+      "parent": "sec-chimie.tech.b",
+      "type": "sous-section",
+      "code": "1",
+      "libelle": "Vérification de la fidélité, de la justesse et de la sensibilité des instruments de mesure",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.01.a",
+      "parent": "sec-chimie.tech.b.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Effectuer plusieurs fois la même mesure pour vérifier la fidélité de l’instrument utilisé",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.01.b",
+      "parent": "sec-chimie.tech.b.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Effectuer les opérations requises pour s’assurer de la justesse d’un instrument de mesure (ex. : nettoyer et calibrer une balance, sécher un cylindre gradué, rincer et calibrer un pH-mètre)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.01.c",
+      "parent": "sec-chimie.tech.b.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Choisir un instrument de mesure en tenant compte de la sensibilité de l’instrument (ex. : utiliser un cylindre gradué de 25 mL plutôt qu’un cylindre gradué de 100 mL pour mesurer un volume de 18 mL d’eau)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.02",
+      "parent": "sec-chimie.tech.b",
+      "type": "sous-section",
+      "code": "2",
+      "libelle": "Interprétation des résultats de la mesure",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.02.a",
+      "parent": "sec-chimie.tech.b.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Déterminer l’erreur attribuable à un instrument de mesure (ex. : l’erreur sur la mesure effectuée à l’aide d’un cylindre gradué est fournie par le fabricant ou correspond à la moitié de la plus petite graduation)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.02.b",
+      "parent": "sec-chimie.tech.b.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Estimer les erreurs associées à l’utilisateur et à l’environnement lors d’une mesure",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.02.c",
+      "parent": "sec-chimie.tech.b.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Exprimer un résultat avec un nombre de chiffres significatifs qui tient compte des erreurs sur la mesure (ex. : une mesure de 10,35 cm effectuée avec une règle graduée au millimètre devrait s’exprimer 10,4 cm ou 104 mm)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ST-STE": {
+          "sec4": "maitrise"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.tech.b.02.d",
+      "parent": "sec-chimie.tech.b.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Exprimer la valeur d’une mesure avec son incertitude absolue ou relative (ex. : 24,1 ± 0,1 cm3 ou 24,1 cm3 ± 0,4 %)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "sec5": "maitrise"
+      }
+    },
+    {
+      "id": "sec-chimie.strat",
+      "parent": null,
+      "type": "univers",
+      "libelle": "Stratégies",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a",
+      "parent": "sec-chimie.strat",
+      "type": "section",
+      "code": "A",
+      "libelle": "Stratégies d’exploration",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.01",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Aborder un problème ou un phénomène à partir de divers cadres de référence (ex. : social, environnemental, historique, économique)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.02",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Discerner les éléments pertinents à la résolution du problème",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.03",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Évoquer des problèmes similaires déjà résolus",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.04",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Prendre conscience de ses représentations préalables",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.05",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Schématiser ou illustrer le problème",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.06",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "6",
+      "libelle": "Formuler des questions",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.07",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "7",
+      "libelle": "Émettre des hypothèses (ex. : seul, en équipe, en groupe)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.08",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "8",
+      "libelle": "Explorer diverses avenues de solution",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.09",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "9",
+      "libelle": "Anticiper les résultats de sa démarche",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.10",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "10",
+      "libelle": "Imaginer des solutions à un problème à partir de ses explications",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.11",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "11",
+      "libelle": "Prendre en considération les contraintes en jeu dans la résolution d’un problème ou la réalisation d’un objet (ex. : cahier des charges, ressources disponibles, temps alloué)",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.12",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "12",
+      "libelle": "Réfléchir sur ses erreurs afin d’en identifier la source",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.13",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "13",
+      "libelle": "Faire appel à divers modes de raisonnement (ex. : induire, déduire, inférer, comparer, classifier)",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.14",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "14",
+      "libelle": "Recourir à des démarches empiriques (ex. : tâtonnement, analyse, exploration à l’aide des sens)",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.15",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "15",
+      "libelle": "Vérifier la cohérence de sa démarche et effectuer les ajustements nécessaires",
+      "ordre": 15,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.16",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "16",
+      "libelle": "Inventorier le plus grand nombre possible d’informations scientifiques, technologiques et contextuelles éventuellement utiles pour cerner un problème ou prévoir des tendances",
+      "ordre": 16,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.17",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "17",
+      "libelle": "Généraliser à partir de plusieurs cas particuliers structurellement semblables",
+      "ordre": 17,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.18",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "18",
+      "libelle": "Élaborer divers scénarios possibles",
+      "ordre": 18,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.a.19",
+      "parent": "sec-chimie.strat.a",
+      "type": "enonce",
+      "code": "19",
+      "libelle": "Envisager divers points de vue liés aux problématiques scientifiques ou technologiques",
+      "ordre": 19,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.b",
+      "parent": "sec-chimie.strat",
+      "type": "section",
+      "code": "B",
+      "libelle": "Stratégies d’instrumentation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-chimie.strat.b.01",
+      "parent": "sec-chimie.strat.b",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Recourir à différentes sources d’information (ex. : livre, journal, site Web, revue, expert)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.b.02",
+      "parent": "sec-chimie.strat.b",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Valider les sources d’information",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.b.03",
+      "parent": "sec-chimie.strat.b",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Recourir au dessin pour illustrer une solution (ex. : schéma, croquis, dessin technique)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.b.04",
+      "parent": "sec-chimie.strat.b",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Recourir à des outils de consignation (ex. : schéma, notes, graphique, protocole, journal de bord)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.b.05",
+      "parent": "sec-chimie.strat.b",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Recourir à des techniques ou des outils d’observation variés",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.b.06",
+      "parent": "sec-chimie.strat.b",
+      "type": "enonce",
+      "code": "6",
+      "libelle": "Sélectionner des techniques ou des outils d’observation",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.c",
+      "parent": "sec-chimie.strat",
+      "type": "section",
+      "code": "C",
+      "libelle": "Stratégies d’analyse",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-chimie.strat.c.01",
+      "parent": "sec-chimie.strat.c",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Déterminer les contraintes et les éléments importants pour la résolution d’un problème",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.c.02",
+      "parent": "sec-chimie.strat.c",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Diviser un problème complexe en sous-problèmes plus simples",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.c.03",
+      "parent": "sec-chimie.strat.c",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Faire appel à divers modes de raisonnement pour traiter les informations (ex. : inférer, induire, déduire, comparer, classifier, sérier)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.c.04",
+      "parent": "sec-chimie.strat.c",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Raisonner par analogie pour traiter des informations à l’aide de ses connaissances scientifiques et technologiques",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.c.05",
+      "parent": "sec-chimie.strat.c",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Sélectionner des critères qui permettent de se positionner au regard d’une problématique scientifique ou technologique",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "maitrise"
+        },
+        "ATS": {
+          "sec3": "amorce"
+        },
+        "ST-STE": {
+          "sec4": "maitrise"
+        },
+        "ST": {
+          "sec3": "amorce"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.d",
+      "parent": "sec-chimie.strat",
+      "type": "section",
+      "code": "D",
+      "libelle": "Stratégies de communication",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "sec-chimie.strat.d.01",
+      "parent": "sec-chimie.strat.d",
+      "type": "enonce",
+      "code": "1",
+      "libelle": "Recourir à des modes de communication variés pour proposer des explications ou des solutions (ex. : exposé, texte, protocole)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.d.02",
+      "parent": "sec-chimie.strat.d",
+      "type": "enonce",
+      "code": "2",
+      "libelle": "Organiser les données en vue de les présenter (ex. : tableau, diagramme, graphique)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.d.03",
+      "parent": "sec-chimie.strat.d",
+      "type": "enonce",
+      "code": "3",
+      "libelle": "Échanger des informations",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.d.04",
+      "parent": "sec-chimie.strat.d",
+      "type": "enonce",
+      "code": "4",
+      "libelle": "Confronter différentes explications ou solutions possibles à un problème pour en évaluer la pertinence (ex. : séance plénière)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "reinvestissement",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    },
+    {
+      "id": "sec-chimie.strat.d.05",
+      "parent": "sec-chimie.strat.d",
+      "type": "enonce",
+      "code": "5",
+      "libelle": "Recourir à des outils permettant de représenter des données sous forme de tableaux et de graphiques ou de tracer des diagrammes",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-chimie-secondaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "sec2": "maitrise",
+        "sec5": "reinvestissement"
+      },
+      "progressionParcours": {
+        "ATS-SE": {
+          "sec4": "reinvestissement"
+        },
+        "ATS": {
+          "sec3": "reinvestissement"
+        },
+        "ST-STE": {
+          "sec4": "reinvestissement"
+        },
+        "ST": {
+          "sec3": "reinvestissement"
+        }
+      }
+    }
+  ]
+}
