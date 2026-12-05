@@ -37,6 +37,9 @@ scripts/build_<programme>.py
 | Mathématique (prim1-prim6) | `data/primaire/mathematique/mathematique.json` | 5 champs, 3 sous-champs, 23 sections, 143 savoirs, 84 précisions, 42 blocs de vocabulaire et symboles, chacun avec sa progression année par année; 3 compétences avec pondérations; 10 critères |
 | Mathématique (sec1-sec5), séquences CST, TS, SN | `data/secondaire/mathematique/mathematique.json` | 7 domaines, 15 sous-domaines, 30 sections, 258 savoirs, 193 précisions, 33 sous-précisions; colonne 6e primaire gardée (`prim6`) pour la continuité; progression par séquence en 4e et 5e dans `progressionParcours`; 65 notes du Ministère; 30 énoncés avec formule marqués `aVerifier`; 3 compétences (30 % / 70 %), 12 critères |
 | Science et technologie (sec1-sec4) et STE (sec4) | `data/secondaire/science-technologie/science-technologie.json` | 4 univers + techniques + stratégies, 27 sections, 295 concepts, 46 sous-concepts, 645 énoncés avec progression année par année (STE dans `progressionParcours`); énoncés propres à ST marqués `stSeulement`; acquis du primaire par section; 3 compétences (pratique 40 %, théorie 60 %), 9 critères |
+| ATS (sec3-sec4) et SE (sec4), avec ST 1er cycle | `data/secondaire/science-technologie/applications-technologiques-scientifiques.json` | 951 éléments, dont 582 énoncés; ST 1re-2e dans `progression`, ATS et SE dans `progressionParcours`; énoncés propres à ATS marqués `atsSeulement`; stratégies vues au primaire (`acquisPrimaire`) |
+| Chimie (sec5, optionnel) | `data/secondaire/science-technologie/chimie.json` | 4 thèmes + techniques + stratégies, 145 énoncés; 28 concepts préalables avec leur progression en ATS, ATS-SE, ST, ST-STE; rappel du 1er cycle par thème |
+| Physique (sec5, optionnel) | `data/secondaire/science-technologie/physique.json` | 4 thèmes + techniques + stratégies, 133 énoncés; 18 concepts préalables; rappel du 1er cycle par thème |
 | Monde contemporain, 2 unités (sec5) | `data/secondaire/univers-social/monde-contemporain.json` | 3 thèmes (angle d'entrée, 2 enjeux, concepts prescrits), 17 sections, 23 sous-sections, 124 connaissances; 7 opérations intellectuelles |
 | Éducation financière (sec5) | `data/secondaire/univers-social/education-financiere.json` | 3 enjeux financiers, 10 concepts, 14 sections, 66 connaissances |
 | Histoire du Québec et du Canada (sec3-sec4) | `data/secondaire/univers-social/histoire-quebec-canada.json` | 8 périodes, 103 thèmes, 428 connaissances, 24 concepts particuliers, 5 concepts communs, 4 critères, 7 opérations intellectuelles |
@@ -53,4 +56,5 @@ Chaque modification de `extract_pda.py` est vérifiée en reconstruisant les pro
 
 ```
 python3 scripts/build_mathematique_primaire.py PFEQ-progression-apprentissages-mathematique-primaire.pdf data/primaire/mathematique/mathematique.json
+python3 scripts/build_sciences_optionnelles.py chimie PFEQ-progression-apprentissages-chimie-secondaire.pdf data/secondaire/science-technologie/chimie.json
 ```
