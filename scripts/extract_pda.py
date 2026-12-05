@@ -313,7 +313,12 @@ def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None, s
                     col = next((i for i, (a, b) in enumerate(colonnes) if a <= x <= b), None)
                     if col is not None:
                         cases.setdefault(col, []).append(t)
-                sortie.append({"page": no, "top": top, "large": large,
+                # énoncé en caractères gras (ex. « connaissances sur lesquelles mettre l'accent ») :
+                # on regarde les premières lettres après l'étiquette
+                lettres = sorted((c for c in page.chars if x_gauche <= c["x0"] < x_droite and top <= c["top"] <= bot
+                                  and c["text"].isalpha()), key=lambda c: (round(c["top"] / 3), c["x0"]))[2:24]
+                gras = bool(lettres) and sum("Bold" in c["fontname"] for c in lettres) > 0.6 * len(lettres)
+                sortie.append({"page": no, "top": top, "large": large, "gras": gras,
                                "texte": _texte(page, top, bot, x_gauche, x_droite),
                                "texteLarge": _texte(page, top, bot, x_gauche, x_fin),
                                "cases": {niveaux[c]: " ".join(v) for c, v in sorted(cases.items())},
