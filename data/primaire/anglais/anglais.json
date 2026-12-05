@@ -1,0 +1,3942 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "prim-anglais",
+    "titre": "Anglais, langue seconde",
+    "domaine": "Langues",
+    "discipline": "Anglais, langue seconde",
+    "ordre": "primaire",
+    "niveaux": [
+      "prim1",
+      "prim2",
+      "prim3",
+      "prim4",
+      "prim5",
+      "prim6"
+    ],
+    "anneePublication": 2009,
+    "sources": [
+      {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "role": "progression"
+      },
+      {
+        "fichier": "PFEQ-anglais-langue-seconde-1er-cycle-primaire.pdf",
+        "role": "programme"
+      },
+      {
+        "fichier": "PFEQ-anglais-langue-seconde-2e-3e-cycles-primaire.pdf",
+        "role": "programme"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "prim-anglais.comp1a",
+      "numero": 1,
+      "enonce": "Mobiliser sa compréhension de textes entendus (1er cycle)",
+      "criteres": [
+        "prim-anglais.crit1",
+        "prim-anglais.crit2",
+        "prim-anglais.crit3"
+      ]
+    },
+    {
+      "id": "prim-anglais.comp2a",
+      "numero": 2,
+      "enonce": "Communiquer oralement en anglais (1er cycle)",
+      "criteres": [
+        "prim-anglais.crit4",
+        "prim-anglais.crit5",
+        "prim-anglais.crit6"
+      ]
+    },
+    {
+      "id": "prim-anglais.comp1",
+      "numero": 1,
+      "enonce": "Interagir oralement en anglais (2e et 3e cycles)",
+      "criteres": [
+        "prim-anglais.crit7",
+        "prim-anglais.crit8",
+        "prim-anglais.crit9",
+        "prim-anglais.crit10"
+      ]
+    },
+    {
+      "id": "prim-anglais.comp2",
+      "numero": 2,
+      "enonce": "Réinvestir sa compréhension de textes lus et entendus (2e et 3e cycles)",
+      "criteres": [
+        "prim-anglais.crit8",
+        "prim-anglais.crit11",
+        "prim-anglais.crit12"
+      ]
+    },
+    {
+      "id": "prim-anglais.comp3",
+      "numero": 3,
+      "enonce": "Écrire des textes (2e et 3e cycles)",
+      "criteres": [
+        "prim-anglais.crit8",
+        "prim-anglais.crit13",
+        "prim-anglais.crit14",
+        "prim-anglais.crit15"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "prim-anglais.crit1",
+      "libelle": "Démonstration de sa compréhension des textes",
+      "description": "1er cycle, Mobiliser sa compréhension de textes entendus"
+    },
+    {
+      "id": "prim-anglais.crit2",
+      "libelle": "Utilisation de mots et d’expressions tirés des textes",
+      "description": "1er cycle"
+    },
+    {
+      "id": "prim-anglais.crit3",
+      "libelle": "Utilisation de stratégies d’apprentissage",
+      "description": "1er cycle"
+    },
+    {
+      "id": "prim-anglais.crit4",
+      "libelle": "Démonstration de sa compréhension de messages oraux",
+      "description": "1er cycle, Communiquer oralement en anglais"
+    },
+    {
+      "id": "prim-anglais.crit5",
+      "libelle": "Utilisation de mots, de groupes de mots et de courtes expressions",
+      "description": "1er cycle"
+    },
+    {
+      "id": "prim-anglais.crit6",
+      "libelle": "Utilisation de stratégies de dépannage et d’apprentissage",
+      "description": "1er cycle"
+    },
+    {
+      "id": "prim-anglais.crit7",
+      "libelle": "Utilisation d’un langage fonctionnel"
+    },
+    {
+      "id": "prim-anglais.crit8",
+      "libelle": "Utilisation de stratégies"
+    },
+    {
+      "id": "prim-anglais.crit9",
+      "libelle": "Participation aux échanges"
+    },
+    {
+      "id": "prim-anglais.crit10",
+      "libelle": "Prononciation"
+    },
+    {
+      "id": "prim-anglais.crit11",
+      "libelle": "Démonstration de la compréhension des éléments essentiels et du sens global"
+    },
+    {
+      "id": "prim-anglais.crit12",
+      "libelle": "Exécution de tâches"
+    },
+    {
+      "id": "prim-anglais.crit13",
+      "libelle": "Respect des consignes"
+    },
+    {
+      "id": "prim-anglais.crit14",
+      "libelle": "Respect des conventions linguistiques visées par la tâche"
+    },
+    {
+      "id": "prim-anglais.crit15",
+      "libelle": "Caractéristiques du produit final"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "categorie",
+      "etiquette": "Catégorie de savoirs essentiels",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "theme",
+      "etiquette": "Thème",
+      "evaluable": true
+    },
+    {
+      "type": "enonce",
+      "etiquette": "Énoncé",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "prim-anglais.langage",
+      "parent": null,
+      "type": "categorie",
+      "libelle": "Langage contextuel et langage fonctionnel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa",
+      "parent": "prim-anglais.langage",
+      "type": "section",
+      "code": "A",
+      "libelle": "Expressions utiles",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t01",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Routine de la classe",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 4
+      },
+      "attributs": {
+        "libellePremierCycle": "Routine de classe"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t01.e01",
+      "parent": "prim-anglais.langage.sa.t01",
+      "type": "enonce",
+      "libelle": "Employer des questions ou des énoncés courants (ex. : Finished? Red pencil? That’s correct.)",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t01.e02",
+      "parent": "prim-anglais.langage.sa.t01",
+      "type": "enonce",
+      "libelle": "Participer à la routine de la classe (ex. : Enseignant : “ What’s the date?” Élève : “ It’s April second .” E : “ What is the weather today?” É : “It’s sunny.” E : “ Open your binder. ” É : “ I forgot my binder.” )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t01.e03",
+      "parent": "prim-anglais.langage.sa.t01",
+      "type": "enonce",
+      "libelle": "Participer aux réponses en chœur (ex. : Hurry up. No problem.)",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t02",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Consignes",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      },
+      "attributs": {
+        "libellePremierCycle": "Routine de classe"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t02.e01",
+      "parent": "prim-anglais.langage.sa.t02",
+      "type": "enonce",
+      "libelle": "Donner des consignes (ex. : Roll the dice. Pick a card. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t02.e02",
+      "parent": "prim-anglais.langage.sa.t02",
+      "type": "enonce",
+      "libelle": "Réagir aux consignes (ex. : I’m ready. )",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t03",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Gagner du temps",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t03.e01",
+      "parent": "prim-anglais.langage.sa.t03",
+      "type": "enonce",
+      "libelle": "Marquer des pauses pour gagner du temps (ex. : Wait a minute. I’m not ready. Let me think. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t04",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Demandes d’aide ou de clarification",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t04.e01",
+      "parent": "prim-anglais.langage.sa.t04",
+      "type": "enonce",
+      "libelle": "Demander de l’aide (ex. : Can you help me? I have a problem. How do you say…? )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t04.e02",
+      "parent": "prim-anglais.langage.sa.t04",
+      "type": "enonce",
+      "libelle": "Solliciter des clarifications (ex. : I don’t understand. Can you repeat? What do you mean? )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t05",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Identification",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t05.e01",
+      "parent": "prim-anglais.langage.sa.t05",
+      "type": "enonce",
+      "libelle": "Identifier des personnes, des animaux, des objets, des endroits (ex. : I’m a hockey player. This is my sister. It’s a polar bear. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t05.e02",
+      "parent": "prim-anglais.langage.sa.t05",
+      "type": "enonce",
+      "libelle": "Demander d’identifier ou de s’identifier (ex. : What’s this? What’s your name? Where does he live?)",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t05.e03",
+      "parent": "prim-anglais.langage.sa.t05",
+      "type": "enonce",
+      "libelle": "Décrire des caractéristiques élémentaires de personnes, d’animaux, d’objets ou de lieux (ex. : She is tall. It is round. It’s a big house .)",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t06",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Répertoire de mots et de courtes expressions",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      },
+      "attributs": {
+        "libellePremierCycle": "Répertoire de mots et de courtes expressions"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t06.e01",
+      "parent": "prim-anglais.langage.sa.t06",
+      "type": "enonce",
+      "libelle": "Décrire des personnes ou des personnages, des objets (ex. : Big. Big monster. Blue pants. Delicious apples. )",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t06.e02",
+      "parent": "prim-anglais.langage.sa.t06",
+      "type": "enonce",
+      "libelle": "Se renseigner sur des caractéristiques élémentaires de personnes, d’animaux, d’objets ou de lieux (ex. : Does he wear glasses? Is it round? What colour is it? )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t07",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Capacité",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t07.e01",
+      "parent": "prim-anglais.langage.sa.t07",
+      "type": "enonce",
+      "libelle": "Énoncer ses propres capacités (ex. : I can play the guitar. I’m good at juggling. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t07.e02",
+      "parent": "prim-anglais.langage.sa.t07",
+      "type": "enonce",
+      "libelle": "Énoncer les capacités d’autres personnes (ex. : He can’t sing. She’s good at drawing. They can run fast. )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t07.e03",
+      "parent": "prim-anglais.langage.sa.t07",
+      "type": "enonce",
+      "libelle": "Se renseigner sur les capacités d’autres personnes (ex. : Can you stand on your head? Are you good at math? )",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t08",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Demande d’information",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t08.e01",
+      "parent": "prim-anglais.langage.sa.t08",
+      "type": "enonce",
+      "libelle": "Poser des questions appelant un élément d’information comme réponse ( W -questions) (ex. : What page is it on? When is recess? How many do you have? )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t08.e02",
+      "parent": "prim-anglais.langage.sa.t08",
+      "type": "enonce",
+      "libelle": "Poser des questions appelant un oui ou un non comme réponse (ex. : Do you have a pencil? Is this your book? Does he play hockey? )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t09",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Accord, désaccord",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t09.e01",
+      "parent": "prim-anglais.langage.sa.t09",
+      "type": "enonce",
+      "libelle": "Exprimer son accord ou son désaccord (ex. : That’s right. I agree. I don’t agree .)",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t09.e02",
+      "parent": "prim-anglais.langage.sa.t09",
+      "type": "enonce",
+      "libelle": "Demander l’accord ou le désaccord (ex. : Do you agree? Is this okay? Does she disagree? )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t10",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Opinions",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t10.e01",
+      "parent": "prim-anglais.langage.sa.t10",
+      "type": "enonce",
+      "libelle": "Donner son opinion (ex. : I think that…, I believe that… )",
+      "ordre": 1,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t10.e02",
+      "parent": "prim-anglais.langage.sa.t10",
+      "type": "enonce",
+      "libelle": "Demander l’opinion d’autres personnes (ex. : What do you think? What’s your opinion? What does he think? )",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t11",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Permissions",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t11.e01",
+      "parent": "prim-anglais.langage.sa.t11",
+      "type": "enonce",
+      "libelle": "Demander une permission (ex. : May I go to the washroom? Can I borrow a pencil? )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t12",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Offres d’aide",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t12.e01",
+      "parent": "prim-anglais.langage.sa.t12",
+      "type": "enonce",
+      "libelle": "Offrir de l’aide (ex. : Can I help you? Let me help. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t12.e02",
+      "parent": "prim-anglais.langage.sa.t12",
+      "type": "enonce",
+      "libelle": "Accepter ou refuser l’aide offerte (ex. : Sure. I’m okay. )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t13",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Besoins",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      },
+      "attributs": {
+        "libellePremierCycle": "Répertoire de mots et de courtes expressions"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t13.e01",
+      "parent": "prim-anglais.langage.sa.t13",
+      "type": "enonce",
+      "libelle": "Exprimer ses propres besoins immédiats (ex. : Problem, no pencil . Pass sharpener? Drink, please. )",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t13.e02",
+      "parent": "prim-anglais.langage.sa.t13",
+      "type": "enonce",
+      "libelle": "Exprimer ses propres besoins et désirs (ex. : I need a pencil. I want a new skateboard. )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t13.e03",
+      "parent": "prim-anglais.langage.sa.t13",
+      "type": "enonce",
+      "libelle": "Exprimer les besoins et désirs d’autres personnes (ex. : He needs a ruler. She wants a new bike. )",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t13.e04",
+      "parent": "prim-anglais.langage.sa.t13",
+      "type": "enonce",
+      "libelle": "Se renseigner sur les besoins et désirs d’autres personnes (ex. : What does he need? What do you want? )",
+      "ordre": 4,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t14",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Avertissements",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t14.e01",
+      "parent": "prim-anglais.langage.sa.t14",
+      "type": "enonce",
+      "libelle": "Avertir (ex. : Careful! Watch out! Stop! )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t15",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Sentiments, champs d’intérêt, goûts, préférences",
+      "ordre": 15,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      },
+      "attributs": {
+        "libellePremierCycle": "Répertoire de mots et de courtes expressions"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t15.e01",
+      "parent": "prim-anglais.langage.sa.t15",
+      "type": "enonce",
+      "libelle": "Exprimer ses propres sentiments, champs d’intérêt, goûts, préférences (ex. : I’m happy. I like baseball. My favourite flavour is chocolate. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t15.e02",
+      "parent": "prim-anglais.langage.sa.t15",
+      "type": "enonce",
+      "libelle": "Exprimer les sentiments, champs d’intérêt, goûts, préférences d’autres personnes (ex. : He’s excited. My sister doesn’t like rock music. They prefer pizza. )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t15.e03",
+      "parent": "prim-anglais.langage.sa.t15",
+      "type": "enonce",
+      "libelle": "Exprimer des idées (ex. : Happy, today. I like red. Sing “Reach for the Sky.” No, sing “Old MacDonald.” )",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t15.e04",
+      "parent": "prim-anglais.langage.sa.t15",
+      "type": "enonce",
+      "libelle": "Se renseigner sur les sentiments, champs d’intérêt, goûts, préférences d’autres personnes (ex. : Are you okay? Who’s your favourite singer? What do you prefer? )",
+      "ordre": 4,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t16",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Expressions de politesse et conventions sociales",
+      "ordre": 16,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      },
+      "attributs": {
+        "libellePremierCycle": "Répertoire de mots et de courtes expressions"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t16.e01",
+      "parent": "prim-anglais.langage.sa.t16",
+      "type": "enonce",
+      "libelle": "Utiliser des expressions élémentaires de politesse (ex. : How are you? You’re welcome .) Salutations (ex. : Good morning. Good afternoon. ) Prendre congé (ex. : Good bye. See you later. Have a nice weekend. ) Remercier (ex. : Thanks. Thank-you very much. ) Présenter des excuses (ex. : Sorry. I’m sorry. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "maitrise",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t16.e02",
+      "parent": "prim-anglais.langage.sa.t16",
+      "type": "enonce",
+      "libelle": "Utiliser des expressions élémentaires de politesse (ex. : Hi. Hello. Please. Thank-you. Excuse me .)",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t17",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Suggestions, invitations",
+      "ordre": 17,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t17.e01",
+      "parent": "prim-anglais.langage.sa.t17",
+      "type": "enonce",
+      "libelle": "Faire des suggestions (ex. : Let’s be partners. How about making a poster? )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t17.e02",
+      "parent": "prim-anglais.langage.sa.t17",
+      "type": "enonce",
+      "libelle": "Inviter (ex. : Do you want to play with us at recess? Would you like to work with me?)",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t18",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Expressions relançant l’interaction",
+      "ordre": 18,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t18.e01",
+      "parent": "prim-anglais.langage.sa.t18",
+      "type": "enonce",
+      "libelle": "Alimenter la conversation (ex. : It’s your turn. What about you? Is that right? )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t19",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Expressions favorisant des échanges harmonieux et le travail d’équipe",
+      "ordre": 19,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      },
+      "attributs": {
+        "libellePremierCycle": "Routine de classe"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t19.e01",
+      "parent": "prim-anglais.langage.sa.t19",
+      "type": "enonce",
+      "libelle": "Favoriser des échanges harmonieux (ex. : That’s a good idea. Let’s listen to Sophie. What a team .)",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t19.e02",
+      "parent": "prim-anglais.langage.sa.t19",
+      "type": "enonce",
+      "libelle": "Donner des encouragements (ex. : Hooray! Good job! Beautiful! )",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t20",
+      "parent": "prim-anglais.langage.sa",
+      "type": "theme",
+      "libelle": "Répertoire de mots et de courtes expressions",
+      "ordre": 20,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      },
+      "attributs": {
+        "libellePremierCycle": "Répertoire de mots et de courtes expressions"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t20.e01",
+      "parent": "prim-anglais.langage.sa.t20",
+      "type": "enonce",
+      "libelle": "Utiliser des expressions pendant le travail en équipe de deux (ex. : My turn/your turn. Good idea. Wait a minute. )",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sa.t20.e02",
+      "parent": "prim-anglais.langage.sa.t20",
+      "type": "enonce",
+      "libelle": "Contribuer à la bonne marche du travail d’équipe (ex. : Each our turn. Do you have all your things? Five minutes left. )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb",
+      "parent": "prim-anglais.langage",
+      "type": "section",
+      "code": "B",
+      "libelle": "Vocabulaire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t01",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Mots d’action souvent utilisés en classe",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      },
+      "attributs": {
+        "libellePremierCycle": "Répertoire de mots et de courtes expressions"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t01.e01",
+      "parent": "prim-anglais.langage.sb.t01",
+      "type": "enonce",
+      "libelle": "Utiliser des expressions contenant des mots d’action (ex. : Clap your hands. Turn around. Come here. )",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t01.e02",
+      "parent": "prim-anglais.langage.sb.t01",
+      "type": "enonce",
+      "libelle": "Utiliser des mots d’action (ex. : look, play, bring, draw )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t02",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Environnement immédiat",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      },
+      "attributs": {
+        "libellePremierCycle": "Répertoire de mots et de courtes expressions"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t02.e01",
+      "parent": "prim-anglais.langage.sb.t02",
+      "type": "enonce",
+      "libelle": "Utiliser du vocabulaire lié à l’école (ex. : pencils, classroom, schoolyard, teacher )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "maitrise",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t02.e02",
+      "parent": "prim-anglais.langage.sb.t02",
+      "type": "enonce",
+      "libelle": "Utiliser du vocabulaire lié aux objets (ex. : mittens, desk, flashcards )",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t02.e03",
+      "parent": "prim-anglais.langage.sb.t02",
+      "type": "enonce",
+      "libelle": "Utiliser du vocabulaire lié à d’autres environnements familiers (ex. : living room, grocery store, park )",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t02.e04",
+      "parent": "prim-anglais.langage.sb.t02",
+      "type": "enonce",
+      "libelle": "Utiliser du vocabulaire lié aux personnes (ex. : friends, mom/dad, girl/boy )",
+      "ordre": 4,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t03",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Thèmes abordés (ex. : famille, sports, loisirs, alimentation, animaux, vêtements, événements spéciaux )",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      },
+      "attributs": {
+        "libellePremierCycle": "Langage en rapport avec les chansons, les comptines et les histoires"
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t03.e01",
+      "parent": "prim-anglais.langage.sb.t03",
+      "type": "enonce",
+      "libelle": "Établir son répertoire personnel de mots et de courtes expressions en participant aux chansons et aux comptines",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t03.e02",
+      "parent": "prim-anglais.langage.sb.t03",
+      "type": "enonce",
+      "libelle": "Utiliser le vocabulaire ciblé pour effectuer les tâches",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t03.e03",
+      "parent": "prim-anglais.langage.sb.t03",
+      "type": "enonce",
+      "libelle": "Établir son répertoire personnel de mots et de courtes expressions en disant les passages répétitifs des histoires",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t04",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Pronoms personnels et formes possessives",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t04.e01",
+      "parent": "prim-anglais.langage.sb.t04",
+      "type": "enonce",
+      "libelle": "Utiliser des pronoms personnels et des formes possessives en contexte pour parler de soi (ex. : I have my book. The pencil is mine .)",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t04.e02",
+      "parent": "prim-anglais.langage.sb.t04",
+      "type": "enonce",
+      "libelle": "Utiliser des pronoms personnels et des formes possessives en contexte pour parler d’autres personnes (ex. : Your book is on the desk. It’s his pencil. )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t05",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Alphabet",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t05.e01",
+      "parent": "prim-anglais.langage.sb.t05",
+      "type": "enonce",
+      "libelle": "Utiliser l’alphabet pour épeler des mots en contexte",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t06",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Nombres",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t06.e01",
+      "parent": "prim-anglais.langage.sb.t06",
+      "type": "enonce",
+      "libelle": "Utiliser les nombres cardinaux et ordinaux vus fréquemment en classe",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t07",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Couleurs et formes géométriques",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t07.e01",
+      "parent": "prim-anglais.langage.sb.t07",
+      "type": "enonce",
+      "libelle": "Utiliser les noms de couleurs et de formes géométriques vus fréquemment en classe",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t08",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Prépositions et mots de localisation",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t08.e01",
+      "parent": "prim-anglais.langage.sb.t08",
+      "type": "enonce",
+      "libelle": "Utiliser les prépositions et les mots de localisation nécessaires à la réalisation des tâches (ex. : at, beside, right )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t09",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Expressions du temps",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t09.e01",
+      "parent": "prim-anglais.langage.sb.t09",
+      "type": "enonce",
+      "libelle": "Utiliser les expressions du temps vues fréquemment en classe (ex. : five minutes, in September, next summer )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t10",
+      "parent": "prim-anglais.langage.sb",
+      "type": "theme",
+      "libelle": "Mots d’interrogation",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t10.e01",
+      "parent": "prim-anglais.langage.sb.t10",
+      "type": "enonce",
+      "libelle": "Répondre aux mots d’interrogation utilisés en contexte (ex. : who, what, how )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.langage.sb.t10.e02",
+      "parent": "prim-anglais.langage.sb.t10",
+      "type": "enonce",
+      "libelle": "Utiliser les mots d’interrogation en contexte",
+      "ordre": 2,
+      "progression": {
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-anglais.strategies",
+      "parent": null,
+      "type": "categorie",
+      "libelle": "Stratégies",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa",
+      "parent": "prim-anglais.strategies",
+      "type": "section",
+      "code": "A",
+      "libelle": "Stratégies de dépannage",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t01",
+      "parent": "prim-anglais.strategies.sa",
+      "type": "theme",
+      "libelle": "Gagner du temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t01.e01",
+      "parent": "prim-anglais.strategies.sa.t01",
+      "type": "enonce",
+      "libelle": "Gagner du temps pour penser à une réponse",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t02",
+      "parent": "prim-anglais.strategies.sa",
+      "type": "theme",
+      "libelle": "Demande d’aide",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      },
+      "attributs": {
+        "libellePremierCycle": "Demande d’aide"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t02.e01",
+      "parent": "prim-anglais.strategies.sa.t02",
+      "type": "enonce",
+      "libelle": "Demander de l’aide",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t02.e02",
+      "parent": "prim-anglais.strategies.sa.t02",
+      "type": "enonce",
+      "libelle": "Demander de l’aide",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t03",
+      "parent": "prim-anglais.strategies.sa",
+      "type": "theme",
+      "libelle": "Demande de clarification",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 10
+      },
+      "attributs": {
+        "libellePremierCycle": "Demande de clarification"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t03.e01",
+      "parent": "prim-anglais.strategies.sa.t03",
+      "type": "enonce",
+      "libelle": "Demander à l’interlocuteur de répéter ou d’apporter une précision",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t03.e02",
+      "parent": "prim-anglais.strategies.sa.t03",
+      "type": "enonce",
+      "libelle": "Demander à l’interlocuteur de répéter",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t04",
+      "parent": "prim-anglais.strategies.sa",
+      "type": "theme",
+      "libelle": "Circonlocution",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      },
+      "attributs": {
+        "libellePremierCycle": "Gestes"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t04.e01",
+      "parent": "prim-anglais.strategies.sa.t04",
+      "type": "enonce",
+      "libelle": "Compenser le fait de ne pas connaître le mot ou l’expression juste en les substituant par des mots ou expressions connus",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sa.t04.e02",
+      "parent": "prim-anglais.strategies.sa.t04",
+      "type": "enonce",
+      "libelle": "S’exprimer par des gestes, faute de pouvoir trouver les mots appropriés",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb",
+      "parent": "prim-anglais.strategies",
+      "type": "section",
+      "code": "B",
+      "libelle": "Stratégies d’apprentissage",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t01",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Utilisation du langage non verbal",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      },
+      "attributs": {
+        "libellePremierCycle": "Utilisation du langage non verbal"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t01.e01",
+      "parent": "prim-anglais.strategies.sb.t01",
+      "type": "enonce",
+      "libelle": "Mimer une réponse pour montrer sa compréhension et faciliter l’apprentissage",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t02",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Autorégulation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      },
+      "attributs": {
+        "libellePremierCycle": "Autorégulation"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t02.e01",
+      "parent": "prim-anglais.strategies.sb.t02",
+      "type": "enonce",
+      "libelle": "Remettre en question la prononciation des mots nouveaux lus ou entendus",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t02.e02",
+      "parent": "prim-anglais.strategies.sb.t02",
+      "type": "enonce",
+      "libelle": "Choisir et utiliser les stratégies appropriées",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t02.e03",
+      "parent": "prim-anglais.strategies.sb.t02",
+      "type": "enonce",
+      "libelle": "Vérifier et adapter sa performance en cours",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t02.e04",
+      "parent": "prim-anglais.strategies.sb.t02",
+      "type": "enonce",
+      "libelle": "Vérifier et adapter sa performance en cours",
+      "ordre": 4,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t03",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Autoévaluation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      },
+      "attributs": {
+        "libellePremierCycle": "Autoévaluation"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t03.e01",
+      "parent": "prim-anglais.strategies.sb.t03",
+      "type": "enonce",
+      "libelle": "Évaluer sa réussite sur les plans de l’apprentissage et de la performance après une séquence d’apprentissage",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t03.e02",
+      "parent": "prim-anglais.strategies.sb.t03",
+      "type": "enonce",
+      "libelle": "Réfléchir à ce qui a été appris et à la façon d’apprendre",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t04",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Planification",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t04.e01",
+      "parent": "prim-anglais.strategies.sb.t04",
+      "type": "enonce",
+      "libelle": "Se demander ce qu’il faut faire, dans quel ordre, avec quelles ressources, ce qu’il y a lieu d’écouter ou de lire, de dire ou d’écrire et comment le faire",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t05",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Attention",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      },
+      "attributs": {
+        "libellePremierCycle": "Attention dirigée"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t05.e01",
+      "parent": "prim-anglais.strategies.sb.t05",
+      "type": "enonce",
+      "libelle": "Décider de prêter attention à une tâche et de ne pas se laisser distraire",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t05.e02",
+      "parent": "prim-anglais.strategies.sb.t05",
+      "type": "enonce",
+      "libelle": "Décider de se concentrer sur les bonnes choses",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t05.e03",
+      "parent": "prim-anglais.strategies.sb.t05",
+      "type": "enonce",
+      "libelle": "Rester centré sur la tâche",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t06",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Activation des connaissances antérieures",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      },
+      "attributs": {
+        "libellePremierCycle": "Activation des connaissances antérieures"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t06.e01",
+      "parent": "prim-anglais.strategies.sb.t06",
+      "type": "enonce",
+      "libelle": "Tirer parti de ses connaissances antérieures comme sources d’information",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t06.e02",
+      "parent": "prim-anglais.strategies.sb.t06",
+      "type": "enonce",
+      "libelle": "Tirer parti de ses connaissances antérieures comme sources d’information",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t07",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Anticipation",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      },
+      "attributs": {
+        "libellePremierCycle": "Anticipation"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t07.e01",
+      "parent": "prim-anglais.strategies.sb.t07",
+      "type": "enonce",
+      "libelle": "Anticiper grâce à ses connaissances antérieures, à la tâche à accomplir, au sujet et aux illustrations",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t07.e02",
+      "parent": "prim-anglais.strategies.sb.t07",
+      "type": "enonce",
+      "libelle": "Anticiper grâce à ses connaissances antérieures, au thème, à la tâche à accomplir, au titre, aux illustrations, au survol du texte",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t08",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Inférence",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      },
+      "attributs": {
+        "libellePremierCycle": "Inférence"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t08.e01",
+      "parent": "prim-anglais.strategies.sb.t08",
+      "type": "enonce",
+      "libelle": "Deviner intelligemment à partir de tous les indices disponibles comme le contexte, les mots apparentés, les mots et expressions connus, les indices visuels, les indices contextuels, l’intonation et des structures de phrases types",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t08.e02",
+      "parent": "prim-anglais.strategies.sb.t08",
+      "type": "enonce",
+      "libelle": "Deviner intelligemment à partir de tous les indices disponibles, comme le contexte, les mots apparentés, les mots et expressions connus, les indices visuels, les supports visuels, l’intonation et les passages répétitifs",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t09",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Pratique",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      },
+      "attributs": {
+        "libellePremierCycle": "Pratique"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t09.e01",
+      "parent": "prim-anglais.strategies.sb.t09",
+      "type": "enonce",
+      "libelle": "Redire, répéter, regrouper, intégrer et assimiler des mots et des expressions (ex. : participer aux chansons et aux comptines, dire les passages répétitifs des histoires )",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t09.e02",
+      "parent": "prim-anglais.strategies.sb.t09",
+      "type": "enonce",
+      "libelle": "Redire, répéter, regrouper, intégrer et assimiler le langage fonctionnel fréquemment utilisé",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t10",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Utilisation des ressources",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      },
+      "attributs": {
+        "libellePremierCycle": "Utilisation des ressources"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t10.e01",
+      "parent": "prim-anglais.strategies.sb.t10",
+      "type": "enonce",
+      "libelle": "Tirer parti des ressources humaines (ex. : enseignants et pairs )",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t10.e02",
+      "parent": "prim-anglais.strategies.sb.t10",
+      "type": "enonce",
+      "libelle": "Tirer parti des ressources humaines (ex. : enseignant et pairs )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t10.e03",
+      "parent": "prim-anglais.strategies.sb.t10",
+      "type": "enonce",
+      "libelle": "Tirer parti des ressources matérielles (ex. : banques de mots et d’expressions, outils de schématisation, affiches, aide ‑ mémoire, outils de référence rapides, ouvrages, dictionnaires thématiques et visuels, technologies de l’information )",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t10.e04",
+      "parent": "prim-anglais.strategies.sb.t10",
+      "type": "enonce",
+      "libelle": "Tirer parti des ressources matérielles prévues pour l’exécution de la tâche (ex. : affiches, cartes éclairs )",
+      "ordre": 4,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t11",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Prise de notes",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t11.e01",
+      "parent": "prim-anglais.strategies.sb.t11",
+      "type": "enonce",
+      "libelle": "Consigner l’information pertinente de façon structurée (ex. : tableau en T, diagramme de Venn, synopsis graphique d’une histoire )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t12",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Survol",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t12.e01",
+      "parent": "prim-anglais.strategies.sb.t12",
+      "type": "enonce",
+      "libelle": "Parcourir rapidement un texte pour en avoir une idée ou un aperçu",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t13",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Repérage",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t13.e01",
+      "parent": "prim-anglais.strategies.sb.t13",
+      "type": "enonce",
+      "libelle": "Chercher une information particulière dans un texte",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t14",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Coopération",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      },
+      "attributs": {
+        "libellePremierCycle": "Coopération"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t14.e01",
+      "parent": "prim-anglais.strategies.sb.t14",
+      "type": "enonce",
+      "libelle": "Travailler avec les autres, apprendre avec les autres et s’entraider dans la classe",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t14.e02",
+      "parent": "prim-anglais.strategies.sb.t14",
+      "type": "enonce",
+      "libelle": "Travailler avec les autres, apprendre avec les autres, s’aider mutuellement",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t15",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Prise de risques",
+      "ordre": 15,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 12
+      },
+      "attributs": {
+        "libellePremierCycle": "Prise de risques"
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t15.e01",
+      "parent": "prim-anglais.strategies.sb.t15",
+      "type": "enonce",
+      "libelle": "Oser employer le langage fonctionnel fréquemment utilisé en classe pour parler uniquement en anglais malgré les erreurs commises",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t15.e02",
+      "parent": "prim-anglais.strategies.sb.t15",
+      "type": "enonce",
+      "libelle": "Utiliser des mots, des groupes de mots et des expressions pour parler uniquement en anglais",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t15.e03",
+      "parent": "prim-anglais.strategies.sb.t15",
+      "type": "enonce",
+      "libelle": "Expérimenter avec le langage connu",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t15.e04",
+      "parent": "prim-anglais.strategies.sb.t15",
+      "type": "enonce",
+      "libelle": "Expérimenter avec le langage connu",
+      "ordre": 4,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t15.e05",
+      "parent": "prim-anglais.strategies.sb.t15",
+      "type": "enonce",
+      "libelle": "Tenter d’assimiler du langage nouveau",
+      "ordre": 5,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t15.e06",
+      "parent": "prim-anglais.strategies.sb.t15",
+      "type": "enonce",
+      "libelle": "Tenter d’assimiler du langage nouveau",
+      "ordre": 6,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t16",
+      "parent": "prim-anglais.strategies.sb",
+      "type": "theme",
+      "libelle": "Accepter de ne pas tout comprendre ce qui est entendu ou lu",
+      "ordre": 16,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.strategies.sb.t16.e01",
+      "parent": "prim-anglais.strategies.sb.t16",
+      "type": "enonce",
+      "libelle": "Persister malgré le fait de ne pas tout comprendre ce qui est entendu ou lu, sans pour autant s’en faire outre mesure",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-anglais.conventions",
+      "parent": null,
+      "type": "categorie",
+      "libelle": "Conventions linguistiques",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa",
+      "parent": "prim-anglais.conventions",
+      "type": "section",
+      "code": "A",
+      "libelle": "Grammaire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t01",
+      "parent": "prim-anglais.conventions.sa",
+      "type": "theme",
+      "libelle": "Ordre des mots",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t01.e01",
+      "parent": "prim-anglais.conventions.sa.t01",
+      "type": "enonce",
+      "libelle": "Utiliser ses connaissances sur l’ordre des mots dans les phrases simples pour en dégager le sens",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t01.e02",
+      "parent": "prim-anglais.conventions.sa.t01",
+      "type": "enonce",
+      "libelle": "Formuler des phrases simples (ex. : I like apples. Emily can sing and dance. Bring your book. )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t01.e03",
+      "parent": "prim-anglais.conventions.sa.t01",
+      "type": "enonce",
+      "libelle": "Mettre l’adjectif avant le nom (ex. : red car, beautiful day )",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t02",
+      "parent": "prim-anglais.conventions.sa",
+      "type": "theme",
+      "libelle": "Pluriels",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t02.e01",
+      "parent": "prim-anglais.conventions.sa.t02",
+      "type": "enonce",
+      "libelle": "Utiliser ses connaissances sur les pluriels réguliers et les pluriels irréguliers courants pour dégager le sens",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t02.e02",
+      "parent": "prim-anglais.conventions.sa.t02",
+      "type": "enonce",
+      "libelle": "Mettre un « s » à la fin des noms pluriels réguliers (ex. : kayaks, oranges, toys )",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t02.e03",
+      "parent": "prim-anglais.conventions.sa.t02",
+      "type": "enonce",
+      "libelle": "Utiliser les pluriels irréguliers fréquemment vus en classe (ex. : people, children, feet )",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "maitrise",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t03",
+      "parent": "prim-anglais.conventions.sa",
+      "type": "theme",
+      "libelle": "Articles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t03.e01",
+      "parent": "prim-anglais.conventions.sa.t03",
+      "type": "enonce",
+      "libelle": "Mettre un article avant le nom (ex. : The bag is heavy. It’s a computer. She’s an athlete. )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t04",
+      "parent": "prim-anglais.conventions.sa",
+      "type": "theme",
+      "libelle": "Temps de verbes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t04.e01",
+      "parent": "prim-anglais.conventions.sa.t04",
+      "type": "enonce",
+      "libelle": "Utiliser ses connaissances sur les temps de verbes pour dégager le sens (ex. : impératif, passé et futur )",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sa.t04.e02",
+      "parent": "prim-anglais.conventions.sa.t04",
+      "type": "enonce",
+      "libelle": "Utiliser les temps de verbes ciblés pour la tâche",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sb",
+      "parent": "prim-anglais.conventions",
+      "type": "section",
+      "code": "B",
+      "libelle": "Phonologie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sb.t01",
+      "parent": "prim-anglais.conventions.sb",
+      "type": "theme",
+      "libelle": "Intonation et prononciation du langage fonctionnel fréquemment utilisé en classe",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sb.t01.e01",
+      "parent": "prim-anglais.conventions.sb.t01",
+      "type": "enonce",
+      "libelle": "Avoir une intonation et une prononciation compréhensibles par un locuteur anglophone",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sc",
+      "parent": "prim-anglais.conventions",
+      "type": "section",
+      "code": "C",
+      "libelle": "Ponctuation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sc.e01",
+      "parent": "prim-anglais.conventions.sc",
+      "type": "enonce",
+      "libelle": "Utiliser ses connaissances sur la majuscule, le point, le point d’interrogation et la virgule entre les éléments d’une énumération pour dégager le sens des textes",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sc.e02",
+      "parent": "prim-anglais.conventions.sc",
+      "type": "enonce",
+      "libelle": "Mettre la majuscule au début de la phrase et le point ou le point d’interrogation à la fin de la phrase",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sc.e03",
+      "parent": "prim-anglais.conventions.sc",
+      "type": "enonce",
+      "libelle": "Mettre une virgule entre les éléments d’une énumération",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sd",
+      "parent": "prim-anglais.conventions",
+      "type": "section",
+      "code": "D",
+      "libelle": "Orthographe",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sd.e01",
+      "parent": "prim-anglais.conventions.sd",
+      "type": "enonce",
+      "libelle": "Respecter l’orthographe des mots trouvés dans les modèles explicites et les ressources visées par la tâche",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.conventions.sd.e02",
+      "parent": "prim-anglais.conventions.sd",
+      "type": "enonce",
+      "libelle": "Respecter l’orthographe des mots trouvés dans les modèles ouverts et les ressources visées par la tâche",
+      "ordre": 2,
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte",
+      "parent": null,
+      "type": "categorie",
+      "libelle": "Les composantes d’un texte",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t01",
+      "parent": "prim-anglais.composantes-texte",
+      "type": "theme",
+      "libelle": "Langage en rapport avec les chansons, les comptines et les histoires",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 17
+      },
+      "attributs": {
+        "libellePremierCycle": "Langage en rapport avec les chansons, les comptines et les histoires"
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t02",
+      "parent": "prim-anglais.composantes-texte",
+      "type": "theme",
+      "libelle": "Marqueurs de relation (ex. : once upon a time, next, finally )",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t02.e01",
+      "parent": "prim-anglais.composantes-texte.t02",
+      "type": "enonce",
+      "libelle": "Utiliser ses connaissances sur les marqueurs de relation pour dégager le sens",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t03",
+      "parent": "prim-anglais.composantes-texte",
+      "type": "theme",
+      "libelle": "Indices contextuels : titre, sous-titres, synopsis, phrases clés, illustrations, table des matières",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t03.e01",
+      "parent": "prim-anglais.composantes-texte.t03",
+      "type": "enonce",
+      "libelle": "Utiliser les indices contextuels pour reconnaître une variété de types de textes (ex. : article de journal, BD roman, publicité) et faire des prédictions sur le contenu",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t03.e02",
+      "parent": "prim-anglais.composantes-texte.t03",
+      "type": "enonce",
+      "libelle": "Utiliser les indices contextuels pour dégager le sens",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t04",
+      "parent": "prim-anglais.composantes-texte",
+      "type": "theme",
+      "libelle": "Sens global",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t04.e01",
+      "parent": "prim-anglais.composantes-texte.t04",
+      "type": "enonce",
+      "libelle": "Relever les idées générales énoncées de façon explicite (soit le sens littéral)",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t04.e02",
+      "parent": "prim-anglais.composantes-texte.t04",
+      "type": "enonce",
+      "libelle": "Relever les idées implicites (soit le sens sous-jacent)",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t05",
+      "parent": "prim-anglais.composantes-texte",
+      "type": "theme",
+      "libelle": "Éléments essentiels",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      },
+      "attributs": {
+        "libellePremierCycle": "Éléments clés"
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t05.e01",
+      "parent": "prim-anglais.composantes-texte.t05",
+      "type": "enonce",
+      "libelle": "Identifier et décrire brièvement des personnes, des personnages, des animaux, des objets, des endroits, le temps et le lieu du récit Citer des faits Décrire brièvement une intrigue, une trame",
+      "ordre": 1,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t05.e02",
+      "parent": "prim-anglais.composantes-texte.t05",
+      "type": "enonce",
+      "libelle": "Identifier oralement des personnages, des actions, des objets et des endroits",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t06",
+      "parent": "prim-anglais.composantes-texte",
+      "type": "theme",
+      "libelle": "Éléments essentiels",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      },
+      "attributs": {
+        "libellePremierCycle": "Événements"
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t06.e01",
+      "parent": "prim-anglais.composantes-texte.t06",
+      "type": "enonce",
+      "libelle": "Identifier oralement les principaux événements",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.composantes-texte.t06.e02",
+      "parent": "prim-anglais.composantes-texte.t06",
+      "type": "enonce",
+      "libelle": "Établir la séquence des événements",
+      "ordre": 2,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels",
+      "parent": null,
+      "type": "categorie",
+      "libelle": "Repères culturels et produits culturels",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01",
+      "parent": "prim-anglais.reperes-culturels",
+      "type": "theme",
+      "libelle": "Chansons et comptines",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      },
+      "attributs": {
+        "libellePremierCycle": "Chansons et comptines"
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e01",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Comptines",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e02",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Formulettes d’élimination",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e03",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Ritournelles pour saut à la corde",
+      "ordre": 3,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e04",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Chansons avec gestes",
+      "ordre": 4,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e05",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Rondes",
+      "ordre": 5,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e06",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Chansons pour accompagner les jeux de ballon",
+      "ordre": 6,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e07",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Chansons pour accompagner les jeux de mains",
+      "ordre": 7,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e08",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Textes, médias, jeux (ex. : films, magazines, sites Internet )",
+      "ordre": 8,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e09",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Chansons à chanter en chœur",
+      "ordre": 9,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t01.e10",
+      "parent": "prim-anglais.reperes-culturels.t01",
+      "type": "enonce",
+      "libelle": "Histoires (ex. : Mouse’s First Halloween, Red is Best, The Very Hungry Caterpillar )",
+      "ordre": 10,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02",
+      "parent": "prim-anglais.reperes-culturels",
+      "type": "theme",
+      "libelle": "Modèles audio authentiques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      },
+      "attributs": {
+        "libellePremierCycle": "Modèles audio authentiques"
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02.e01",
+      "parent": "prim-anglais.reperes-culturels.t02",
+      "type": "enonce",
+      "libelle": "Productions audio : DVD et CD",
+      "ordre": 1,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02.e02",
+      "parent": "prim-anglais.reperes-culturels.t02",
+      "type": "enonce",
+      "libelle": "Personnes-ressources (ex. : enseignant, conférenciers invités )",
+      "ordre": 2,
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce"
+      },
+      "attributs": {
+        "cycle": 1,
+        "familiarisation": true
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02.e03",
+      "parent": "prim-anglais.reperes-culturels.t02",
+      "type": "enonce",
+      "libelle": "Personnages célèbres (ex. : athlètes, astronautes, artistes )",
+      "ordre": 3,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02.e04",
+      "parent": "prim-anglais.reperes-culturels.t02",
+      "type": "enonce",
+      "libelle": "Origine des noms (ex. : noms de familles ou d’entreprises )",
+      "ordre": 4,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02.e05",
+      "parent": "prim-anglais.reperes-culturels.t02",
+      "type": "enonce",
+      "libelle": "Marques d’appropriation du territoire (ex. : bâtiments, statues, rues )",
+      "ordre": 5,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02.e06",
+      "parent": "prim-anglais.reperes-culturels.t02",
+      "type": "enonce",
+      "libelle": "Traditions liées à des fêtes ou des événements spéciaux (ex. : anniversaires, Noël, Jour de la Terre )",
+      "ordre": 6,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 20
+      }
+    },
+    {
+      "id": "prim-anglais.reperes-culturels.t02.e07",
+      "parent": "prim-anglais.reperes-culturels.t02",
+      "type": "enonce",
+      "libelle": "Expressions idiomatiques (ex. : Break a leg. That rings a bell. Cat got her tongue. )",
+      "ordre": 7,
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      },
+      "attributs": {
+        "cycle": 23
+      },
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-anglais-langue-seconde-primaire.pdf",
+        "page": 20
+      }
+    }
+  ]
+}
