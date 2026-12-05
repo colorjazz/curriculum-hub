@@ -1,0 +1,11 @@
+{
+  "name": "curriculum-hub",
+  "private": true,
+  "type": "module",
+  "description": "Programmes de formation de l'école québécoise en JSON, et leur API",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "generer": "node scripts/generer-donnees-api.mjs",
+    "test": "node scripts/generer-donnees-api.mjs && node --test tests/*.test.mjs"
+  }
+}

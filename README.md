@@ -50,6 +50,10 @@ scripts/build_<programme>.py
 | Anglais, langue seconde, programme de base (sec1-sec5) | `data/secondaire/anglais/anglais-base.json` | 5 volets (culture, répertoire linguistique, stratégies, démarches, textes), 158 éléments avec progression; définition de chaque stratégie dans `description`; listes (domaines généraux de formation, compétences transversales) en éléments; Culture et Stratégies marqués `auBulletin: false` (rétroaction seulement); 3 compétences (40 / 30 / 30 %), 10 critères |
 | Anglais, langue seconde, programme enrichi (sec1-sec5) | `data/secondaire/anglais/anglais-enrichi.json` | Même structure, avec les sections de réflexion (B.2, C.2, D.2…); 165 éléments avec progression; pondérations 40 / 30 / 30 % (sec1-sec3) et 34 / 33 / 33 % (sec4-sec5) |
 
+## API
+
+Les programmes sont servis par une API (fonction Netlify) : filtres par programme, année, statut et parcours, contenu d'une année, critères d'évaluation, contexte prêt pour un modèle de langue, liste orthographique. Voir [docs/API.md](docs/API.md).
+
 ## Reconstruire un fichier
 
 Les scripts lisent le PDF officiel (pas une copie retapée), ce qui permet de refaire la conversion si le Ministère publie une mise à jour.
