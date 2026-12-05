@@ -59,6 +59,10 @@ Le dossier `ressources/` contient des données utiles aux exercices, qui ne suiv
 |---|---|---|
 | Liste orthographique, primaire | `ressources/primaire/francais/liste-orthographique.json` | 2 642 entrées (mot, formes, classe de mot, année), tirées du document de référence de 2019. Une forme entre parenthèses dans la liste est marquée `attendue: false` (maîtrise non attendue au terme de l'année). Le programme de 2026 a redistribué certains mots entre les années : la répartition est celle du document de 2019. |
 
+## API
+
+Les programmes sont servis par une API (fonction Netlify) : filtres par programme, année, statut et parcours, contenu d'une année, critères d'évaluation, contexte prêt pour un modèle de langue, liste orthographique. Voir [docs/API.md](docs/API.md).
+
 ## Reconstruire un fichier
 
 Les scripts lisent le PDF officiel (pas une copie retapée), ce qui permet de refaire la conversion si le Ministère publie une mise à jour.

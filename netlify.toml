@@ -1,0 +1,11 @@
+# Site Netlify de l'API du curriculum.
+# Le build génère le module de données à partir de data/ et ressources/, puis Netlify emballe la fonction.
+[build]
+  command = "node scripts/generer-donnees-api.mjs"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
