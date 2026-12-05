@@ -1,0 +1,4809 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "prim-science-technologie",
+    "titre": "Science et technologie",
+    "domaine": "Mathématique, science et technologie",
+    "discipline": "Science et technologie",
+    "ordre": "primaire",
+    "niveaux": [
+      "prim1",
+      "prim2",
+      "prim3",
+      "prim4",
+      "prim5",
+      "prim6"
+    ],
+    "anneePublication": 2009,
+    "sources": [
+      {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "driveId": "17aEhviReXvL_RAvNpd-pK_NZpPY3xgi9",
+        "role": "progression"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-science-technologie-primaire.pdf",
+        "driveId": "1dkWmJlRBxl2R124PrpkoFFMkVj0K5ft7",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "prim-science-technologie.comp1",
+      "numero": 1,
+      "enonce": "Proposer des explications ou des solutions à des problèmes d’ordre scientifique ou technologique",
+      "composantes": [
+        "Les trois compétences sont évaluées ensemble : 100 % du résultat disciplinaire aux 2e et 3e cycles."
+      ],
+      "criteres": [
+        "prim-science-technologie.crit1",
+        "prim-science-technologie.crit2",
+        "prim-science-technologie.crit3",
+        "prim-science-technologie.crit4",
+        "prim-science-technologie.crit5"
+      ]
+    },
+    {
+      "id": "prim-science-technologie.comp2",
+      "numero": 2,
+      "enonce": "Mettre à profit les outils, objets et procédés de la science et de la technologie",
+      "composantes": [
+        "Les trois compétences sont évaluées ensemble : 100 % du résultat disciplinaire aux 2e et 3e cycles."
+      ],
+      "criteres": [
+        "prim-science-technologie.crit1",
+        "prim-science-technologie.crit2",
+        "prim-science-technologie.crit3",
+        "prim-science-technologie.crit4",
+        "prim-science-technologie.crit5"
+      ]
+    },
+    {
+      "id": "prim-science-technologie.comp3",
+      "numero": 3,
+      "enonce": "Communiquer à l’aide des langages utilisés en science et en technologie",
+      "composantes": [
+        "Les trois compétences sont évaluées ensemble : 100 % du résultat disciplinaire aux 2e et 3e cycles."
+      ],
+      "criteres": [
+        "prim-science-technologie.crit1",
+        "prim-science-technologie.crit2",
+        "prim-science-technologie.crit3",
+        "prim-science-technologie.crit4",
+        "prim-science-technologie.crit5"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "prim-science-technologie.crit1",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages",
+      "description": "Univers matériel, Terre et espace, univers vivant; les stratégies font l’objet d’une rétroaction seulement"
+    },
+    {
+      "id": "prim-science-technologie.crit2",
+      "libelle": "Description adéquate du problème"
+    },
+    {
+      "id": "prim-science-technologie.crit3",
+      "libelle": "Mise en œuvre d’une démarche appropriée"
+    },
+    {
+      "id": "prim-science-technologie.crit4",
+      "libelle": "Utilisation appropriée d’instruments, d’outils ou de techniques"
+    },
+    {
+      "id": "prim-science-technologie.crit5",
+      "libelle": "Utilisation appropriée des connaissances scientifiques et technologiques"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "univers",
+      "etiquette": "Univers",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "savoir",
+      "etiquette": "Savoir",
+      "evaluable": true
+    },
+    {
+      "type": "sous-section",
+      "etiquette": "Sous-section",
+      "evaluable": true
+    },
+    {
+      "type": "sous-savoir",
+      "etiquette": "Précision",
+      "evaluable": true
+    },
+    {
+      "type": "enonce",
+      "etiquette": "Énoncé",
+      "evaluable": true
+    },
+    {
+      "type": "strategies",
+      "etiquette": "Stratégies",
+      "evaluable": false
+    },
+    {
+      "type": "groupe",
+      "etiquette": "Groupe de stratégies",
+      "evaluable": false
+    },
+    {
+      "type": "strategie",
+      "etiquette": "Stratégie",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "prim-science-technologie.mat",
+      "parent": null,
+      "type": "univers",
+      "libelle": "L’univers matériel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a",
+      "parent": "prim-science-technologie.mat",
+      "type": "section",
+      "code": "A",
+      "libelle": "Matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01",
+      "parent": "prim-science-technologie.mat.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Propriétés et caractéristiques de la matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.a",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Classer des objets à l’aide de leurs propriétés (ex. : couleur, forme, taille, texture, odeur)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.b",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Classer des matériaux (ex. : tissus, éponges, papiers) selon leur degré d’absorption",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.c",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Distinguer les matériaux perméables à l’eau de ceux qui ne le sont pas",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.d",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Distinguer les substances translucides (transparentes ou colorées) des substances opaques",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.e",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Décrire la forme, la couleur et la texture d’un objet ou d’une substance",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.f",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Distinguer la masse (quantité de matière) d’un objet de son poids (force de gravité exercée sur une masse)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.g",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "Classer des solides selon leur masse volumique (volumes identiques et masses différentes ou masses identiques et volumes différents)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.h",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "h",
+      "libelle": "Associer la flottabilité d’un volume de liquide sur un volume identique d’un autre liquide à leur masse volumique (densité) respective",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.i",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Expliquer la flottabilité d’une substance sur une autre par leur masse volumique (densité) respective",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.j",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "j",
+      "libelle": "Décrire diverses autres propriétés physiques d’un objet, d’une substance ou d’un matériau (ex. : élasticité, dureté, solubilité)",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.01.k",
+      "parent": "prim-science-technologie.mat.a.01",
+      "type": "enonce",
+      "code": "k",
+      "libelle": "Reconnaître des matériaux qui composent un objet",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.02",
+      "parent": "prim-science-technologie.mat.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Mélanges",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.02.a",
+      "parent": "prim-science-technologie.mat.a.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître des mélanges dans son milieu (ex. : air, jus, vinaigrette, soupe, pain aux raisins)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.02.b",
+      "parent": "prim-science-technologie.mat.a.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Distinguer un mélange de liquides miscibles d’un mélange de liquides non miscibles (ex. : eau et lait; eau et huile)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.02.c",
+      "parent": "prim-science-technologie.mat.a.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Distinguer une substance soluble dans l’eau (ex. : sel, sucre) d’une substance non soluble dans l’eau (ex. : poivre, sable)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.03",
+      "parent": "prim-science-technologie.mat.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "État solide, liquide, gazeux; changements d’état",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.03.a",
+      "parent": "prim-science-technologie.mat.a.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Distinguer trois états de la matière (solide, liquide, gazeux)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.03.b",
+      "parent": "prim-science-technologie.mat.a.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Reconnaître l’eau sous l’état solide (glace, neige), liquide et gazeux (vapeur)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.03.c",
+      "parent": "prim-science-technologie.mat.a.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Décrire les opérations à effectuer pour transformer l’eau d’un état à un autre (chauffer ou refroidir)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.03.d",
+      "parent": "prim-science-technologie.mat.a.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Déterminer, dans son environnement, l’état de divers objets et substances (ex. : verre, air, lait, plastique)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.04",
+      "parent": "prim-science-technologie.mat.a",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Conservation de la matière",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.04.a",
+      "parent": "prim-science-technologie.mat.a.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître qu’il y a conservation de la quantité de matière lors d’une transformation (ex. : 50 mL d’eau dans une soucoupe ou un verre, craie entière ou broyée, pâte à modeler aplatie ou en boule)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.05",
+      "parent": "prim-science-technologie.mat.a",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Transformation de la matière",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.05.a",
+      "parent": "prim-science-technologie.mat.a.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Démontrer que des changements physiques (ex. : déformation, cassure, broyage, changement d’état) ne modifient pas les propriétés de la matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.05.b",
+      "parent": "prim-science-technologie.mat.a.05",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Démontrer que des changements chimiques (ex. : cuisson, combustion, oxydation, réaction acide-base) modifient les propriétés de la matière",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.05.c",
+      "parent": "prim-science-technologie.mat.a.05",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Expliquer le mode de fabrication de certains produits domestiques (ex. : savon, papier)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.06",
+      "parent": "prim-science-technologie.mat.a",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Produits domestiques courants",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.06.a",
+      "parent": "prim-science-technologie.mat.a.06",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Associer les usages de certains produits domestiques à leurs propriétés (ex. : les produits nettoyants délogent les graisses; le vinaigre et le jus de citron aident à la conservation de certains aliments)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.a.06.b",
+      "parent": "prim-science-technologie.mat.a.06",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Reconnaître des produits d’usage courant qui présentent un danger (pictogrammes de sécurité)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b",
+      "parent": "prim-science-technologie.mat",
+      "type": "section",
+      "code": "B",
+      "libelle": "Énergie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.01",
+      "parent": "prim-science-technologie.mat.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Formes d’énergie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.01.a",
+      "parent": "prim-science-technologie.mat.b.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire différentes formes d’énergie (mécanique, électrique, lumineuse, chimique, calorifique, sonore, nucléaire)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.01.b",
+      "parent": "prim-science-technologie.mat.b.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Identifier des sources d’énergie dans son environnement (ex. : eau en mouvement, réaction chimique dans une pile, rayonnement solaire)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02",
+      "parent": "prim-science-technologie.mat.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Transmission de l’énergie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02.a",
+      "parent": "prim-science-technologie.mat.b.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Distinguer les substances qui sont des conducteurs thermiques de celles qui sont des isolants thermiques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02.b",
+      "parent": "prim-science-technologie.mat.b.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Distinguer les substances qui sont des conducteurs électriques de celles qui sont des isolants électriques",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02.c",
+      "parent": "prim-science-technologie.mat.b.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Identifier les composantes d’un circuit électrique simple (fil, source, ampoule, interrupteur)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02.d",
+      "parent": "prim-science-technologie.mat.b.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire la fonction des composantes d’un circuit électrique simple (conducteur, isolant, source d’énergie, ampoule, interrupteur)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02.e",
+      "parent": "prim-science-technologie.mat.b.02",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Identifier des caractéristiques d’une onde sonore (ex. : volume, timbre, écho)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02.f",
+      "parent": "prim-science-technologie.mat.b.02",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Décrire le comportement d’un rayon lumineux (réflexion, réfraction)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.02.g",
+      "parent": "prim-science-technologie.mat.b.02",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "Expliquer le mouvement de convection dans les liquides et les gaz (ex. : eau en ébullition)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.03",
+      "parent": "prim-science-technologie.mat.b",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Transformation de l’énergie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.03.a",
+      "parent": "prim-science-technologie.mat.b.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire des situations dans lesquelles les humains consomment de l’énergie (ex. : chauffage, transport, alimentation, loisirs)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.03.b",
+      "parent": "prim-science-technologie.mat.b.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des moyens utilisés par l’homme pour limiter sa consommation d’énergie (ex. : ampoule fluorescente, appareils à minuterie) et pour la conserver (isolation)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.03.c",
+      "parent": "prim-science-technologie.mat.b.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Expliquer les propriétés isolantes de diverses substances (ex. : polystyrène, laine minérale, paille)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.03.d",
+      "parent": "prim-science-technologie.mat.b.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire des transformations de l’énergie d’une forme à une autre",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.b.03.e",
+      "parent": "prim-science-technologie.mat.b.03",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Reconnaître des transformations de l’énergie d’une forme à une autre dans différents appareils (ex. : lampe de poche, de chimique à lumineuse; bouilloire, d’électrique à calorifique)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c",
+      "parent": "prim-science-technologie.mat",
+      "type": "section",
+      "code": "C",
+      "libelle": "Forces et mouvements",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.01",
+      "parent": "prim-science-technologie.mat.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Électrostatique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.01.a",
+      "parent": "prim-science-technologie.mat.c.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire l’effet de l’attraction électrostatique (ex. : papier attiré par un objet chargé)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.02",
+      "parent": "prim-science-technologie.mat.c",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Magnétisme et électromagnétisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.02.a",
+      "parent": "prim-science-technologie.mat.c.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître les effets du magnétisme dans des aimants (attraction ou répulsion)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.02.b",
+      "parent": "prim-science-technologie.mat.c.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Identifier des situations dans lesquelles des aimants sont utilisés",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.02.c",
+      "parent": "prim-science-technologie.mat.c.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Distinguer un aimant d’un électroaimant",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.02.d",
+      "parent": "prim-science-technologie.mat.c.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Identifier des objets qui utilisent le principe de l’électromagnétisme (ex. : grue à électroaimant, porte coupe-feu)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.03",
+      "parent": "prim-science-technologie.mat.c",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Attraction gravitationnelle sur un objet",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.03.a",
+      "parent": "prim-science-technologie.mat.c.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire l’effet de l’attraction gravitationnelle sur un objet (ex. : chute libre)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.04",
+      "parent": "prim-science-technologie.mat.c",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Pression",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.04.a",
+      "parent": "prim-science-technologie.mat.c.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître diverses manifestations de la pression (ex. : ballon gonflable, pression atmosphérique, aile d’avion)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.04.b",
+      "parent": "prim-science-technologie.mat.c.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire comment la pression agit sur un corps (compression, déplacement, augmentation de la température)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.05",
+      "parent": "prim-science-technologie.mat.c",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Caractéristiques d’un mouvement",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.05.a",
+      "parent": "prim-science-technologie.mat.c.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire les caractéristiques d’un mouvement (ex. : direction, vitesse)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.06",
+      "parent": "prim-science-technologie.mat.c",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Effets d’une force sur la direction d’un objet",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.06.a",
+      "parent": "prim-science-technologie.mat.c.06",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Identifier des situations où la force de frottement (friction) est présente (pousser sur un objet, faire glisser un objet, le faire rouler)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.06.b",
+      "parent": "prim-science-technologie.mat.c.06",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Identifier des manifestations d’une force (ex. : tirer, pousser, lancer, comprimer, étirer)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.06.c",
+      "parent": "prim-science-technologie.mat.c.06",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Décrire comment une force agit sur un corps (le mettre en mouvement, modifier son mouvement, l’arrêter)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.06.d",
+      "parent": "prim-science-technologie.mat.c.06",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire l’effet d’une force sur un matériau ou une structure",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.07",
+      "parent": "prim-science-technologie.mat.c",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Effets combinés de plusieurs forces sur un objet",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.c.07.a",
+      "parent": "prim-science-technologie.mat.c.07",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Prévoir l’effet combiné de plusieurs forces sur un objet au repos ou en déplacement rectiligne (ex. : renforcement, opposition)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d",
+      "parent": "prim-science-technologie.mat",
+      "type": "section",
+      "code": "D",
+      "libelle": "Systèmes et interaction",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.01",
+      "parent": "prim-science-technologie.mat.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Objets techniques usuels",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.01.a",
+      "parent": "prim-science-technologie.mat.d.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire des pièces et des mécanismes qui composent un objet",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.01.b",
+      "parent": "prim-science-technologie.mat.d.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Identifier des besoins à l’origine d’un objet",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.02",
+      "parent": "prim-science-technologie.mat.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Machines simples",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.02.a",
+      "parent": "prim-science-technologie.mat.d.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître des machines simples (levier, plan incliné, vis, poulie, treuil, roue) utilisées dans un objet (ex. : levier dans une balançoire à bascule, plan incliné dans une rampe d’accès)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.02.b",
+      "parent": "prim-science-technologie.mat.d.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire l’utilité de certaines machines simples (variation de l’effort à fournir)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.03",
+      "parent": "prim-science-technologie.mat.d",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Autres machines",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.03.a",
+      "parent": "prim-science-technologie.mat.d.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Identifier la fonction principale de quelques machines complexes (ex. : chariot, roue hydraulique, éolienne)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.04",
+      "parent": "prim-science-technologie.mat.d",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Fonctionnement d’objets fabriqués",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.04.a",
+      "parent": "prim-science-technologie.mat.d.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Identifier des pièces mécaniques (engrenages, cames, ressorts, machines simples, bielles)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.04.b",
+      "parent": "prim-science-technologie.mat.d.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Reconnaître deux types de mouvements (rotation et translation)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.04.c",
+      "parent": "prim-science-technologie.mat.d.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Décrire une séquence simple de pièces mécaniques en mouvement",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.05",
+      "parent": "prim-science-technologie.mat.d",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Servomécanismes et robots",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.05.a",
+      "parent": "prim-science-technologie.mat.d.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître des structures robotisées utilisant un servomécanisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.06",
+      "parent": "prim-science-technologie.mat.d",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Technologies du transport (ex. : automobile, avion, bateau)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.06.a",
+      "parent": "prim-science-technologie.mat.d.06",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître l’influence et l’impact des technologies du transport sur le mode de vie et l’environnement des individus",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.07",
+      "parent": "prim-science-technologie.mat.d",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Technologies de l’électron",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.d.07.a",
+      "parent": "prim-science-technologie.mat.d.07",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître l’influence et l’impact des appareils électriques sur le mode de vie et l’environnement des individus (ex. : téléphone, radio, télévision, ordinateur)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e",
+      "parent": "prim-science-technologie.mat",
+      "type": "section",
+      "code": "E",
+      "libelle": "Techniques et instrumentation",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.01",
+      "parent": "prim-science-technologie.mat.e",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Utilisation d’instruments de mesure simples",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.01.a",
+      "parent": "prim-science-technologie.mat.e.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement des instruments de mesure simples (règles, compte-gouttes, cylindre gradué, balance, thermomètre, chronomètre)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.02",
+      "parent": "prim-science-technologie.mat.e",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Utilisation de machines simples",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.02.a",
+      "parent": "prim-science-technologie.mat.e.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement des machines simples (levier, plan incliné, vis, poulie, treuil, roue)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.03",
+      "parent": "prim-science-technologie.mat.e",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Utilisation d’outils",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.03.a",
+      "parent": "prim-science-technologie.mat.e.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement et de façon sécuritaire des outils (pince, tournevis, marteau, clé, gabarit)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04",
+      "parent": "prim-science-technologie.mat.e",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Conception et fabrication d’instruments, d’outils, de machines, de structures (ex. : ponts, tours), de dispositifs (ex. : filtration de l’eau), de modèles (ex. : planeur), de circuits électriques simples",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04.a",
+      "parent": "prim-science-technologie.mat.e.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Connaître des symboles associés aux mouvements et aux pièces électriques et mécaniques",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04.b",
+      "parent": "prim-science-technologie.mat.e.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Interpréter un schéma ou un plan comportant des symboles",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04.c",
+      "parent": "prim-science-technologie.mat.e.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Utiliser, dans un schéma ou un dessin, les symboles associés aux pièces mécaniques et aux composantes électriques",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04.d",
+      "parent": "prim-science-technologie.mat.e.04",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Tracer et découper des pièces dans divers matériaux à l’aide des outils appropriés",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04.e",
+      "parent": "prim-science-technologie.mat.e.04",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Utiliser les modes d’assemblage appropriés (ex. : vis, colle, clou, attache parisienne, écrou)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04.f",
+      "parent": "prim-science-technologie.mat.e.04",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Utiliser les outils appropriés permettant une finition soignée",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.e.04.g",
+      "parent": "prim-science-technologie.mat.e.04",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "Utiliser, lors d’une conception ou d’une fabrication, des machines simples, des mécanismes ou des composantes électriques",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.f",
+      "parent": "prim-science-technologie.mat",
+      "type": "section",
+      "code": "F",
+      "libelle": "Langage approprié",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.f.01",
+      "parent": "prim-science-technologie.mat.f",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Terminologie liée à la compréhension de l'univers matériel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.f.01.a",
+      "parent": "prim-science-technologie.mat.f.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement la terminologie associée à l’univers matériel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.f.01.b",
+      "parent": "prim-science-technologie.mat.f.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Distinguer le sens d’un terme utilisé dans un contexte scientifique ou technologique du sens qui lui est attribué dans le langage courant (ex. : source, matière, corps, énergie, machine)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.f.02",
+      "parent": "prim-science-technologie.mat.f",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Conventions et modes de représentation propres aux concepts à l’étude",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-science-technologie.mat.f.02.a",
+      "parent": "prim-science-technologie.mat.f.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Communiquer à l’aide des modes de représentation adéquats dans le respect des règles et des conventions propres à la science et à la technologie (symboles, graphiques, tableaux, dessins, croquis, normes et standardisation)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter",
+      "parent": null,
+      "type": "univers",
+      "libelle": "La Terre et l’espace",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a",
+      "parent": "prim-science-technologie.ter",
+      "type": "section",
+      "code": "A",
+      "libelle": "Matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.01",
+      "parent": "prim-science-technologie.ter.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Propriétés et caractéristiques de la matière terrestre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.01.a",
+      "parent": "prim-science-technologie.ter.a.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Comparer les propriétés de différents types de sols (ex. : composition, capacité à retenir l’eau et capacité à retenir la chaleur)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.01.b",
+      "parent": "prim-science-technologie.ter.a.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire divers impacts de la qualité de l’eau, du sol ou de l’air sur les vivants",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.01.c",
+      "parent": "prim-science-technologie.ter.a.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Distinguer un fossile (ou une trace de vivant) d’une roche",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.01.d",
+      "parent": "prim-science-technologie.ter.a.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Distinguer une roche d’un minéral",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.01.e",
+      "parent": "prim-science-technologie.ter.a.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Classer, selon leurs propriétés, des roches (présence de strates, grosseur des cristaux) et des minéraux (couleur, texture, éclat, dureté)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.02",
+      "parent": "prim-science-technologie.ter.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Organisation de la matière",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.02.a",
+      "parent": "prim-science-technologie.ter.a.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire les propriétés observables des cristaux (couleur, régularités géométriques)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.02.b",
+      "parent": "prim-science-technologie.ter.a.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire les principales structures à la surface de la Terre (ex. : continent, océan, calotte glaciaire, montagne, volcan)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.03",
+      "parent": "prim-science-technologie.ter.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Transformation de la matière",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.03.a",
+      "parent": "prim-science-technologie.ter.a.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire différents types de précipitations (pluie, neige, grêle, pluie verglaçante)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.03.b",
+      "parent": "prim-science-technologie.ter.a.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Identifier des sources naturelles d’eau douce (ruisseaux, lacs, rivières) et des sources naturelles d’eau salée (mers, océans)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.03.c",
+      "parent": "prim-science-technologie.ter.a.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Expliquer le cycle de l’eau (évaporation, condensation, précipitation, ruissellement et infiltration)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.03.d",
+      "parent": "prim-science-technologie.ter.a.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire certains phénomènes naturels (ex. : érosion, foudre, tornade, ouragan)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.a.03.e",
+      "parent": "prim-science-technologie.ter.a.03",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Décrire l’impact de certains phénomènes naturels sur l’environnement ou le bien-être des individus",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b",
+      "parent": "prim-science-technologie.ter",
+      "type": "section",
+      "code": "B",
+      "libelle": "Énergie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.01",
+      "parent": "prim-science-technologie.ter.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Sources d’énergie",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.01.a",
+      "parent": "prim-science-technologie.ter.b.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer que le Soleil est la principale source d’énergie sur Terre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.01.b",
+      "parent": "prim-science-technologie.ter.b.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Identifier des sources d’énergie naturelles (soleil, eau en mouvement, vent)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.01.c",
+      "parent": "prim-science-technologie.ter.b.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Identifier des sources d’énergie fossiles (ex. : pétrole, charbon, gaz naturel)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.02",
+      "parent": "prim-science-technologie.ter.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Transmission de l’énergie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.02.a",
+      "parent": "prim-science-technologie.ter.b.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire les modes de transmission de l’énergie thermique (rayonnement, convection, conduction)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.03",
+      "parent": "prim-science-technologie.ter.b",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Transformation de l’énergie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.03.a",
+      "parent": "prim-science-technologie.ter.b.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire ce qu’est une énergie renouvelable",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.03.b",
+      "parent": "prim-science-technologie.ter.b.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Expliquer que la lumière, l’eau en mouvement et le vent sont des sources d’énergie renouvelables",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.03.c",
+      "parent": "prim-science-technologie.ter.b.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Décrire des moyens fabriqués par l’humain pour transformer des sources d’énergie renouvelables en électricité (barrage hydroélectrique, éolienne, panneau solaire)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.03.d",
+      "parent": "prim-science-technologie.ter.b.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Expliquer ce qu’est une énergie non renouvelable",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.03.e",
+      "parent": "prim-science-technologie.ter.b.03",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Expliquer que les combustibles fossiles sont des sources d’énergie non renouvelables",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.b.03.f",
+      "parent": "prim-science-technologie.ter.b.03",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Nommer des combustibles issus du pétrole (ex. : essence, propane, butane, mazout, gaz naturel)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.c",
+      "parent": "prim-science-technologie.ter",
+      "type": "section",
+      "code": "C",
+      "libelle": "Forces et mouvements",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.c.01",
+      "parent": "prim-science-technologie.ter.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Rotation de la Terre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.c.01.a",
+      "parent": "prim-science-technologie.ter.c.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Associer le cycle du jour et de la nuit à la rotation de la Terre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.c.02",
+      "parent": "prim-science-technologie.ter.c",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Marées",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.c.02.a",
+      "parent": "prim-science-technologie.ter.c.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire le rythme des marées (hausse et baisse du niveau de la mer)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d",
+      "parent": "prim-science-technologie.ter",
+      "type": "section",
+      "code": "D",
+      "libelle": "Systèmes et interaction",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.01",
+      "parent": "prim-science-technologie.ter.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Lumière et ombre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.01.a",
+      "parent": "prim-science-technologie.ter.d.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire l’influence de la position apparente du Soleil sur la longueur des ombres",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.02",
+      "parent": "prim-science-technologie.ter.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Système Soleil-Terre-Lune",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.02.a",
+      "parent": "prim-science-technologie.ter.d.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Associer le Soleil à une étoile, la Terre à une planète et la Lune à un satellite naturel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.02.b",
+      "parent": "prim-science-technologie.ter.d.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire les mouvements de rotation et de révolution de la Terre et de la Lune",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.02.c",
+      "parent": "prim-science-technologie.ter.d.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Illustrer les phases du cycle lunaire (pleine lune, nouvelle lune, premier et dernier quartiers)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.02.d",
+      "parent": "prim-science-technologie.ter.d.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Illustrer la formation des éclipses (lunaire, solaire)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.03",
+      "parent": "prim-science-technologie.ter.d",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Système solaire",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.03.a",
+      "parent": "prim-science-technologie.ter.d.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître les principaux constituants du système solaire (Soleil, planètes, satellites naturels)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.03.b",
+      "parent": "prim-science-technologie.ter.d.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire des caractéristiques des principaux corps du système solaire (ex. : composition, taille, orbite, température)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.04",
+      "parent": "prim-science-technologie.ter.d",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Saisons",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.04.a",
+      "parent": "prim-science-technologie.ter.d.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire des changements qui surviennent dans son environnement au fil des saisons (température, luminosité, type de précipitations)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.04.b",
+      "parent": "prim-science-technologie.ter.d.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Expliquer les sensations éprouvées (chaud, froid, confortable) liées à la mesure de la température",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.04.c",
+      "parent": "prim-science-technologie.ter.d.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Associer l’alternance des saisons avec la révolution et l’inclinaison de la Terre",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.05",
+      "parent": "prim-science-technologie.ter.d",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Étoiles et galaxies",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.05.a",
+      "parent": "prim-science-technologie.ter.d.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître des étoiles et des constellations sur une carte céleste",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.05.b",
+      "parent": "prim-science-technologie.ter.d.05",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Distinguer une étoile, une constellation et une galaxie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.06",
+      "parent": "prim-science-technologie.ter.d",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Systèmes météorologiques et climats",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.06.a",
+      "parent": "prim-science-technologie.ter.d.06",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Faire un lien entre les conditions météorologiques et les types de nuages présents dans le ciel",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.06.b",
+      "parent": "prim-science-technologie.ter.d.06",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Associer la quantité moyenne de précipitations au climat d’une région (sec, humide)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.06.c",
+      "parent": "prim-science-technologie.ter.d.06",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Associer la température moyenne au climat d’une région (polaire, froid, tempéré, doux, chaud)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.07",
+      "parent": "prim-science-technologie.ter.d",
+      "type": "savoir",
+      "code": "7",
+      "libelle": "Technologies de la Terre, de l’atmosphère et de l’espace",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.d.07.a",
+      "parent": "prim-science-technologie.ter.d.07",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Reconnaître l’influence et l’impact des technologies de la Terre, de l’atmosphère et de l’espace sur le mode de vie et l’environnement des individus (ex. : appareils de prospection, instruments météorologiques, sismographe, télescope, satellite, station spatiale)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.e",
+      "parent": "prim-science-technologie.ter",
+      "type": "section",
+      "code": "E",
+      "libelle": "Techniques et instrumentation",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.e.01",
+      "parent": "prim-science-technologie.ter.e",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Utilisation d’instruments d’observation simples",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.e.01.a",
+      "parent": "prim-science-technologie.ter.e.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement des instruments d’observation simples (loupe, binoculaire, jumelles)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.e.02",
+      "parent": "prim-science-technologie.ter.e",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Utilisation d’instruments de mesure simples",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.e.02.a",
+      "parent": "prim-science-technologie.ter.e.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement des instruments de mesure simples (règles, compte-gouttes, cylindre gradué, balance, thermomètre, girouette, baromètre, anémomètre, hygromètre)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.e.03",
+      "parent": "prim-science-technologie.ter.e",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Conception et fabrication d’instruments de mesure et de prototypes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.e.03.a",
+      "parent": "prim-science-technologie.ter.e.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Concevoir et fabriquer des instruments de mesure et des prototypes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.f",
+      "parent": "prim-science-technologie.ter",
+      "type": "section",
+      "code": "F",
+      "libelle": "Langage approprié",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.f.01",
+      "parent": "prim-science-technologie.ter.f",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Terminologie liée à la compréhension de la Terre et de l’espace",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.f.01.a",
+      "parent": "prim-science-technologie.ter.f.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement la terminologie associée à l’univers de la Terre et de l’espace",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.f.01.b",
+      "parent": "prim-science-technologie.ter.f.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Distinguer le sens d’un terme utilisé dans un contexte scientifique et technologique du sens qui lui est attribué dans le langage courant (ex. : espace, révolution)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.f.02",
+      "parent": "prim-science-technologie.ter.f",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Conventions et modes de représentation propres aux concepts à l’étude",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-science-technologie.ter.f.02.a",
+      "parent": "prim-science-technologie.ter.f.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Communiquer à l’aide des modes de représentation adéquats dans le respect des règles et des conventions propres à la science et à la technologie (symboles, graphiques, tableaux, dessins, croquis)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv",
+      "parent": null,
+      "type": "univers",
+      "libelle": "L’univers vivant",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a",
+      "parent": "prim-science-technologie.viv",
+      "type": "section",
+      "code": "A",
+      "libelle": "Matière",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.01",
+      "parent": "prim-science-technologie.viv.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Caractéristiques du vivant",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.01.a",
+      "parent": "prim-science-technologie.viv.a.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer les besoins essentiels au métabolisme des êtres vivants (ex. : se nourrir, respirer)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.01.b",
+      "parent": "prim-science-technologie.viv.a.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire les activités liées au métabolisme des êtres vivants (transformation de l’énergie, croissance, entretien des systèmes, maintien de la température corporelle)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.01.c",
+      "parent": "prim-science-technologie.viv.a.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Distinguer des modes de développement de l’embryon (vivipare pour la majorité des mammifères, ovipare ou ovovivipare pour les autres)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.01.d",
+      "parent": "prim-science-technologie.viv.a.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire le mode de reproduction sexuée des animaux (rôles du mâle et de la femelle)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.01.e",
+      "parent": "prim-science-technologie.viv.a.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Décrire le mode de reproduction sexuée des végétaux (pistil, étamine, pollen, graine et fruit)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.01.f",
+      "parent": "prim-science-technologie.viv.a.01",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Décrire des modes de reproduction asexuée des végétaux (ex. : bourgeonnement, bouturage, formation de rhizomes et de tubercules)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02",
+      "parent": "prim-science-technologie.viv.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Organisation du vivant",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.a",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire les fonctions de certaines parties de son anatomie (ex. : membres, tête, cœur, estomac)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.b",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire les caractéristiques de différents règnes (micro-organismes, champignons, végétaux, animaux)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.c",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Classer des êtres vivants selon leur règne",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.d",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Répertorier les animaux selon leur classe (mammifères, reptiles, oiseaux, poissons, amphibiens)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.e",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Décrire les parties de l’anatomie d’une plante (racines, tiges, feuilles, fleurs, fruits et graines)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.f",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Associer les parties d’une plante à leur fonction générale (racines, tiges, feuilles, fleurs, fruits et graines)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.g",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "Associer des parties et des systèmes de l’anatomie des animaux à leur fonction principale",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.h",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "h",
+      "libelle": "Expliquer la fonction sensorielle de certaines parties de l’anatomie (peau, yeux, bouche, oreilles, nez)",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.02.i",
+      "parent": "prim-science-technologie.viv.a.02",
+      "type": "enonce",
+      "code": "i",
+      "libelle": "Décrire l’anatomie et la fonction des principaux organes du système reproducteur de l’homme et de la femme",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03",
+      "parent": "prim-science-technologie.viv.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Transformation du vivant",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03.a",
+      "parent": "prim-science-technologie.viv.a.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer les besoins essentiels à la croissance d’une plante (eau, air, lumière, sels minéraux)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03.b",
+      "parent": "prim-science-technologie.viv.a.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire les stades de croissance d’une plante à fleurs",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03.c",
+      "parent": "prim-science-technologie.viv.a.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Décrire les stades de croissance de différents animaux",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03.d",
+      "parent": "prim-science-technologie.viv.a.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire des changements dans l’apparence d’un animal qui subit une métamorphose (ex. : papillon, grenouille)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03.e",
+      "parent": "prim-science-technologie.viv.a.03",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Expliquer les étapes de la croissance et du développement des humains",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03.f",
+      "parent": "prim-science-technologie.viv.a.03",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Décrire des changements physiques propres à la puberté",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.a.03.g",
+      "parent": "prim-science-technologie.viv.a.03",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "Décrire les grandes étapes de l’évolution des êtres vivants",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b",
+      "parent": "prim-science-technologie.viv",
+      "type": "section",
+      "code": "B",
+      "libelle": "Énergie",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01",
+      "parent": "prim-science-technologie.viv.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Sources d’énergie des êtres vivants",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01.a",
+      "parent": "prim-science-technologie.viv.b.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Comparer l’alimentation d’animaux domestiques et d'animaux sauvages",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01.b",
+      "parent": "prim-science-technologie.viv.b.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Expliquer les besoins alimentaires communs à tous les animaux (eau, glucides, lipides, protéines, vitamines, minéraux)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01.c",
+      "parent": "prim-science-technologie.viv.b.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Associer des animaux familiers à leur régime alimentaire (carnivore, herbivore, omnivore)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01.d",
+      "parent": "prim-science-technologie.viv.b.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire la fonction de la photosynthèse",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01.e",
+      "parent": "prim-science-technologie.viv.b.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Distinguer la photosynthèse de la respiration",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01.f",
+      "parent": "prim-science-technologie.viv.b.01",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Expliquer en quoi l’eau, la lumière, les sels minéraux et le gaz carbonique sont essentiels aux végétaux",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.01.g",
+      "parent": "prim-science-technologie.viv.b.01",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "Décrire des technologies de l’agriculture et de l’alimentation (ex. : croisement et bouturage de plantes, sélection et reproduction des animaux, fabrication d’aliments, pasteurisation)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.02",
+      "parent": "prim-science-technologie.viv.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Transformation de l’énergie chez les êtres vivants",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.02.a",
+      "parent": "prim-science-technologie.viv.b.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Illustrer une chaîne alimentaire simple (3 ou 4 maillons)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.b.02.b",
+      "parent": "prim-science-technologie.viv.b.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire une pyramide alimentaire d’un milieu donné",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.c",
+      "parent": "prim-science-technologie.viv",
+      "type": "section",
+      "code": "C",
+      "libelle": "Forces et mouvements",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.c.01",
+      "parent": "prim-science-technologie.viv.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Mouvements chez les animaux",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.c.01.a",
+      "parent": "prim-science-technologie.viv.c.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire divers modes de locomotion chez les animaux (marche, reptation, vol, saut)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.c.01.b",
+      "parent": "prim-science-technologie.viv.c.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer d’autres types de mouvements chez les animaux et leur fonction (ex. : défense, parade nuptiale)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.c.02",
+      "parent": "prim-science-technologie.viv.c",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Mouvements chez les végétaux",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.c.02.a",
+      "parent": "prim-science-technologie.viv.c.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Distinguer trois mouvements chez les végétaux (géotropisme, hydrotropisme, phototropisme)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.c.02.b",
+      "parent": "prim-science-technologie.viv.c.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Expliquer en quoi les mouvements des végétaux leur permettent de répondre à leurs besoins fondamentaux",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d",
+      "parent": "prim-science-technologie.viv",
+      "type": "section",
+      "code": "D",
+      "libelle": "Systèmes et interaction",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.01",
+      "parent": "prim-science-technologie.viv.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Interaction entre les organismes vivants et leur milieu",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.01.a",
+      "parent": "prim-science-technologie.viv.d.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire des caractéristiques physiques qui témoignent de l’adaptation d’un animal à son milieu",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.01.b",
+      "parent": "prim-science-technologie.viv.d.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire des comportements d’un animal familier qui lui permettent de s’adapter à son milieu",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.01.c",
+      "parent": "prim-science-technologie.viv.d.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Identifier des habitats ainsi que les populations animales et végétales qui y sont associées",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.01.d",
+      "parent": "prim-science-technologie.viv.d.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire comment les animaux satisfont à leurs besoins fondamentaux à l’intérieur de leur habitat",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.01.e",
+      "parent": "prim-science-technologie.viv.d.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Décrire des relations entre les vivants (parasitisme, prédation)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.01.f",
+      "parent": "prim-science-technologie.viv.d.01",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Expliquer des adaptations d’animaux et de végétaux permettant d’augmenter leurs chances de survie (ex. : mimétisme, camouflage)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.02",
+      "parent": "prim-science-technologie.viv.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Utilisation du vivant pour la consommation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.02.a",
+      "parent": "prim-science-technologie.viv.d.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Donner des exemples d’utilisation du vivant (ex. : viande, légume, bois, cuir)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.03",
+      "parent": "prim-science-technologie.viv.d",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Interaction entre l’être humain et son milieu",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.03.a",
+      "parent": "prim-science-technologie.viv.d.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire des impacts des activités humaines sur son environnement (ex. : exploitation des ressources, pollution, gestion des déchets, aménagement du territoire, urbanisation, agriculture)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.04",
+      "parent": "prim-science-technologie.viv.d",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Techniques alimentaires",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.04.a",
+      "parent": "prim-science-technologie.viv.d.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire les principales étapes de production de divers aliments de base (ex. : fabrication du beurre, du pain, du yogourt)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise",
+        "prim3": "reinvestissement",
+        "prim4": "reinvestissement",
+        "prim5": "reinvestissement",
+        "prim6": "reinvestissement"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.05",
+      "parent": "prim-science-technologie.viv.d",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Technologies de l’environnement",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.d.05.a",
+      "parent": "prim-science-technologie.viv.d.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Expliquer des concepts scientifiques et technologiques associés au recyclage et au compostage (ex. : propriétés de la matière, changements d’état, changements physiques, changements chimiques, chaîne alimentaire, énergie)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.e",
+      "parent": "prim-science-technologie.viv",
+      "type": "section",
+      "code": "E",
+      "libelle": "Techniques et instrumentation",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.e.01",
+      "parent": "prim-science-technologie.viv.e",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Utilisation d’instruments d’observation simples",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.e.01.a",
+      "parent": "prim-science-technologie.viv.e.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement des instruments d’observation simples (loupe, binoculaire, jumelles)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.e.02",
+      "parent": "prim-science-technologie.viv.e",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Utilisation d’instruments de mesure simples",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.e.02.a",
+      "parent": "prim-science-technologie.viv.e.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement des instruments de mesure simples (règles, compte-gouttes, cylindre gradué, balance, thermomètre)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      },
+      "attributs": {
+        "accent": true
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.e.03",
+      "parent": "prim-science-technologie.viv.e",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Conception et fabrication d’environnements",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.e.03.a",
+      "parent": "prim-science-technologie.viv.e.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Concevoir et fabriquer des environnements (ex. : aquarium, terrarium, incubateur, serre)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.f",
+      "parent": "prim-science-technologie.viv",
+      "type": "section",
+      "code": "F",
+      "libelle": "Langage approprié",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.f.01",
+      "parent": "prim-science-technologie.viv.f",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Terminologie liée à la compréhension de l’univers vivant",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.f.01.a",
+      "parent": "prim-science-technologie.viv.f.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Utiliser adéquatement la terminologie associée à l’univers vivant",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.f.01.b",
+      "parent": "prim-science-technologie.viv.f.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Distinguer le sens d’un terme utilisé dans un contexte scientifique et technologique du sens qui lui est attribué dans le langage courant (ex. : habitat, respiration, métamorphose)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.f.02",
+      "parent": "prim-science-technologie.viv.f",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Conventions et modes de représentation propres aux concepts à l’étude",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      }
+    },
+    {
+      "id": "prim-science-technologie.viv.f.02.a",
+      "parent": "prim-science-technologie.viv.f.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Communiquer à l’aide des modes de représentation adéquats dans le respect des règles et des conventions propres à la science et à la technologie (symboles, graphiques, tableaux, dessins, croquis)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat",
+      "parent": null,
+      "type": "strategies",
+      "libelle": "Stratégies",
+      "ordre": 90,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1",
+      "parent": "prim-science-technologie.strat",
+      "type": "groupe",
+      "libelle": "Stratégies d’exploration",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.01",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Aborder un problème ou un phénomène à partir de divers cadres de référence (ex. : perspectives sociale, environnementale, historique, économique)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.02",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Discerner les éléments pertinents à la résolution du problème",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.03",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Évoquer des problèmes similaires déjà résolus",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.04",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Prendre conscience de ses représentations préalables",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.05",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Schématiser ou illustrer le problème",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.06",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Formuler des questions",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.07",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Émettre des hypothèses (ex. : seul, en équipe, en groupe)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.08",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Explorer diverses avenues de solution",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.09",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Anticiper les résultats de sa démarche",
+      "ordre": 9,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.10",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Imaginer des solutions à un problème à partir de ses explications",
+      "ordre": 10,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.11",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Prendre en considération les contraintes en jeu dans la résolution d’un problème ou la réalisation d’un objet (ex. : cahier des charges, ressources disponibles, temps alloué)",
+      "ordre": 11,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.12",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Réfléchir sur ses erreurs afin d’en identifier la source",
+      "ordre": 12,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.13",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Faire appel à divers modes de raisonnement (ex. : induire, déduire, inférer, comparer, classifier)",
+      "ordre": 13,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g1.14",
+      "parent": "prim-science-technologie.strat.g1",
+      "type": "strategie",
+      "libelle": "Recourir à des démarches empiriques (ex. : tâtonnement, analyse, exploration à l’aide des sens)",
+      "ordre": 14,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g2",
+      "parent": "prim-science-technologie.strat",
+      "type": "groupe",
+      "libelle": "Stratégies d’instrumentation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g2.01",
+      "parent": "prim-science-technologie.strat.g2",
+      "type": "strategie",
+      "libelle": "Recourir à différentes sources d’information (ex. : livre, journal, site Web, revue, expert)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g2.02",
+      "parent": "prim-science-technologie.strat.g2",
+      "type": "strategie",
+      "libelle": "Valider les sources d’information",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g2.03",
+      "parent": "prim-science-technologie.strat.g2",
+      "type": "strategie",
+      "libelle": "Recourir à des techniques et à des outils d’observation variés",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g2.04",
+      "parent": "prim-science-technologie.strat.g2",
+      "type": "strategie",
+      "libelle": "Recourir au design technique pour illustrer une solution (ex. : schéma, croquis, dessin technique)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g2.05",
+      "parent": "prim-science-technologie.strat.g2",
+      "type": "strategie",
+      "libelle": "Recourir à des outils de consignation (ex. : schéma, graphique, protocole, tenue d’un carnet ou d’un journal de bord)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g3",
+      "parent": "prim-science-technologie.strat",
+      "type": "groupe",
+      "libelle": "Stratégies de communication",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g3.01",
+      "parent": "prim-science-technologie.strat.g3",
+      "type": "strategie",
+      "libelle": "Recourir à des modes de communication variés pour proposer des explications ou des solutions (ex. : exposé, texte, protocole)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g3.02",
+      "parent": "prim-science-technologie.strat.g3",
+      "type": "strategie",
+      "libelle": "Recourir à des outils permettant de représenter des données sous forme de tableaux et de graphiques ou de tracer un diagramme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g3.03",
+      "parent": "prim-science-technologie.strat.g3",
+      "type": "strategie",
+      "libelle": "Organiser les données en vue de les présenter (ex. : tableau, diagramme, graphique)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g3.04",
+      "parent": "prim-science-technologie.strat.g3",
+      "type": "strategie",
+      "libelle": "Échanger des informations",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-science-technologie.strat.g3.05",
+      "parent": "prim-science-technologie.strat.g3",
+      "type": "strategie",
+      "libelle": "Confronter différentes explications ou solutions possibles à un problème pour en évaluer la pertinence (ex. : plénière)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-science-technologie-primaire.pdf",
+        "page": 14
+      }
+    }
+  ]
+}

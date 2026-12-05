@@ -1,0 +1,5915 @@
+{
+  "schemaVersion": "1.0",
+  "programme": {
+    "id": "prim-univers-social",
+    "titre": "Géographie, histoire et éducation à la citoyenneté",
+    "domaine": "Univers social",
+    "discipline": "Géographie, histoire et éducation à la citoyenneté",
+    "ordre": "primaire",
+    "niveaux": [
+      "prim1",
+      "prim2",
+      "prim3",
+      "prim4",
+      "prim5",
+      "prim6"
+    ],
+    "anneePublication": 2009,
+    "sources": [
+      {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "driveId": "1jJUM0Hhj6w75I-7t2HggixCGUJqSYM6p",
+        "role": "progression"
+      },
+      {
+        "fichier": "PFEQ-cadre-evaluation-univers-social-primaire.pdf",
+        "driveId": "1SidbNxTFqOMdfAvW_kAq0EciJjyIFgM4",
+        "role": "cadre-evaluation"
+      }
+    ]
+  },
+  "competences": [
+    {
+      "id": "prim-univers-social.comp1",
+      "numero": 1,
+      "enonce": "Lire l’organisation d’une société sur son territoire",
+      "composantes": [
+        "Les trois compétences sont évaluées ensemble : 100 % du résultat disciplinaire aux 2e et 3e cycles."
+      ],
+      "criteres": [
+        "prim-univers-social.crit1",
+        "prim-univers-social.crit2"
+      ]
+    },
+    {
+      "id": "prim-univers-social.comp2",
+      "numero": 2,
+      "enonce": "Interpréter le changement dans une société et sur son territoire",
+      "composantes": [
+        "Les trois compétences sont évaluées ensemble : 100 % du résultat disciplinaire aux 2e et 3e cycles."
+      ],
+      "criteres": [
+        "prim-univers-social.crit1",
+        "prim-univers-social.crit2"
+      ]
+    },
+    {
+      "id": "prim-univers-social.comp3",
+      "numero": 3,
+      "enonce": "S’ouvrir à la diversité des sociétés et de leur territoire",
+      "composantes": [
+        "Les trois compétences sont évaluées ensemble : 100 % du résultat disciplinaire aux 2e et 3e cycles."
+      ],
+      "criteres": [
+        "prim-univers-social.crit1",
+        "prim-univers-social.crit2"
+      ]
+    }
+  ],
+  "criteresEvaluation": [
+    {
+      "id": "prim-univers-social.crit1",
+      "libelle": "Maîtrise des connaissances ciblées par la progression des apprentissages",
+      "description": "La démarche de recherche et les techniques font l’objet d’une rétroaction seulement"
+    },
+    {
+      "id": "prim-univers-social.crit2",
+      "libelle": "Utilisation appropriée de connaissances"
+    }
+  ],
+  "typesNoeuds": [
+    {
+      "type": "volet",
+      "etiquette": "Volet",
+      "evaluable": true
+    },
+    {
+      "type": "section",
+      "etiquette": "Section",
+      "evaluable": true
+    },
+    {
+      "type": "savoir",
+      "etiquette": "Savoir",
+      "evaluable": true
+    },
+    {
+      "type": "sous-section",
+      "etiquette": "Sous-section",
+      "evaluable": true
+    },
+    {
+      "type": "sous-savoir",
+      "etiquette": "Précision",
+      "evaluable": true
+    },
+    {
+      "type": "enonce",
+      "etiquette": "Énoncé",
+      "evaluable": true
+    }
+  ],
+  "noeuds": [
+    {
+      "id": "prim-univers-social.org",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Connaissances liées à l’organisation d’une société sur son territoire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a",
+      "parent": "prim-univers-social.org",
+      "type": "section",
+      "code": "A",
+      "libelle": "Aujourd’hui — Première représentation d’une société (1er cycle)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.01",
+      "parent": "prim-univers-social.org.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Localisation dans l’espace et dans le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.01.a",
+      "parent": "prim-univers-social.org.a.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Se repérer sur le terrain, un plan simple, une illustration ou une maquette (ex. : ma bicyclette est en avant du garage, ma balançoire est à gauche de l’arbre, le bureau de poste est au nord du terrain de jeux)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.01.b",
+      "parent": "prim-univers-social.org.a.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "S’orienter dans l’espace en utilisant les points cardinaux (ex. : ma maison est au sud du lac, ma balançoire est à l’ouest de l’arbre)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.01.c",
+      "parent": "prim-univers-social.org.a.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Se repérer dans le temps : calendrier, jour, mois, année",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.01.d",
+      "parent": "prim-univers-social.org.a.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Situer des faits de sa vie et de celle de ses proches sur une ligne du temps graduée (ex. : ma naissance, mon entrée à l’école, un voyage, la naissance de mes parents, le décès d'une personne de mon entourage)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.01.e",
+      "parent": "prim-univers-social.org.a.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Indiquer des traits physiques caractéristiques de différents âges de la vie (ex. : un bébé n’a pas de dents, les grands-parents peuvent avoir les cheveux blancs)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.01.f",
+      "parent": "prim-univers-social.org.a.01",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Indiquer des activités à différents âges de la vie (ex. : un enfant va à l’école, un adulte peut conduire une automobile)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02",
+      "parent": "prim-univers-social.org.a",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Éléments humains",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.01",
+      "parent": "prim-univers-social.org.a.02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Réalité démographique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.01.a",
+      "parent": "prim-univers-social.org.a.02.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer ses groupes d’appartenance (ex. : famille, amis, équipe sportive, classe)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.01.b",
+      "parent": "prim-univers-social.org.a.02.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire la composition de ses groupes d’appartenance (ex. : mon équipe de soccer comprend des garçons et des filles ainsi qu’un adulte, l’entraîneur; ma classe comprend des garçons et des filles ainsi qu’un adulte, l’enseignante ou l'enseignant)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.01.c",
+      "parent": "prim-univers-social.org.a.02.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer le nombre de membres dans ses groupes d’appartenance (ex. : mon équipe de soccer comprend dix joueurs; ma classe comprend 24 élèves)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.02",
+      "parent": "prim-univers-social.org.a.02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Réalité culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.02.a",
+      "parent": "prim-univers-social.org.a.02.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer la ou des langues parlées dans son milieu (ex. : français, anglais, italien)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.02.b",
+      "parent": "prim-univers-social.org.a.02.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer la ou des religions pratiquées dans son milieu (ex. : catholicisme, protestantisme)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.02.c",
+      "parent": "prim-univers-social.org.a.02.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des expressions de l’art (ex. : peinture, sculpture)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.02.d",
+      "parent": "prim-univers-social.org.a.02.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Nommer des objets utilisés couramment (ex. : jouets, disques, fer à repasser, ordinateur, bicyclette, automobile)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.03",
+      "parent": "prim-univers-social.org.a.02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réalité économique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.03.a",
+      "parent": "prim-univers-social.org.a.02.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des éléments du paysage relatifs aux activités économiques (ex. : ferme, usine, banque, port)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.03.b",
+      "parent": "prim-univers-social.org.a.02.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des besoins satisfaits par des activités économiques (ex. : se nourrir, se divertir)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 4
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.03.c",
+      "parent": "prim-univers-social.org.a.02.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des moyens de transport et des voies de communication (ex. : automobile, train, avion; autoroute, route, voies ferrées)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.04",
+      "parent": "prim-univers-social.org.a.02",
+      "type": "sous-section",
+      "code": "2.4",
+      "libelle": "Réalité politique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.04.a",
+      "parent": "prim-univers-social.org.a.02.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des institutions (ex. : hôtel de ville, conseil municipal)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.02.04.b",
+      "parent": "prim-univers-social.org.a.02.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des règles de fonctionnement pour ses groupes d’appartenance (ex. : en classe, on doit lever la main pour parler)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.03",
+      "parent": "prim-univers-social.org.a",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Éléments naturels",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.03.a",
+      "parent": "prim-univers-social.org.a.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des formes de relief (ex. : plaine, vallée, plateau, colline, chaîne de montagnes)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.03.b",
+      "parent": "prim-univers-social.org.a.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des éléments liés au climat (ex. : précipitations et température)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.03.c",
+      "parent": "prim-univers-social.org.a.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des éléments de l’hydrographie (ex. : fleuve, lac, rivière)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.03.d",
+      "parent": "prim-univers-social.org.a.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Nommer des ressources naturelles (ex. : forêt, eau, sols fertiles, minerai)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.04",
+      "parent": "prim-univers-social.org.a",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Personnes, groupes et événements",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.04.a",
+      "parent": "prim-univers-social.org.a.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des personnes de son milieu (ex. : père, ami, enseignante, entraîneur)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.04.b",
+      "parent": "prim-univers-social.org.a.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire le rôle de différents membres de ses groupes d’appartenance (ex. : l’enseignante me transmet des connaissances, le capitaine de mon équipe sportive nous encourage)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.a.04.c",
+      "parent": "prim-univers-social.org.a.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des faits de sa vie et de celle de ses proches (ex. : naissance, entrée à l’école, déménagement, naissance des parents, décès d'une personne de son entourage)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b",
+      "parent": "prim-univers-social.org",
+      "type": "section",
+      "code": "B",
+      "libelle": "La société iroquoienne vers 1500",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.01",
+      "parent": "prim-univers-social.org.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Localisation de la société dans l’espace et dans le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.01.a",
+      "parent": "prim-univers-social.org.b.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Situer, sur une carte, le territoire occupé par la société iroquoienne : Basses-terres du Saint-Laurent et région des Grands Lacs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.01.b",
+      "parent": "prim-univers-social.org.b.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Situer, sur une ligne du temps graduée, des faits et des personnages liés à l’histoire de cette société (ex. : découverte de l’Amérique par Colomb, voyages de Cabot, voyages de Cartier, Donnacona)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02",
+      "parent": "prim-univers-social.org.b",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Éléments de la société qui ont une incidence sur l’aménagement du territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.01",
+      "parent": "prim-univers-social.org.b.02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Réalité démographique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.01.a",
+      "parent": "prim-univers-social.org.b.02.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la répartition de la population : en bordure du Saint-Laurent et des Grands Lacs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.01.b",
+      "parent": "prim-univers-social.org.b.02.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer le mode de vie : sédentaire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.01.c",
+      "parent": "prim-univers-social.org.b.02.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Donner le nombre approximatif d’habitants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.02",
+      "parent": "prim-univers-social.org.b.02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Réalité culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.02.a",
+      "parent": "prim-univers-social.org.b.02.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer un élément de la spiritualité : animisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.02.b",
+      "parent": "prim-univers-social.org.b.02.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des expressions de l’art (ex. : poterie, vannerie)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.02.c",
+      "parent": "prim-univers-social.org.b.02.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Décrire des éléments liés à la vie quotidienne : alimentation, habillement, divertissement et coutumes",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.03",
+      "parent": "prim-univers-social.org.b.02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réalité économique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.03.a",
+      "parent": "prim-univers-social.org.b.02.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des activités économiques : agriculture, chasse, pêche, cueillette et troc",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.03.b",
+      "parent": "prim-univers-social.org.b.02.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des moyens de transport : canot et raquette",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.03.c",
+      "parent": "prim-univers-social.org.b.02.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des voies de communication : cours d’eau et sentiers forestiers",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 5
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.04",
+      "parent": "prim-univers-social.org.b.02",
+      "type": "sous-section",
+      "code": "2.4",
+      "libelle": "Réalité politique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.04.a",
+      "parent": "prim-univers-social.org.b.02.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer le mode de sélection des dirigeants : les aînées désignent les chefs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.02.04.b",
+      "parent": "prim-univers-social.org.b.02.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer le mode de prise de décisions : en conseil",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.03",
+      "parent": "prim-univers-social.org.b",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Atouts et contraintes du territoire occupé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.03.a",
+      "parent": "prim-univers-social.org.b.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des atouts liés au relief (ex. : la plaine permet l’agriculture)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.03.b",
+      "parent": "prim-univers-social.org.b.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des atouts et des contraintes liés au climat (ex. : la température et la pluie en été permettent l’activité agricole; la température et la neige en hiver restreignent les activités et les déplacements)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.03.c",
+      "parent": "prim-univers-social.org.b.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des atouts et des contraintes liés à l’hydrographie (ex. : le fleuve, les rivières et les lacs facilitent l’accès au territoire; les rapides limitent les déplacements)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.03.d",
+      "parent": "prim-univers-social.org.b.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Expliquer comment des ressources du territoire constituent des atouts (ex. : la forêt fournit les matériaux pour construire les maisons longues et les canots; la faune contribue à l’alimentation)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.04",
+      "parent": "prim-univers-social.org.b",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Influence d’un groupe sur l’organisation sociale et territoriale",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.04.a",
+      "parent": "prim-univers-social.org.b.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer un groupe qui joue un rôle dans le choix des dirigeants : les femmes aînées",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.05",
+      "parent": "prim-univers-social.org.b",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Éléments de continuité de la société iroquoienne avec le présent",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.b.05.a",
+      "parent": "prim-univers-social.org.b.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des traces laissées par la société iroquoienne : toponymes, artéfacts et sites",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c",
+      "parent": "prim-univers-social.org",
+      "type": "section",
+      "code": "C",
+      "libelle": "La société française en Nouvelle-France vers 1645",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.01",
+      "parent": "prim-univers-social.org.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Localisation de la société dans l’espace et dans le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.01.a",
+      "parent": "prim-univers-social.org.c.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Situer, sur une carte, le territoire possédé par la France en Amérique du Nord : vallée du Saint-Laurent et région des Grands Lacs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.01.b",
+      "parent": "prim-univers-social.org.c.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Situer, sur une carte, le territoire occupé par la société française en Nouvelle-France : vallée du Saint-Laurent",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.01.c",
+      "parent": "prim-univers-social.org.c.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Situer, sur une ligne du temps graduée, des faits et des personnages liés à l’histoire de cette société (ex. : fondation de Québec, de Trois-Rivières et de Montréal, explorations et explorateurs, Champlain, Laviolette, Maisonneuve)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02",
+      "parent": "prim-univers-social.org.c",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Éléments de la société qui ont une incidence sur l’aménagement du territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.01",
+      "parent": "prim-univers-social.org.c.02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Réalité démographique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.01.a",
+      "parent": "prim-univers-social.org.c.02.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la répartition de la population : concentrée dans la vallée du Saint-Laurent",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.01.b",
+      "parent": "prim-univers-social.org.c.02.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire la composition de la population : Autochtones et Français",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.01.c",
+      "parent": "prim-univers-social.org.c.02.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Donner le nombre approximatif d’habitants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.02",
+      "parent": "prim-univers-social.org.c.02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Réalité culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.02.a",
+      "parent": "prim-univers-social.org.c.02.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des langues parlées : langues amérindiennes et langue française",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.02.b",
+      "parent": "prim-univers-social.org.c.02.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des religions pratiquées : spiritualités amérindiennes et catholicisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.02.c",
+      "parent": "prim-univers-social.org.c.02.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des expressions de l’art (ex. : peinture, architecture, broderie)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.02.d",
+      "parent": "prim-univers-social.org.c.02.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire des éléments liés à la vie quotidienne : alimentation, habillement, divertissement et coutumes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.03",
+      "parent": "prim-univers-social.org.c.02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réalité économique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.03.a",
+      "parent": "prim-univers-social.org.c.02.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des activités économiques : commerce des fourrures, agriculture, chasse et pêche",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.03.b",
+      "parent": "prim-univers-social.org.c.02.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des moyens de transport : canot, bateau et charrette",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 6
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.03.c",
+      "parent": "prim-univers-social.org.c.02.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des voies de communication : cours d’eau, sentiers forestiers et chemins",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.04",
+      "parent": "prim-univers-social.org.c.02",
+      "type": "sous-section",
+      "code": "2.4",
+      "libelle": "Réalité politique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.04.a",
+      "parent": "prim-univers-social.org.c.02.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer le mode de prise de décisions : de manière autoritaire par le roi",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.04.b",
+      "parent": "prim-univers-social.org.c.02.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer le mode de sélection des dirigeants : désignation du gouverneur et d’une compagnie par le roi",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.04.c",
+      "parent": "prim-univers-social.org.c.02.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer une institution : la Compagnie des Cent-Associés",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.02.04.d",
+      "parent": "prim-univers-social.org.c.02.04",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Indiquer une obligation et un privilège de la compagnie : la compagnie a l’obligation de peupler la colonie; la compagnie obtient le monopole du commerce des fourrures",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.03",
+      "parent": "prim-univers-social.org.c",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Atouts et contraintes du territoire occupé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.03.a",
+      "parent": "prim-univers-social.org.c.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des atouts liés au relief (ex. : la plaine permet l’agriculture)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.03.b",
+      "parent": "prim-univers-social.org.c.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des atouts et des contraintes liés au climat (ex. : la température et la pluie en été permettent l’activité agricole; la température et la neige en hiver restreignent les activités et les déplacements)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.03.c",
+      "parent": "prim-univers-social.org.c.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des atouts et des contraintes liés à l’hydrographie (ex. : les confluents favorisent l’établissement de postes de traite; les rapides limitent les déplacements)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.03.d",
+      "parent": "prim-univers-social.org.c.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Expliquer comment des ressources du territoire constituent des atouts (ex. : l’abondance de castors permet le développement du commerce des fourrures)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.04",
+      "parent": "prim-univers-social.org.c",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Influence de personnages et incidence d’événements sur l’organisation sociale et territoriale",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.04.a",
+      "parent": "prim-univers-social.org.c.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des personnages importants : Champlain, Laviolette et Maisonneuve",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.04.b",
+      "parent": "prim-univers-social.org.c.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des groupes qui jouent un rôle : Autochtones, religieux, coureurs des bois et compagnies",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.04.c",
+      "parent": "prim-univers-social.org.c.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants : fondation des premiers établissements, guerres iroquoises, explorations et établissement de postes de traite",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.05",
+      "parent": "prim-univers-social.org.c",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Éléments de continuité de la société française en Nouvelle-France avec le présent",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.c.05.a",
+      "parent": "prim-univers-social.org.c.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des traces laissées par cette société (ex. : langue, religion, coutumes et traditions, toponymes)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d",
+      "parent": "prim-univers-social.org",
+      "type": "section",
+      "code": "D",
+      "libelle": "La société canadienne en Nouvelle-France vers 1745",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.01",
+      "parent": "prim-univers-social.org.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Localisation dans l’espace et dans le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.01.a",
+      "parent": "prim-univers-social.org.d.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Situer, sur une carte, le territoire possédé par la France en Amérique du Nord : Basses-terres du Saint-Laurent et région des Grands Lacs, vallées de l’Ohio et du Mississippi jusqu’à la Louisiane",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.01.b",
+      "parent": "prim-univers-social.org.d.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Situer, sur une carte, le territoire occupé par la société canadienne en Nouvelle-France : vallée du Saint-Laurent",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.01.c",
+      "parent": "prim-univers-social.org.d.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Situer, sur une ligne du temps graduée, des faits et des personnages liés à l’histoire de cette société (ex. : Grande Paix de Montréal, intendance de Gilles Hocquart)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02",
+      "parent": "prim-univers-social.org.d",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Éléments de la société qui ont une incidence sur l’aménagement du territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.01",
+      "parent": "prim-univers-social.org.d.02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Réalité démographique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.01.a",
+      "parent": "prim-univers-social.org.d.02.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la répartition de la population : concentrée dans la vallée du Saint-Laurent, principalement à Québec, Trois-Rivières et Montréal",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.01.b",
+      "parent": "prim-univers-social.org.d.02.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire la composition de la population : Autochtones, Français et Canadiens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.01.c",
+      "parent": "prim-univers-social.org.d.02.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Donner le nombre approximatif d’habitants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.02",
+      "parent": "prim-univers-social.org.d.02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Réalité culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.02.a",
+      "parent": "prim-univers-social.org.d.02.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des langues parlées : langues amérindiennes et langue française",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.02.b",
+      "parent": "prim-univers-social.org.d.02.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer les religions pratiquées : spiritualités amérindiennes et catholicisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.02.c",
+      "parent": "prim-univers-social.org.d.02.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des expressions de l’art (ex. : sculpture, peinture, orfèvrerie, musique)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 7
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.02.d",
+      "parent": "prim-univers-social.org.d.02.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire des éléments liés à la vie quotidienne : alimentation, habillement, divertissement et coutumes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.03",
+      "parent": "prim-univers-social.org.d.02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réalité économique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.03.a",
+      "parent": "prim-univers-social.org.d.02.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des activités économiques (ex. : agriculture, élevage, industries artisanales, commerce, notamment celui des fourrures)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.03.b",
+      "parent": "prim-univers-social.org.d.02.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des moyens de transport (ex. : canot, bateau, charrette)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.03.c",
+      "parent": "prim-univers-social.org.d.02.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des voies de communication : cours d’eau, sentiers forestiers et chemin du Roy",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.04",
+      "parent": "prim-univers-social.org.d.02",
+      "type": "sous-section",
+      "code": "2.4",
+      "libelle": "Réalité politique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.04.a",
+      "parent": "prim-univers-social.org.d.02.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer le mode de prise de décisions : de manière autoritaire par le roi de France ou son représentant dans la colonie (gouverneur)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.04.b",
+      "parent": "prim-univers-social.org.d.02.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer le mode de sélection des dirigeants : désignation par le roi de France",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.04.c",
+      "parent": "prim-univers-social.org.d.02.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer les rôles des dirigeants présents dans la colonie : gouverneur (ex. : armée, relations avec les Amérindiens) et intendant (ex. : finances, justice)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.02.04.d",
+      "parent": "prim-univers-social.org.d.02.04",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Nommer une institution : le Conseil souverain",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.03",
+      "parent": "prim-univers-social.org.d",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Atouts et contraintes du territoire occupé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.03.a",
+      "parent": "prim-univers-social.org.d.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des atouts liés au relief (ex. : les Appalaches constituent un rempart naturel contre la menace anglaise; la vallée du Saint-Laurent facilite l’occupation du territoire)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.03.b",
+      "parent": "prim-univers-social.org.d.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des atouts et des contraintes liés au climat (ex. : la température et la pluie en été permettent l’activité agricole; la température et la neige en hiver restreignent les activités et les déplacements)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.03.c",
+      "parent": "prim-univers-social.org.d.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des atouts et des contraintes liés à l’hydrographie (ex. : le fleuve, les rivières et les lacs facilitent l’accès au territoire; les rapides limitent les déplacements)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.03.d",
+      "parent": "prim-univers-social.org.d.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Expliquer comment les ressources du territoire constituent des atouts (ex. : la forêt fournit le bois de chêne pour la construction navale; la présence du minerai de fer permet l’exploitation des Forges du Saint-Maurice)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.04",
+      "parent": "prim-univers-social.org.d",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Influence de personnages et incidence d’événements sur l’organisation sociale et territoriale",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.04.a",
+      "parent": "prim-univers-social.org.d.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des personnages importants : Talon, Frontenac et Mgr de Laval",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.04.b",
+      "parent": "prim-univers-social.org.d.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des groupes qui jouent un rôle (ex. : colons, Filles du Roy, coureurs des bois, militaires)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.04.c",
+      "parent": "prim-univers-social.org.d.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants : établissement d’industries artisanales, instauration du Régime seigneurial et mise en place du commerce triangulaire",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.05",
+      "parent": "prim-univers-social.org.d",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Éléments de continuité de la société canadienne en Nouvelle-France avec le présent",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.d.05.a",
+      "parent": "prim-univers-social.org.d.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des traces laissées par cette société (ex. : terres divisées en bandes rectangulaires le long des cours d’eau)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e",
+      "parent": "prim-univers-social.org",
+      "type": "section",
+      "code": "E",
+      "libelle": "La société canadienne vers 1820",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.01",
+      "parent": "prim-univers-social.org.e",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Localisation de la société dans l’espace et dans le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.01.a",
+      "parent": "prim-univers-social.org.e.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Situer, sur des cartes à différentes échelles, le territoire occupé par la société canadienne : Basses-terres du Saint-Laurent et région des Grands Lacs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.01.b",
+      "parent": "prim-univers-social.org.e.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Situer, sur des lignes du temps graduées à différentes échelles, des faits et des personnages liés à l’histoire de cette société (ex. : premiers gouverneurs – Murray, Carleton, arrivée des Loyalistes, création de la Chambre d’assemblée, Papineau)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02",
+      "parent": "prim-univers-social.org.e",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Éléments de la société qui ont une incidence sur l’aménagement du territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.01",
+      "parent": "prim-univers-social.org.e.02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Réalité démographique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.01.a",
+      "parent": "prim-univers-social.org.e.02.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la répartition de la population : concentrée le long du Saint-Laurent et dans la région des Grands Lacs",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.01.b",
+      "parent": "prim-univers-social.org.e.02.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire la composition de la population : Autochtones, Canadiens et Anglais",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.01.c",
+      "parent": "prim-univers-social.org.e.02.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Donner le nombre approximatif d’habitants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 8
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.02",
+      "parent": "prim-univers-social.org.e.02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Réalité culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.02.a",
+      "parent": "prim-univers-social.org.e.02.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer les principales langues parlées : français et anglais",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.02.b",
+      "parent": "prim-univers-social.org.e.02.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer les principales religions pratiquées : spiritualités amérindiennes, catholicisme et protestantisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.02.c",
+      "parent": "prim-univers-social.org.e.02.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des expressions de l’art (ex. : peinture, littérature, architecture)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.02.d",
+      "parent": "prim-univers-social.org.e.02.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire des éléments liés à la vie quotidienne : alimentation, habillement, divertissement et coutumes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.03",
+      "parent": "prim-univers-social.org.e.02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réalité économique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.03.a",
+      "parent": "prim-univers-social.org.e.02.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des activités économiques (ex. : agriculture, élevage, commerce, notamment celui du bois)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.03.b",
+      "parent": "prim-univers-social.org.e.02.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des moyens de transport, terrestres ou maritimes, selon les saisons",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.03.c",
+      "parent": "prim-univers-social.org.e.02.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des voies de communication (ex. : cours d’eau, routes, canaux)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.04",
+      "parent": "prim-univers-social.org.e.02",
+      "type": "sous-section",
+      "code": "2.4",
+      "libelle": "Réalité politique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.04.a",
+      "parent": "prim-univers-social.org.e.02.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer le mode de sélection des dirigeants : le roi nomme le gouverneur et le peuple élit les députés",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.04.b",
+      "parent": "prim-univers-social.org.e.02.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer le mode de prise de décisions : les députés votent des lois et le gouverneur les approuve ou les rejette",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.02.04.c",
+      "parent": "prim-univers-social.org.e.02.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer une institution : la Chambre d’assemblée",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.03",
+      "parent": "prim-univers-social.org.e",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Atouts et contraintes du territoire occupé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.03.a",
+      "parent": "prim-univers-social.org.e.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des atouts liés au relief (ex. : la plaine permet l’agriculture)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.03.b",
+      "parent": "prim-univers-social.org.e.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des atouts et des contraintes de l’hydrographie (ex. : les rivières permettent le flottage du bois et fournissent l’énergie hydraulique pour les moulins; la construction de canaux est nécessaire en raison des rapides)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.03.c",
+      "parent": "prim-univers-social.org.e.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Expliquer comment les ressources du territoire constituent des atouts (ex. : la forêt permet de répondre aux besoins en bois de la métropole)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.04",
+      "parent": "prim-univers-social.org.e",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Influence de personnages et incidence d’événements sur l’organisation sociale et territoriale",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.04.a",
+      "parent": "prim-univers-social.org.e.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des personnages importants (ex. : Murray, Carleton, Papineau)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.04.b",
+      "parent": "prim-univers-social.org.e.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des groupes qui jouent un rôle (ex. : commerçants anglais, Loyalistes, Patriotes)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.04.c",
+      "parent": "prim-univers-social.org.e.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants (ex. : Conquête, instauration du parlementarisme, guerres napoléoniennes, ouverture de chantiers)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.05",
+      "parent": "prim-univers-social.org.e",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Éléments de continuité de la société canadienne vers 1820 avec le présent",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.e.05.a",
+      "parent": "prim-univers-social.org.e.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des traces laissées par cette société (ex. : système parlementaire, canaux, cantons)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f",
+      "parent": "prim-univers-social.org",
+      "type": "section",
+      "code": "F",
+      "libelle": "La société québécoise vers 1905",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.01",
+      "parent": "prim-univers-social.org.f",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Localisation dans l’espace et dans le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.01.a",
+      "parent": "prim-univers-social.org.f.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Situer, sur des cartes à différentes échelles, le territoire occupé par la société québécoise : frontière du Québec",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.01.b",
+      "parent": "prim-univers-social.org.f.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Situer, sur des lignes du temps graduées à différentes échelles, des faits et des personnages liés à l’histoire de cette société (ex. : création de la fédération canadienne, Honoré Mercier)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02",
+      "parent": "prim-univers-social.org.f",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Éléments de la société qui ont une incidence sur l’aménagement du territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.01",
+      "parent": "prim-univers-social.org.f.02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Réalité démographique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.01.a",
+      "parent": "prim-univers-social.org.f.02.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la répartition de la population : le long du Saint-Laurent et en région",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.01.b",
+      "parent": "prim-univers-social.org.f.02.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire la composition de la population : Autochtones, Canadiens français, Canadiens anglais et immigrants européens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 9
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.01.c",
+      "parent": "prim-univers-social.org.f.02.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Donner le nombre approximatif d’habitants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.02",
+      "parent": "prim-univers-social.org.f.02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Réalité culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.02.a",
+      "parent": "prim-univers-social.org.f.02.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer les principales langues parlées : français et anglais",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.02.b",
+      "parent": "prim-univers-social.org.f.02.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer les principales religions pratiquées : spiritualités amérindiennes, catholicisme et protestantisme",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.02.c",
+      "parent": "prim-univers-social.org.f.02.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des expressions de l’art (ex. : peinture, architecture, musique, littérature)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.02.d",
+      "parent": "prim-univers-social.org.f.02.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire des éléments liés à la vie quotidienne : alimentation, habillement, divertissement et coutumes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.03",
+      "parent": "prim-univers-social.org.f.02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réalité économique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.03.a",
+      "parent": "prim-univers-social.org.f.02.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des activités économiques : agriculture, élevage, industrie et commerce",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.03.b",
+      "parent": "prim-univers-social.org.f.02.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des moyens de transport, terrestres ou maritimes, selon les saisons",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.03.c",
+      "parent": "prim-univers-social.org.f.02.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des voies de communication : cours d’eau, routes, chemins de fer et canaux",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.04",
+      "parent": "prim-univers-social.org.f.02",
+      "type": "sous-section",
+      "code": "2.4",
+      "libelle": "Réalité politique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.04.a",
+      "parent": "prim-univers-social.org.f.02.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer le mode de sélection des dirigeants : le peuple élit les députés",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.04.b",
+      "parent": "prim-univers-social.org.f.02.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer le mode de prise de décisions : les députés votent les lois",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.02.04.c",
+      "parent": "prim-univers-social.org.f.02.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer une institution : l’Assemblée législative",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.03",
+      "parent": "prim-univers-social.org.f",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Atouts et contraintes du territoire occupé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.03.a",
+      "parent": "prim-univers-social.org.f.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des atouts liés au relief ( ex. : les dénivellations permettent l’installation de barrages hydroélectriques)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.03.b",
+      "parent": "prim-univers-social.org.f.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des atouts liés à l’hydrographie (ex. : le fort débit des rivières facilite la production de l’électricité nécessaire au fonctionnement de l’industrie des pâtes et papiers et aux alumineries)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.03.c",
+      "parent": "prim-univers-social.org.f.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Expliquer comment les ressources du territoire constituent des atouts (ex. : la forêt de conifères permet le développement de l’industrie des pâtes et papiers)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.04",
+      "parent": "prim-univers-social.org.f",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Influence de personnages et incidence d’événements sur l’organisation sociale et territoriale",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.04.a",
+      "parent": "prim-univers-social.org.f.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des personnages importants (ex. : John A. MacDonald, Honoré Mercier, Wilfrid Laurier, Thérèse Casgrain)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.04.b",
+      "parent": "prim-univers-social.org.f.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des groupes qui jouent un rôle (ex. : colons, suffragettes, syndicats)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.04.c",
+      "parent": "prim-univers-social.org.f.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants : fédération canadienne, industrialisation, urbanisation, syndicalisation, électrification et colonisation",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.05",
+      "parent": "prim-univers-social.org.f",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Éléments de continuité de la société québécoise de 1905 avec le présent",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.f.05.a",
+      "parent": "prim-univers-social.org.f.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des traces laissées par cette société : électrification et syndicalisme",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g",
+      "parent": "prim-univers-social.org",
+      "type": "section",
+      "code": "G",
+      "libelle": "La société québécoise vers 1980",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.01",
+      "parent": "prim-univers-social.org.g",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Localisation de la société dans l’espace et dans le temps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.01.a",
+      "parent": "prim-univers-social.org.g.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Situer, sur des cartes à différentes échelles, le territoire occupé par la société québécoise : frontière du Québec",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.01.b",
+      "parent": "prim-univers-social.org.g.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Situer, sur des lignes du temps graduées à différentes échelles, des faits et des personnages liés à l’histoire de cette société (ex. : élection de Jean Lesage, élection de Robert Bourassa (1970), début de la construction de complexes hydroélectriques à la Baie James, élection de René Lévesque, adoption de la Loi sur le zonage agricole, adoption de la Charte de la langue française)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02",
+      "parent": "prim-univers-social.org.g",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Éléments de la société qui ont une incidence sur l’aménagement du territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.01",
+      "parent": "prim-univers-social.org.g.02",
+      "type": "sous-section",
+      "code": "2.1",
+      "libelle": "Réalité démographique",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 10
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.01.a",
+      "parent": "prim-univers-social.org.g.02.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Décrire la répartition de la population : le long du Saint-Laurent et en région",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.01.b",
+      "parent": "prim-univers-social.org.g.02.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décrire la composition de la population : populations autochtones (amérindiennes et inuite), population d’origine française et britannique, population d’origines diverses",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.01.c",
+      "parent": "prim-univers-social.org.g.02.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Donner le nombre approximatif d’habitants",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.02",
+      "parent": "prim-univers-social.org.g.02",
+      "type": "sous-section",
+      "code": "2.2",
+      "libelle": "Réalité culturelle",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.02.a",
+      "parent": "prim-univers-social.org.g.02.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer les principales langues parlées : français et anglais",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.02.b",
+      "parent": "prim-univers-social.org.g.02.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer les principales religions pratiquées (ex. : catholicisme, protestantisme)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.02.c",
+      "parent": "prim-univers-social.org.g.02.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des expressions de l’art (ex. : peinture, architecture, musique, danse, littérature)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.02.d",
+      "parent": "prim-univers-social.org.g.02.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Décrire des éléments liés à la vie quotidienne : alimentation, habillement, divertissement et coutumes",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.03",
+      "parent": "prim-univers-social.org.g.02",
+      "type": "sous-section",
+      "code": "2.3",
+      "libelle": "Réalité économique",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.03.a",
+      "parent": "prim-univers-social.org.g.02.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des activités économiques : agriculture, élevage, industrie et commerce",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.03.b",
+      "parent": "prim-univers-social.org.g.02.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des moyens de transport terrestres, maritimes et aériens",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.03.c",
+      "parent": "prim-univers-social.org.g.02.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des voies de communication : autoroutes, voies ferrées, voie maritime et voie aérienne",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.04",
+      "parent": "prim-univers-social.org.g.02",
+      "type": "sous-section",
+      "code": "2.4",
+      "libelle": "Réalité politique",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.04.a",
+      "parent": "prim-univers-social.org.g.02.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer le mode de sélection des dirigeants : le peuple élit les députés",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.04.b",
+      "parent": "prim-univers-social.org.g.02.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer le mode de prise de décisions : les députés votent les lois",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.02.04.c",
+      "parent": "prim-univers-social.org.g.02.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer une institution à caractère politique : l’Assemblée nationale",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.03",
+      "parent": "prim-univers-social.org.g",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Atouts et contraintes du territoire occupé",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.03.a",
+      "parent": "prim-univers-social.org.g.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des atouts liés au relief (ex. : les dénivellations permettent l’installation de complexes hydroélectriques dans la région de la Baie James)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.03.b",
+      "parent": "prim-univers-social.org.g.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des atouts liés à l’hydrographie (ex. : le fort débit des rivières facilite la production de l’électricité pour la consommation locale et l’exportation)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.03.c",
+      "parent": "prim-univers-social.org.g.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Expliquer comment les ressources du territoire constituent des atouts (ex. : la forêt fournit du bois pour l’exportation)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.04",
+      "parent": "prim-univers-social.org.g",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Influence de personnages et incidence d’événements sur l’organisation sociale et territoriale",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.04.a",
+      "parent": "prim-univers-social.org.g.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des personnages importants : Jean Lesage, Robert Bourassa et René Lévesque",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.04.b",
+      "parent": "prim-univers-social.org.g.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Indiquer des événements marquants : Révolution tranquille, construction de complexes hydroélectriques, ouverture de la Voie maritime du Saint-Laurent et Loi sur le zonage agricole",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.05",
+      "parent": "prim-univers-social.org.g",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Éléments de continuité de la société québécoise vers 1980 avec le présent",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      }
+    },
+    {
+      "id": "prim-univers-social.org.g.05.a",
+      "parent": "prim-univers-social.org.g.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des traces laissées par cette société : assurance-maladie, polyvalentes et cégeps",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 11
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Connaissances liées au changement dans une société sur son territoire",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.a",
+      "parent": "prim-univers-social.chg",
+      "type": "section",
+      "code": "A",
+      "libelle": "Hier et aujourd’hui — Première représentation du temps (1er cycle)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.a.a",
+      "parent": "prim-univers-social.chg.a",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Nommer des changements dans des objets d’usage courant (ex. : jouets, disques, fer à repasser, ordinateur, bicyclette)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.a.b",
+      "parent": "prim-univers-social.chg.a",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des changements dans des activités économiques (ex. : agriculture, industrie)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.a.c",
+      "parent": "prim-univers-social.chg.a",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Nommer des changements dans les moyens de transport et les voies de communication (ex. : automobile, train, avion et routes, autoroutes)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.b",
+      "parent": "prim-univers-social.chg",
+      "type": "section",
+      "code": "B",
+      "libelle": "La société iroquoienne entre 1500 et 1745",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.b.a",
+      "parent": "prim-univers-social.chg.b",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des changements survenus dans cette société pendant cette période : occupation du territoire, utilisation de produits européens (ex. : hache, chaudron, fusil, alcool), religion et maladies européennes",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.b.b",
+      "parent": "prim-univers-social.chg.b",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des groupes qui jouent un rôle dans les changements survenus (ex. : pêcheurs, missionnaires, colons, militaires, coureurs des bois)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.c",
+      "parent": "prim-univers-social.chg",
+      "type": "section",
+      "code": "C",
+      "libelle": "La société française et la société canadienne en Nouvelle-France entre 1645 et 1745",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.c.a",
+      "parent": "prim-univers-social.chg.c",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des changements survenus dans la société pendant cette période (ex. : étendue du territoire, organisation politique, répartition et composition de la population, présence d’industries artisanales)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.c.b",
+      "parent": "prim-univers-social.chg.c",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des personnages et des groupes qui jouent un rôle dans les changements survenus : Jean Talon, Gilles Hocquart, explorateurs et Filles du Roy",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.c.c",
+      "parent": "prim-univers-social.chg.c",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants de cette période : instauration du régime seigneurial, explorations, augmentation de la natalité et diversification de l’économie",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.d",
+      "parent": "prim-univers-social.chg",
+      "type": "section",
+      "code": "D",
+      "libelle": "La société canadienne entre 1745 et 1820",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.d.a",
+      "parent": "prim-univers-social.chg.d",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des changements survenus dans cette société pendant cette période (ex. : occupation du territoire, présence anglophone, commerce du bois, canalisation, premiers journaux)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.d.b",
+      "parent": "prim-univers-social.chg.d",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des personnages et des groupes qui jouent un rôle dans les changements survenus (ex. : Murray, Carleton, commerçants anglais, Loyalistes, Gazette de Québec)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.d.c",
+      "parent": "prim-univers-social.chg.d",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants de cette période (ex. : Conquête, premières imprimeries, instauration du parlementarisme)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.e",
+      "parent": "prim-univers-social.chg",
+      "type": "section",
+      "code": "E",
+      "libelle": "La société canadienne et la société québécoise entre 1820 et 1905",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.e.a",
+      "parent": "prim-univers-social.chg.e",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des changements survenus dans la société pendant cette période : occupation du territoire, industrialisation, urbanisation, colonisation et développement ferroviaire",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.e.b",
+      "parent": "prim-univers-social.chg.e",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des personnages et des groupes qui jouent un rôle dans les changements survenus : John A. MacDonald, Honoré Mercier et syndicats",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.e.c",
+      "parent": "prim-univers-social.chg.e",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants de cette période : fédération canadienne, syndicalisation, immigration et développement ferroviaire",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.f",
+      "parent": "prim-univers-social.chg",
+      "type": "section",
+      "code": "F",
+      "libelle": "La société québécoise entre 1905 et 1980",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.f.a",
+      "parent": "prim-univers-social.chg.f",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Indiquer des changements survenus dans cette société pendant cette période (ex. : développement de réseaux de transport et de communication, hydroélectricité, électrification rurale, scolarisation obligatoire, gratuité des soins de santé)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 12
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.f.b",
+      "parent": "prim-univers-social.chg.f",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Nommer des personnages qui jouent un rôle dans les changements survenus (ex. : Maurice Duplessis, Jean Lesage, Robert Bourassa, René Lévesque, P.-E. Trudeau)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.chg.f.c",
+      "parent": "prim-univers-social.chg.f",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Indiquer des événements marquants de cette période : Révolution tranquille, nationalisation de l’électricité, construction de complexes hydroélectriques et instauration de chartes des droits et libertés",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 13
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Connaissances liées à la diversité des sociétés et de leur territoire",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.a",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "A",
+      "libelle": "Ici et ailleurs — Première représentation de l'espace (1er cycle)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.a.01",
+      "parent": "prim-univers-social.div.a",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre son milieu et un milieu non familier :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.a.01.a",
+      "parent": "prim-univers-social.div.a.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "objets d’usage courant (ex. : jouet, ameublement, vêtement)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.a.01.b",
+      "parent": "prim-univers-social.div.a.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "moyens de transport et voies de communication (ex. : automobile, train, avion, routes, autoroutes)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.a.01.c",
+      "parent": "prim-univers-social.div.a.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "activité économique (ex. : exploitation et transformation des ressources, services)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.a.01.d",
+      "parent": "prim-univers-social.div.a.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "caractéristiques du territoire (ex. : relief, climat, hydrographie, ressources)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.b",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "B",
+      "libelle": "La société iroquoienne et la société algonquienne vers 1500",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.b.01",
+      "parent": "prim-univers-social.div.b",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre la société iroquoienne et la société algonquienne vers 1500 :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.b.01.a",
+      "parent": "prim-univers-social.div.b.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "mode de vie (sédentaire, nomade)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.b.01.b",
+      "parent": "prim-univers-social.div.b.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "activité économique (pratique de l’agriculture ou absence de pratiques agricoles)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.b.01.c",
+      "parent": "prim-univers-social.div.b.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "structure politique (matriarcat, patriarcat)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.b.01.d",
+      "parent": "prim-univers-social.div.b.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "habitation (villages de maisons longues, wigwams)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.c",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "C",
+      "libelle": "La société iroquoienne et la société inca vers 1500",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.c.01",
+      "parent": "prim-univers-social.div.c",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre la société iroquoienne et la société inca vers 1500 :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.c.01.a",
+      "parent": "prim-univers-social.div.c.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "mode de sélection et pouvoir des chefs (choisis par les aînées et pouvoirs limités, hérédité et tous les pouvoirs)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.c.01.b",
+      "parent": "prim-univers-social.div.c.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "structure sociale (communautaire, hiérarchisée)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.c.01.c",
+      "parent": "prim-univers-social.div.c.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "habitation (villages de maisons longues, cités)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.c.01.d",
+      "parent": "prim-univers-social.div.c.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "caractéristiques du territoire occupé (ex. : relief, climat, hydrographie, ressources)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "D",
+      "libelle": "La société canadienne en Nouvelle-France et des sociétés anglo-américaines des Treize colonies vers 1745",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01",
+      "parent": "prim-univers-social.div.d",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre la société canadienne en Nouvelle-France et des sociétés anglo-américaines des Treize colonies vers 1745 :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01.a",
+      "parent": "prim-univers-social.div.d.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "nombre d’habitants",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01.b",
+      "parent": "prim-univers-social.div.d.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "mode de gouvernement (sans Chambre d’assemblée, avec Chambre d’assemblée)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01.c",
+      "parent": "prim-univers-social.div.d.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "langue (français, anglais)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01.d",
+      "parent": "prim-univers-social.div.d.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "religion (catholicisme, protestantisme)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 14
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01.e",
+      "parent": "prim-univers-social.div.d.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "activité économique (commerce des fourrures, économie diversifiée)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01.f",
+      "parent": "prim-univers-social.div.d.01",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "force militaire (ex. : soldats, navires, armement)",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.d.01.g",
+      "parent": "prim-univers-social.div.d.01",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "caractéristiques du territoire occupé (ex. : relief, climat, hydrographie, ressources)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.e",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "E",
+      "libelle": "La société québécoise et la société canadienne des Prairies vers 1905",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.e.01",
+      "parent": "prim-univers-social.div.e",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre la société québécoise et la société canadienne des Prairies vers 1905 :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.e.01.a",
+      "parent": "prim-univers-social.div.e.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "composition de la population (francophone, anglophone et immigrants européens)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.e.01.b",
+      "parent": "prim-univers-social.div.e.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "activité économique (industries, agriculture, élevage)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.e.01.c",
+      "parent": "prim-univers-social.div.e.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "principales langues (français, anglais)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.e.01.d",
+      "parent": "prim-univers-social.div.e.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "principales religions (catholicisme, protestantisme)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.e.01.e",
+      "parent": "prim-univers-social.div.e.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "caractéristiques du territoire occupé (ex. : relief, climat, hydrographie, ressources)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.f",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "F",
+      "libelle": "La société canadienne des Prairies et la société canadienne de la Côte — Ouest vers 1905",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.f.01",
+      "parent": "prim-univers-social.div.f",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre la société canadienne des Prairies et la société canadienne de la Côte Ouest vers 1905 :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.f.01.a",
+      "parent": "prim-univers-social.div.f.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "composition de la population (francophone, anglophone, immigrants européens et asiatiques)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.f.01.b",
+      "parent": "prim-univers-social.div.f.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "activité économique (agriculture et élevage, mines et forêt)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.f.01.c",
+      "parent": "prim-univers-social.div.f.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "principales langues (français, anglais)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.f.01.d",
+      "parent": "prim-univers-social.div.f.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "principales religions (catholicisme, protestantisme)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.f.01.e",
+      "parent": "prim-univers-social.div.f.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "caractéristiques du territoire occupé (ex. : relief, climat, hydrographie, ressources)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.g",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "G",
+      "libelle": "La société québécoise et une société non démocratique vers 1980 (au choix de l’enseignant)",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.g.01",
+      "parent": "prim-univers-social.div.g",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre la société québécoise et une société non démocratique vers 1980 :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.g.01.a",
+      "parent": "prim-univers-social.div.g.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "composition de la population",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.g.01.b",
+      "parent": "prim-univers-social.div.g.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "principales langues",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.g.01.c",
+      "parent": "prim-univers-social.div.g.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "manière de prendre les décisions politiques (démocratiquement, de manière autoritaire)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.g.01.d",
+      "parent": "prim-univers-social.div.g.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "exercice du droit de vote (présence, absence)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.g.01.e",
+      "parent": "prim-univers-social.div.g.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "charte de droits et libertés (présence, absence)",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.h",
+      "parent": "prim-univers-social.div",
+      "type": "section",
+      "code": "H",
+      "libelle": "La société des Micmacs et la société des Inuits vers 1980",
+      "ordre": 8,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.h.01",
+      "parent": "prim-univers-social.div.h",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Indiquer des différences entre la société des Micmacs et la société des Inuits vers 1980 :",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      }
+    },
+    {
+      "id": "prim-univers-social.div.h.01.a",
+      "parent": "prim-univers-social.div.h.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "répartition de la population (Gaspésie et Maritimes, Nunavik)",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.h.01.b",
+      "parent": "prim-univers-social.div.h.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "activité économique (ex. : pêche, chasse, tourisme, artisanat)",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.h.01.c",
+      "parent": "prim-univers-social.div.h.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "langue (micmaque, inuktitut)",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.div.h.01.d",
+      "parent": "prim-univers-social.div.h.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "caractéristiques du territoire (ex. : relief, climat, hydrographie, ressources)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 15
+      },
+      "progression": {
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Démarche de recherche et de traitement de l’information en géographie et en histoire",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.01",
+      "parent": "prim-univers-social.dem",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Prendre connaissance d’un problème",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.01.a",
+      "parent": "prim-univers-social.dem.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Définir un problème",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.01.b",
+      "parent": "prim-univers-social.dem.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Faire appel à ses connaissances antérieures",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.01.c",
+      "parent": "prim-univers-social.dem.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Envisager des stratégies de recherche",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.02",
+      "parent": "prim-univers-social.dem",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "S’interroger, se questionner",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.02.a",
+      "parent": "prim-univers-social.dem.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Énoncer spontanément des questions",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.02.b",
+      "parent": "prim-univers-social.dem.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Organiser ses questions en catégories",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.02.c",
+      "parent": "prim-univers-social.dem.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Sélectionner les questions utiles",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.03",
+      "parent": "prim-univers-social.dem",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Planifier une recherche",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.03.a",
+      "parent": "prim-univers-social.dem.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Établir un plan de recherche",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.03.b",
+      "parent": "prim-univers-social.dem.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Repérer des sources d’information",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.03.c",
+      "parent": "prim-univers-social.dem.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Choisir ou construire des outils de collecte de données",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.04",
+      "parent": "prim-univers-social.dem",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Cueillir et traiter l’information",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.04.a",
+      "parent": "prim-univers-social.dem.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Collecter des données",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.04.b",
+      "parent": "prim-univers-social.dem.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Classer des données en catégories",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.04.c",
+      "parent": "prim-univers-social.dem.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Distinguer faits et opinions",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.04.d",
+      "parent": "prim-univers-social.dem.04",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Critiquer des données",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.04.e",
+      "parent": "prim-univers-social.dem.04",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Distinguer les documents pertinents des documents non pertinents",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.04.f",
+      "parent": "prim-univers-social.dem.04",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Comparer des données",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.05",
+      "parent": "prim-univers-social.dem",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Organiser l’information",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.05.a",
+      "parent": "prim-univers-social.dem.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Choisir un moyen pour transmettre l’information",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.05.b",
+      "parent": "prim-univers-social.dem.05",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Concevoir un plan",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.05.c",
+      "parent": "prim-univers-social.dem.05",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Sélectionner l’information essentielle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.05.d",
+      "parent": "prim-univers-social.dem.05",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Arranger des données en tableau, liste, diagramme ou en produisant un texte",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 16
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.05.e",
+      "parent": "prim-univers-social.dem.05",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "S’appuyer sur des documents",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.05.f",
+      "parent": "prim-univers-social.dem.05",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Indiquer ses sources",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.06",
+      "parent": "prim-univers-social.dem",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Communiquer le résultat de sa recherche",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 17
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.06.a",
+      "parent": "prim-univers-social.dem.06",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Choisir des mots appropriés",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.06.b",
+      "parent": "prim-univers-social.dem.06",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Utiliser différents supports de présentation",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.dem.06.c",
+      "parent": "prim-univers-social.dem.06",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Présenter une production",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 17
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech",
+      "parent": null,
+      "type": "volet",
+      "libelle": "Techniques particulières à la géographie et à l’histoire",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.01",
+      "parent": "prim-univers-social.tech",
+      "type": "savoir",
+      "code": "1",
+      "libelle": "Interpréter un plan simple ou une carte",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.01.a",
+      "parent": "prim-univers-social.tech.01",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Lire le titre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.01.b",
+      "parent": "prim-univers-social.tech.01",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décoder la légende",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.01.c",
+      "parent": "prim-univers-social.tech.01",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Lire l’échelle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.01.d",
+      "parent": "prim-univers-social.tech.01",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Utiliser les points cardinaux",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.01.e",
+      "parent": "prim-univers-social.tech.01",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Utiliser des repères spatiaux",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02",
+      "parent": "prim-univers-social.tech",
+      "type": "savoir",
+      "code": "2",
+      "libelle": "Construire une ligne du temps",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02.a",
+      "parent": "prim-univers-social.tech.02",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Sélectionner l’information",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02.b",
+      "parent": "prim-univers-social.tech.02",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Calculer la durée à représenter",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02.c",
+      "parent": "prim-univers-social.tech.02",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Déterminer une unité de mesure",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02.d",
+      "parent": "prim-univers-social.tech.02",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Tracer un axe",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02.e",
+      "parent": "prim-univers-social.tech.02",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Inscrire les segments selon l’échelle choisie",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02.f",
+      "parent": "prim-univers-social.tech.02",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Inscrire l’information",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.02.g",
+      "parent": "prim-univers-social.tech.02",
+      "type": "enonce",
+      "code": "g",
+      "libelle": "Inscrire un titre",
+      "ordre": 7,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.03",
+      "parent": "prim-univers-social.tech",
+      "type": "savoir",
+      "code": "3",
+      "libelle": "Interpréter une ligne du temps",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.03.a",
+      "parent": "prim-univers-social.tech.03",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Lire le titre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.03.b",
+      "parent": "prim-univers-social.tech.03",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décoder l’échelle chronologique",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.03.c",
+      "parent": "prim-univers-social.tech.03",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Utiliser des repères temporels",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.03.d",
+      "parent": "prim-univers-social.tech.03",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Relever de l’information : lieux, acteurs, circonstances",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.04",
+      "parent": "prim-univers-social.tech",
+      "type": "savoir",
+      "code": "4",
+      "libelle": "Interpréter des documents iconographiques (ex. : illustrations, affiches, fresques, peintures, etc.)",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.04.a",
+      "parent": "prim-univers-social.tech.04",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Déterminer la nature du document",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.04.b",
+      "parent": "prim-univers-social.tech.04",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Repérer la source et la date",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.04.c",
+      "parent": "prim-univers-social.tech.04",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Lire le titre",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 18
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.04.d",
+      "parent": "prim-univers-social.tech.04",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Déterminer le sujet principal",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.04.e",
+      "parent": "prim-univers-social.tech.04",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Déterminer des lieux, des acteurs, des circonstances",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.05",
+      "parent": "prim-univers-social.tech",
+      "type": "savoir",
+      "code": "5",
+      "libelle": "Interpréter des tableaux et des diagrammes",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.05.a",
+      "parent": "prim-univers-social.tech.05",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Lire le titre",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.05.b",
+      "parent": "prim-univers-social.tech.05",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Décoder la légende",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.05.c",
+      "parent": "prim-univers-social.tech.05",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Repérer l’échelle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.05.d",
+      "parent": "prim-univers-social.tech.05",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Repérer la nature de l’information",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.05.e",
+      "parent": "prim-univers-social.tech.05",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Relever des données",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.06",
+      "parent": "prim-univers-social.tech",
+      "type": "savoir",
+      "code": "6",
+      "libelle": "Construire des tableaux et des diagrammes",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.06.a",
+      "parent": "prim-univers-social.tech.06",
+      "type": "enonce",
+      "code": "a",
+      "libelle": "Sélectionner l’information",
+      "ordre": 1,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.06.b",
+      "parent": "prim-univers-social.tech.06",
+      "type": "enonce",
+      "code": "b",
+      "libelle": "Tracer et nommer chacune des entrées",
+      "ordre": 2,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.06.c",
+      "parent": "prim-univers-social.tech.06",
+      "type": "enonce",
+      "code": "c",
+      "libelle": "Établir l’échelle",
+      "ordre": 3,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.06.d",
+      "parent": "prim-univers-social.tech.06",
+      "type": "enonce",
+      "code": "d",
+      "libelle": "Inscrire la légende",
+      "ordre": 4,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.06.e",
+      "parent": "prim-univers-social.tech.06",
+      "type": "enonce",
+      "code": "e",
+      "libelle": "Inscrire les données",
+      "ordre": 5,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "amorce"
+      }
+    },
+    {
+      "id": "prim-univers-social.tech.06.f",
+      "parent": "prim-univers-social.tech.06",
+      "type": "enonce",
+      "code": "f",
+      "libelle": "Inscrire un titre",
+      "ordre": 6,
+      "source": {
+        "fichier": "PFEQ-progression-apprentissages-univers-social-primaire.pdf",
+        "page": 19
+      },
+      "progression": {
+        "prim1": "amorce",
+        "prim2": "amorce",
+        "prim3": "amorce",
+        "prim4": "amorce",
+        "prim5": "amorce",
+        "prim6": "maitrise"
+      }
+    }
+  ]
+}

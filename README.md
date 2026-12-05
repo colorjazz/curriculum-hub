@@ -34,6 +34,8 @@ scripts/build_<programme>.py
 
 | Programme | Fichier | Contenu |
 |---|---|---|
+| Science et technologie (prim1-prim6) | `data/primaire/science-technologie/science-technologie.json` | 3 univers, 18 sections, 66 savoirs, 173 énoncés avec progression; 74 énoncés « à mettre en accent » (gras dans le PDF) marqués `accent`; 24 stratégies en 3 groupes |
+| Géographie, histoire et éducation à la citoyenneté (prim1-prim6) | `data/primaire/univers-social/univers-social.json` | 5 volets (organisation, changement, diversité, démarche de recherche, techniques), 21 sections (dont les sociétés de 1500 à 1980), 270 énoncés avec progression |
 | Mathématique (prim1-prim6) | `data/primaire/mathematique/mathematique.json` | 5 champs, 3 sous-champs, 23 sections, 143 savoirs, 84 précisions, 42 blocs de vocabulaire et symboles, chacun avec sa progression année par année; 3 compétences avec pondérations; 10 critères |
 | Mathématique (sec1-sec5), séquences CST, TS, SN | `data/secondaire/mathematique/mathematique.json` | 7 domaines, 15 sous-domaines, 30 sections, 258 savoirs, 193 précisions, 33 sous-précisions; colonne 6e primaire gardée (`prim6`) pour la continuité; progression par séquence en 4e et 5e dans `progressionParcours`; 65 notes du Ministère; 30 énoncés avec formule marqués `aVerifier`; 3 compétences (30 % / 70 %), 12 critères |
 | Science et technologie (sec1-sec4) et STE (sec4) | `data/secondaire/science-technologie/science-technologie.json` | 4 univers + techniques + stratégies, 27 sections, 295 concepts, 46 sous-concepts, 645 énoncés avec progression année par année (STE dans `progressionParcours`); énoncés propres à ST marqués `stSeulement`; acquis du primaire par section; 3 compétences (pratique 40 %, théorie 60 %), 9 critères |
