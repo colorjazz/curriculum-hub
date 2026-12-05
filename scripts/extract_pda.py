@@ -341,12 +341,13 @@ def extraire(pdf_path, pages, niveaux, x_gauche=50, x_fin=536, geometrie=None, s
     return sortie
 
 
-def lire_cases(pdf_path, lignes, niveaux, codes="", x_gauche=50, x_fin=536):
+def lire_cases(pdf_path, lignes, niveaux, codes="", x_gauche=50, x_fin=536, geometrie=None):
     """Relit chaque case dans le rendu de la page. Une case peut porter plusieurs symboles empilés, chacun suivi
     de ses modalités (ex. étoile + « L », puis flèche + « É ») : extract_pda les fusionnerait en un seul symbole.
     Dans le rendu, les symboles sont gris (~100) et les lettres noires (~50), ce qui permet de les séparer.
     Une case sans symbole dont le fond est bleu donne [("reinvestissement", None)].
     codes : lettres des modalités imprimées sous les symboles (ex. « LÉO » en français), ou "" s'il n'y en a pas.
+    geometrie : fonction page → (x_droite, [(x0, x1), ...]) quand les colonnes ne se déduisent pas de la page.
     Retourne {(page, top): {niveau: [(statut, modalites ou None), ...]}}."""
     sortie = {}
     pdf = pdfplumber.open(pdf_path)
@@ -354,7 +355,7 @@ def lire_cases(pdf_path, lignes, niveaux, codes="", x_gauche=50, x_fin=536):
     with tempfile.TemporaryDirectory() as tmp:
         for no in sorted({l["page"] for l in lignes}):
             page = pdf.pages[no - 1]
-            x_droite, colonnes = _geometrie(page, x_gauche, x_fin, len(niveaux))
+            x_droite, colonnes = geometrie(page) if geometrie else _geometrie(page, x_gauche, x_fin, len(niveaux))
             im = _rendre(pdf_path, no, tmp).convert("RGB")
             mots = [w for w in page.extract_words() if set(w["text"]) <= set(codes or "\0")]
             for l in lignes:
