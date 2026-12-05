@@ -4263,7 +4263,7 @@
       "id": "prim-mathematique.mes.b.v2",
       "parent": "prim-mathematique.mes.b",
       "type": "vocabulaire",
-      "libelle": "Vocabulaire : Centimètre carré, décimètre carré, mètre carré | Symboles : m2 , dm2 , cm2",
+      "libelle": "Vocabulaire : Centimètre carré, décimètre carré, mètre carré | Symboles : m2, dm2, cm2",
       "ordre": 902,
       "progression": {
         "prim5": "amorce",
@@ -4274,7 +4274,7 @@
           "Centimètre carré, décimètre carré, mètre carré"
         ],
         "symboles": [
-          "m2 , dm2 , cm2"
+          "m2, dm2, cm2"
         ]
       },
       "source": {
@@ -4365,7 +4365,7 @@
       "id": "prim-mathematique.mes.c.v2",
       "parent": "prim-mathematique.mes.c",
       "type": "vocabulaire",
-      "libelle": "Vocabulaire : Centimètre cube, décimètre cube, mètre cube | Symboles : m3 , dm3 , cm3",
+      "libelle": "Vocabulaire : Centimètre cube, décimètre cube, mètre cube | Symboles : m3, dm3, cm3",
       "ordre": 902,
       "progression": {
         "prim5": "amorce",
@@ -4376,7 +4376,7 @@
           "Centimètre cube, décimètre cube, mètre cube"
         ],
         "symboles": [
-          "m3 , dm3 , cm3"
+          "m3, dm3, cm3"
         ]
       },
       "source": {
@@ -4457,7 +4457,7 @@
       "id": "prim-mathematique.mes.d.v2",
       "parent": "prim-mathematique.mes.d",
       "type": "vocabulaire",
-      "libelle": "Vocabulaire : Degré, rapporteur d’angles | Symboles : ° ∠,",
+      "libelle": "Vocabulaire : Degré, rapporteur d’angles | Symboles : ∠, °",
       "ordre": 902,
       "progression": {
         "prim5": "amorce",
@@ -4468,7 +4468,7 @@
           "Degré, rapporteur d’angles"
         ],
         "symboles": [
-          "° ∠,"
+          "∠, °"
         ]
       },
       "source": {
